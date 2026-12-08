@@ -154,7 +154,7 @@ Status: IN EFFECT
 
 (g) The Commissioner may designate a successor index for the low- to moderate-income tract if the Federal Financial Institutions Examination Council tract income level data is no longer published.
 
-§5-203. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 5-203 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 

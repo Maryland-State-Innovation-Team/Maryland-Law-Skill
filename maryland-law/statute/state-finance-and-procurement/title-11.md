@@ -548,7 +548,7 @@ Status: IN EFFECT
 
   (2) The Suitland Development Authority established under Title 12, Subtitle 12 of the Economic Development Article is subject to Title 12, Subtitle 4 and Title 14, Subtitle 3 of this article.
 
-§11-203. // EFFECTIVE JUNE 30, 2030 PER CHAPTERS 736 AND 737 OF 2025 //
+### Version: § 11-203 // EFFECTIVE JUNE 30, 2030 PER CHAPTERS 736 AND 737 OF 2025 //
 
 (a) Except as provided in subsection (b) of this section, this Division II does not apply to:
 

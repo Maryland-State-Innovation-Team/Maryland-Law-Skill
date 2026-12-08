@@ -1558,7 +1558,7 @@ Status: IN EFFECT
 
 (i) The provisions of this section do not apply to a condominium all of whose units are intended for nonresidential use.
 
-§11-114. ** TAKES EFFECT OCTOBER 1, 2027 PER CHAPTER 717 OF 2026 **
+### Version: § 11-114 ** TAKES EFFECT OCTOBER 1, 2027 PER CHAPTER 717 OF 2026 **
 
 (a) Commencing not later than the time of the first conveyance of a unit to a person other than the developer, the council of unit owners shall maintain, to the extent reasonably available:
 

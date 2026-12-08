@@ -820,7 +820,7 @@ Status: IN EFFECT
 
 (f) If a limited liability company, or limited liability partnership, including a limited partnership registered as a limited liability limited partnership, is required to pay the motor fuel tax and interest and penalties on the tax, personal liability for the tax and interest and penalties on the tax extends to any person who exercises direct control over the fiscal management of the limited liability company or limited liability partnership.
 
-§9-314. ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
+### Version: § 9-314 ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
 
 (a) The motor fuel tax on gasoline shall be paid by:
 

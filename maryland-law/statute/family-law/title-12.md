@@ -286,7 +286,7 @@ Status: IN EFFECT
 
 (f) Enrollment of the employee's child may not be stayed or terminated until the employer receives written notice that the contest is resolved in the employee's favor.
 
-§12-102.3. ** TAKES EFFECT OCTOBER 1, 2028 PER CHAPTER 868 OF 2026 **
+### Version: § 12-102.3 ** TAKES EFFECT OCTOBER 1, 2028 PER CHAPTER 868 OF 2026 **
 
 (a) (1) This section applies to administrative contests of withholdings from an employee's earnings made by an employer for the purpose of complying with this title.
 

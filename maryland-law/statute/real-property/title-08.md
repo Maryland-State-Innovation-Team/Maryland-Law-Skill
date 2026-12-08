@@ -4154,7 +4154,7 @@ On or before August 31 each year, MLSC shall report to the Governor and, in acco
 
   (6) The number of covered individuals provided legal representation for multiple cases.
 
-§8-907. // EFFECTIVE JUNE 30, 2027 PER CHAPTERS 312 AND 313 OF 2024 //
+### Version: § 8-907 // EFFECTIVE JUNE 30, 2027 PER CHAPTERS 312 AND 313 OF 2024 //
 
 On or before August 31 each year, MLSC shall report to the Governor and, in accordance with § 2-1257 of the State Government Article, the General Assembly:
 

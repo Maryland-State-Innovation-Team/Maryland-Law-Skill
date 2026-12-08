@@ -1366,7 +1366,7 @@ Status: IN EFFECT
 
   (2) For the period beginning October 1, 2025, and ending July 1, 2028, in Baltimore County, a police officer may enforce the provisions of the Maryland Vehicle Law on a private roadway within the Queen Anne Village community in Owings Mills that is used for vehicular traffic by residents of the community.
 
-§11-205. // EFFECTIVE SEPTEMBER 30, 2028 PER CHAPTERS 421 AND 422 OF 2025 //
+### Version: § 11-205 // EFFECTIVE SEPTEMBER 30, 2028 PER CHAPTERS 421 AND 422 OF 2025 //
 
 (a) Except as otherwise specifically provided in the Maryland Vehicle Law:
 

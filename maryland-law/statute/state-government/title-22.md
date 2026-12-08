@@ -62,7 +62,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTER 167 OF 2026 **
 
     (v) work slowdown.
 
-§22-101. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 167 OF 2026 **
+### Version: § 22-101 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 167 OF 2026 **
 
 (a) In this title the following words have the meanings indicated.
 

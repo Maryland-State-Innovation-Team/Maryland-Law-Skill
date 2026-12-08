@@ -122,6 +122,33 @@ class TestSplitSections(unittest.TestCase):
         self.assertNotIn("Chapter B", text[secs[0][1]:secs[0][2]])
 
 
+class TestPinpoints(unittest.TestCase):
+    SEC = ("## Md. Code, Test § 1-101\n\nSource: <x>\n\nLead-in:\n\n  (1) one;\n\n  (2) two.\n\n"
+           "(b) (1) Bee one\n\n    (i) roman\n\n      1. numbered\n\n### Version: § 1-101 // EFFECTIVE 2030 //\n\n(b) future\n")
+
+    def paths(self):
+        lines = self.SEC.split("\n")
+        return {lines[i].strip()[:6]: mdlaw.fmt_path("", p) for i, p in mdlaw.line_paths(self.SEC) if lines[i].strip()}
+
+    def test_paths(self):
+        p = self.paths()
+        self.assertEqual(p["(2) tw"], "(2)")          # unlettered lead-in: no phantom (1)(2)
+        self.assertEqual(p["(i) ro"], "(b)(1)(i)")
+        self.assertEqual(p["1. num"], "(b)(1)(i)1")   # Maryland style: no parentheses on "1."
+        self.assertEqual(p["(b) fu"], "(b)")           # version line resets nesting
+
+    def test_split_pinpoint(self):
+        self.assertEqual(mdlaw.split_pinpoint("RP 8-203(e)(4)"), ("RP 8-203", ["e", "4"]))
+        self.assertEqual(mdlaw.split_pinpoint("COMAR 10.15.03.06B(7)"), ("COMAR 10.15.03.06", ["B", "7"]))
+
+    def test_version_split_in_builder(self):
+        frag = FRAGMENT.replace("nested item.<br><br></html>",
+                                "nested item.<br><br>&sect;2&ndash;1601. // EFFECTIVE JULY 1, 2030 //<br><br>"
+                                "&nbsp;&nbsp;&nbsp;&nbsp;(a)&nbsp;&nbsp;&nbsp;&nbsp;Future text.<br><br></html>")
+        num, status, body = build_statutes.section_body(build_statutes.parse_fragment(frag))
+        self.assertIn("### Version: § 2-1601 // EFFECTIVE JULY 1, 2030 //", body)
+
+
 class TestPackager(unittest.TestCase):
     def test_skill_valid(self):
         self.assertEqual(package_skill.validate(ROOT / "maryland-law"), [])

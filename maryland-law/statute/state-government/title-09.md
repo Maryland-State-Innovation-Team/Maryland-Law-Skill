@@ -746,7 +746,7 @@ Status: IN EFFECT
 
 (c) The regulations of the Agency shall apportion the money in the State Lottery Fund in accordance with subsection (b) of this section.
 
-§9-120. // EFFECTIVE JUNE 30, 2027 PER CHAPTER 403 OF 2025 //
+### Version: § 9-120 // EFFECTIVE JUNE 30, 2027 PER CHAPTER 403 OF 2025 //
 
 (a) The Comptroller shall:
 
@@ -8152,7 +8152,7 @@ Status: IN EFFECT
 
   (2) At least 80% of workers participating in a project or program that receives money from the Fund must reside within 50 miles of the project or program, or another distance defined by the local jurisdiction where the project or program is located.
 
-§9-20B-05. // EFFECTIVE JUNE 30, 2027 PER CHAPTER 595 OF 2024 //
+### Version: § 9-20B-05 // EFFECTIVE JUNE 30, 2027 PER CHAPTER 595 OF 2024 //
 
 (a) In this section, "district energy" has the meaning stated in § 7-232 of the Public Utilities Article.
 

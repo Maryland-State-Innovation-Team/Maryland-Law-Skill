@@ -62,7 +62,7 @@ Status: IN EFFECT
 
 (m) "Share" or "share account" means a balance held by a credit union on which a dividend may be paid and which confers membership and voting rights on the member.
 
-§6-101. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 6-101 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) In this title the following words have the meanings indicated.
 
@@ -468,7 +468,7 @@ In addition to the powers set forth elsewhere in this title, a credit union may:
 
     (iii) Are authorized by its bylaws.
 
-§6-312. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 6-312 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) In addition to the powers set forth elsewhere in this title, a credit union may:
 

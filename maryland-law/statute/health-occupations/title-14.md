@@ -134,7 +134,7 @@ Status: IN EFFECT
 
 (r) "Related institution" has the meaning stated in § 19-301 of the Health - General Article.
 
-§14-101. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 313 OF 2022 //
+### Version: § 14-101 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 313 OF 2022 //
 
 (a) In this title the following words have the meanings indicated.
 
@@ -1442,7 +1442,7 @@ Status: IN EFFECT
 
   (3) The Board may renew or reinstate a license only if the licensee or applicant attests that the licensee or applicant has submitted to a criminal history records check under § 14-308.1 of this subtitle.
 
-§14-316. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 313 OF 2022 //
+### Version: § 14-316 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 313 OF 2022 //
 
 (a) (1) This subsection does not apply to a physician who is on inactive status under § 14-320 of this subtitle or emeritus status under § 14-320.1 of this subtitle.
 
@@ -2390,7 +2390,7 @@ Status: IN EFFECT
 
 (e) In addition to any sanction authorized under this section, a disciplinary panel may require a licensee to comply with specified terms and conditions determined by the disciplinary panel.
 
-§14-404. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 313 OF 2022 //
+### Version: § 14-404 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 313 OF 2022 //
 
 (a) Subject to the hearing provisions of § 14-405 of this subtitle, a disciplinary panel, on the affirmative vote of a majority of the quorum of the disciplinary panel, may reprimand any licensee, place any licensee on probation, or suspend or revoke a license if the licensee:
 

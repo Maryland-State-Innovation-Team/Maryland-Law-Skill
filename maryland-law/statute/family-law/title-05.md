@@ -4712,7 +4712,7 @@ Status: IN EFFECT
 
   (2) On or before December 1, 2027, and each December 1 thereafter, the Department shall publish on its website aggregated statewide data compiled from the local department reports under paragraph (1) of this subsection.
 
-§5-525. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 160 OF 2026 **
+### Version: § 5-525 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 160 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 
@@ -6828,7 +6828,7 @@ Status: IN EFFECT
 
   (3) On or before December 1, 2022, and each December 1 thereafter, the Department shall, subject to § 2-1257 of the State Government Article, report to the General Assembly on the progress of local departments in complying with the time frames for conducting investigations and completing reports under this section.
 
-§5-706. // EFFECTIVE SEPTEMBER 30, 2027 PER CHAPTER 200 OF 2022 //
+### Version: § 5-706 // EFFECTIVE SEPTEMBER 30, 2027 PER CHAPTER 200 OF 2022 //
 
 (a) (1) In this section, "alternative response" means a component of the child protective services program that provides for a comprehensive assessment of:
 

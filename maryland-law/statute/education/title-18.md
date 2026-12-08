@@ -1790,7 +1790,7 @@ Status: IN EFFECT
 
   (2) In any year in which a health occupation is determined by the Secretary of Health to be no longer in short supply, the Office shall discontinue issuing new grants under this section for that health occupation, provided that the existing grants shall continue for the students who are enrolled in prior to and who subsequently graduate from the approved education program after the determination is made by the Secretary.
 
-§18-803. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 416 OF 2025 //
+### Version: § 18-803 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 416 OF 2025 //
 
 (a) (1) In this section the following words have the meanings indicated.
 

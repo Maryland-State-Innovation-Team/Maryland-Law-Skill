@@ -450,7 +450,7 @@ Status: IN EFFECT
 
     (ii) from whom the agent obtains the tangible personal property, a digital code, a digital product, or taxable service for sale.
 
-§11-101. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 11-101 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) In this title the following words have the meanings indicated.
 
@@ -2714,7 +2714,7 @@ Status: IN EFFECT
 
   (6) The certificate indicating multiple points of use shall include all information required by the Comptroller.
 
-§11-403. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 197 AND 198 OF 2026 **
+### Version: § 11-403 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 197 AND 198 OF 2026 **
 
 // EFFECTIVE UNTIL JULY 1, 2028 PER CHAPTER 6 OF 2026 //
 
@@ -2854,7 +2854,7 @@ Status: IN EFFECT
 
     (ii) if the vendor receives a notice of the Comptroller's intent to assess sales and use tax for failure to obtain a proper multiple points of use certificate, within 60 days after the date on which the notice is mailed.
 
-§11-403. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 11-403 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 
@@ -3502,7 +3502,7 @@ Status: IN EFFECT
 
 (g) The same rules and exceptions applicable to a member of a limited liability company set forth in subsections (e) and (f) of this section shall be applicable to individuals and members of limited liability partnerships.
 
-§11-601. ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
+### Version: § 11-601 ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
 
 (a) A buyer who fails to pay the sales and use tax to the vendor for any purchase or use subject to the tax as required in § 11-403 of this title or who is required by regulation to file a return for a purchase or use subject to the tax shall pay the sales and use tax on that purchase or use with the return that covers the period in which the buyer makes that purchase or use.
 

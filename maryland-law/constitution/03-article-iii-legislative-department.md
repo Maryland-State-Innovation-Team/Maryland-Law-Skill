@@ -28,7 +28,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTER 881 OF 2026 SPECIAL SESSION **
 
 Each legislative district shall consist of adjoining territory, be compact in form, and of substantially equal population. Due regard shall be given to natural boundaries and the boundaries of political subdivisions.
 
-§4. ** SUBJECT TO REFERENDUM NOVEMBER 2026 - CHAPTER 881 OF 2026 SPECIAL SESSION **
+### Version: § 4 ** SUBJECT TO REFERENDUM NOVEMBER 2026 - CHAPTER 881 OF 2026 SPECIAL SESSION **
 
 Each legislative district for the election of a member of the Senate and members of the House of Delegates shall consist of adjoining territory, be compact in form, and of substantially equal population. Due regard shall be given to natural boundaries and the boundaries of political subdivisions.
 
@@ -380,7 +380,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTER 155 OF 2026 **
 
 (15) If any item of any appropriation bill passed under the provisions of this Section shall be held invalid upon any ground, such invalidity shall not affect the legality of the bill or of any other item of such bill or bills.
 
-§52. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 155 OF 2026 **
+### Version: § 52 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 155 OF 2026 **
 
 ** SUBJECT TO REFERENDUM NOVEMBER 2026 - CHAPTER 881 OF 2026 SPECIAL SESSION **
 

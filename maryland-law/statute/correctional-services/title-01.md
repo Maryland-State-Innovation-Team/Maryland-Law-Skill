@@ -132,7 +132,7 @@ Status: ** CONTINGENCY - IN EFFECT UNTIL RENDERED UNENFORCEABLE - CHAPTER 173 OF
 
 (g) The remedies provided under this section are in addition to any other remedy available under State or local law.
 
-§1-103. ** CONTINGENCY - NOT IN EFFECT UNTIL § 1 LANGUAGE RENDERED UNENFORCEABLE - CHAPTER 173 OF 2026 **
+### Version: § 1-103 ** CONTINGENCY - NOT IN EFFECT UNTIL § 1 LANGUAGE RENDERED UNENFORCEABLE - CHAPTER 173 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 

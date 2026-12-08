@@ -1300,7 +1300,7 @@ Status: IN EFFECT
 
       2. reside at the institution.
 
-§3-420. ** TAKES EFFECT OCTOBER 1, 2028 PER CHAPTERS 181 AND 182 OF 2026 **
+### Version: § 3-420 ** TAKES EFFECT OCTOBER 1, 2028 PER CHAPTERS 181 AND 182 OF 2026 **
 
 (a) In this section, "employer" includes a governmental unit that employs a firefighter.
 

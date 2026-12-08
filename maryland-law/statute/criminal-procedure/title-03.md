@@ -678,7 +678,7 @@ Status: IN EFFECT
 
 (k) The Health Department shall adopt regulations to carry out this section.
 
-§3-120.1. ** TAKES EFFECT OCTOBER 1, 2027 PER CHAPTER 237 OF 2026 **
+### Version: § 3-120.1 ** TAKES EFFECT OCTOBER 1, 2027 PER CHAPTER 237 OF 2026 **
 
 (a) In this section, "authorized agent" means an individual who is not counsel for the committed person and who is selected by the committed person to represent the interests of the committed person in all forensic review board matters.
 

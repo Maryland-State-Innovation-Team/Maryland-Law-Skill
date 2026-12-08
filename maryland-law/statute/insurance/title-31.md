@@ -814,7 +814,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTER 468 OF 2025 **
 
 (j) A debt or an obligation of the Fund is not a debt of the State or a pledge of credit of the State.
 
-§31-107. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 468 OF 2025**
+### Version: § 31-107 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 468 OF 2025**
 
 (a) There is a Maryland Health Benefit Exchange Fund.
 

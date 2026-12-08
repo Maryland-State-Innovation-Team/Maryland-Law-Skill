@@ -3518,7 +3518,7 @@ Status: IN EFFECT
 
   (2) In each of fiscal years 2027 and 2028, the Governor shall include in the annual budget bill an appropriation of at least $400,000 for the Program.
 
-§2-1901. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 38 OF 2022 //
+### Version: § 2-1901 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 38 OF 2022 //
 
 (a) (1) In this subtitle the following words have the meanings indicated.
 

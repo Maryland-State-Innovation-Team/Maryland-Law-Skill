@@ -2220,7 +2220,7 @@ Status: IN EFFECT
 
   (2) Make the information identified by the Department under subsection (b) of this section available on the Department's website.
 
-§20-1801. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 636 AND 637 OF 2026 **
+### Version: § 20-1801 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 636 AND 637 OF 2026 **
 
 (a) In this subtitle the following words have the meanings indicated.
 
@@ -2240,7 +2240,7 @@ Status: IN EFFECT
 
 (b) The programs developed under subsection (a) of this section shall include continuing medical education programs developed by organizations that are accredited by the Accreditation Council for Continuing Medical Education.
 
-§20-1802. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 636 AND 637 OF 2026 **
+### Version: § 20-1802 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 636 AND 637 OF 2026 **
 
 (a) The Department, in consultation with stakeholders, shall identify up-to-date, evidence-based, written information about perinatal behavioral health conditions that:
 

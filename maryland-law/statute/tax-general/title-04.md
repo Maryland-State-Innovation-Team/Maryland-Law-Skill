@@ -240,7 +240,7 @@ Status: IN EFFECT
 
 (c) If a limited liability company, or limited liability partnership, including a limited partnership registered as a limited liability limited partnership, is required to pay the admissions and amusement tax, personal liability for the tax and interest and penalties on the tax extends to any person who exercises direct control over the fiscal management of the limited liability company or limited liability partnership.
 
-§4-301. ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
+### Version: § 4-301 ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
 
 (a) A person who has gross receipts subject to the admissions and amusement tax shall pay the tax on those gross receipts with the return that covers the period in which those receipts are earned.
 

@@ -87,7 +87,14 @@ def section_body(lines: list[tuple[int, str]]) -> tuple[str, str, list[str]]:
     first = lines[0][1]
     m = _SECNUM.match(first)
     num, status, rest = (m.group(1).rstrip("."), m.group(2).strip(), lines[1:]) if m else ("", "", lines)
-    body = [("  " * max(lvl - 1, 0)) + txt for lvl, txt in rest]
+    body = []
+    for lvl, txt in rest:
+        vm = _SECNUM.match(txt) if txt.startswith("§") else None
+        if vm and vm.group(2).strip():
+            # another version of the same section (e.g. "// EFFECTIVE SEPTEMBER 30, 2030 ... //")
+            body += ["", f"### Version: § {vm.group(1).rstrip('.')} {vm.group(2).strip()}", ""]
+            continue
+        body.append(("  " * max(lvl - 1, 0)) + txt)
     return num, status, body
 
 

@@ -346,7 +346,7 @@ Status: IN EFFECT
 
 (g) The State Board shall adopt regulations and guidelines in accordance with the requirements of this section for the conduct of early voting.
 
-§10-301.1. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 106 AND 107 OF 2026 **
+### Version: § 10-301.1 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 106 AND 107 OF 2026 **
 
 (a) Except as provided under Title 9, Subtitle 3 of this article, during any regularly scheduled primary or general election a voter may vote:
 

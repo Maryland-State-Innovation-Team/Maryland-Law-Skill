@@ -318,7 +318,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTERS 6 AND 13 OF THE 2025 SPECIAL SESSI
 
   (8) affordable and accessible housing programs.
 
-§7-114. ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 6 AND 13 OF THE 2025 SPECIAL SESSION **
+### Version: § 7-114 ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 6 AND 13 OF THE 2025 SPECIAL SESSION **
 
 (a) (1) The Department is the principal unit of State government responsible for developing, maintaining, revising, and enforcing statewide disability policies and standards throughout the units of State government.
 

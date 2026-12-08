@@ -266,7 +266,7 @@ Status: IN EFFECT
 
     (ii) Letters of surrender.
 
-§1-203. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 416 OF 2025 //
+### Version: § 1-203 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 416 OF 2025 //
 
 (a) Except as provided in subsection (c) of this section, the power of the Secretary over plans, proposals, and projects of units in the Department does not include the power to disapprove or modify any decision or determination that a board or commission established under this article makes under authority specifically delegated by law to the board or commission.
 

@@ -164,7 +164,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
 
 (b) The Governor shall use the current salary plan of the Secretary of Budget and Management as the basis for the appropriations to pay those salaries to which the plan applies.
 
-§7-108. ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
+### Version: § 7-108 ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
 
 (a) In accordance with the Maryland Constitution and other law, the Governor shall include in each budget bill:
 
@@ -1598,7 +1598,7 @@ Status: IN EFFECT
 
     (ii) the specific outcomes or public benefits resulting from that expenditure.
 
-§7-317. // EFFECTIVE JUNE 30, 2029 PER CHAPTER 644 OF 2023 //
+### Version: § 7-317 // EFFECTIVE JUNE 30, 2029 PER CHAPTER 644 OF 2023 //
 
 // EFFECTIVE UNTIL JUNE 30, 2031 PER CHAPTERS 812 AND 813 OF 2024 //
 
@@ -1698,7 +1698,7 @@ Status: IN EFFECT
 
     (ii) the specific outcomes or public benefits resulting from that expenditure.
 
-§7-317. // EFFECTIVE JUNE 30, 2031 PER CHAPTERS 812 AND 813 OF 2024 //
+### Version: § 7-317 // EFFECTIVE JUNE 30, 2031 PER CHAPTERS 812 AND 813 OF 2024 //
 
 (a) There is a Cigarette Restitution Fund.
 
@@ -2216,7 +2216,7 @@ Status: IN EFFECT
 
   (3) the disposition of lawsuits filed.
 
-§7-331. // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 700 AND 701 OF 2025 //
+### Version: § 7-331 // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 700 AND 701 OF 2025 //
 
 // EFFECTIVE UNTIL SEPTEMBER 30, 2030 PER CHAPTER 759 OF 2025 //
 
@@ -2304,7 +2304,7 @@ Status: IN EFFECT
 
     (iii) the recommended appropriations from the Fund identified in accordance with item (2) of this subsection.
 
-§7-331. // EFFECTIVE SEPTEMBER 30, 2030 PER CHAPTER 759 OF 2025 //
+### Version: § 7-331 // EFFECTIVE SEPTEMBER 30, 2030 PER CHAPTER 759 OF 2025 //
 
 (a) In this section, "Fund" means the Opioid Restitution Fund.
 

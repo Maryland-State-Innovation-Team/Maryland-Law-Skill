@@ -4374,7 +4374,7 @@ Status: IN EFFECT
 
   (2) Registration of a motor vehicle manufactured under this subsection is not transferable to a subsequent owner.
 
-§13-936. ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 6 OF 2026 **
+### Version: § 13-936 ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 6 OF 2026 **
 
 (a) In this section, "historic motor vehicle" means a motor vehicle, including a passenger vehicle, motorcycle, or truck that:
 

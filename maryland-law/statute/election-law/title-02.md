@@ -738,7 +738,7 @@ Status: IN EFFECT
 
     (ii) by serving as a campaign manager for a candidate or as the treasurer for a campaign finance entity.
 
-§2-301. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
+### Version: § 2-301 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
 
 (a) This section applies to:
 

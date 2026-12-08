@@ -264,7 +264,7 @@ Status: IN EFFECT
 
     (iii) whether the alterations accomplished the Department's goals for each program.
 
-§2.5-109. // EFFECTIVE JUNE 30, 2032 PER CHAPTERS 18 AND 19 OF 2026 //
+### Version: § 2.5-109 // EFFECTIVE JUNE 30, 2032 PER CHAPTERS 18 AND 19 OF 2026 //
 
 (a) In this section, "economic development program" means:
 
@@ -408,7 +408,7 @@ Status: IN EFFECT
 
   (4) represent nonprofit organizations' interests and concerns as a member of the Maryland Efficient Grant Application Council established under § 2-209 of the State Finance and Procurement Article.
 
-§2.5-110. NOT IN EFFECT
+### Version: § 2.5-110 NOT IN EFFECT
 
 // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 314 AND 315 OF 2025 //
 

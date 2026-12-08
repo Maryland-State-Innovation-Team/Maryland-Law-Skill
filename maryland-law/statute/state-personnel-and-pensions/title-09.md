@@ -646,7 +646,7 @@ Status: IN EFFECT
 
     (iv) the care of the employees' adult child, if the adult child is incapable of self-care.
 
-§9-1001. ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 606 OF 2025 **
+### Version: § 9-1001 ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 606 OF 2025 **
 
 (a) In this subtitle the following words have the meanings indicated.
 

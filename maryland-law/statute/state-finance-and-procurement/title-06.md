@@ -1286,7 +1286,7 @@ Status: IN EFFECT
 
   (2) The Treasurer shall allocate net earnings on amounts commingled in a pool to the appropriate State agencies entitled to receive interest earnings under subsection (a) of this section.
 
-§6-226. ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 718 AND 719 OF 2026 **
+### Version: § 6-226 ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 718 AND 719 OF 2026 **
 
 // EFFECTIVE UNTIL JUNE 30, 2028 PER CHAPTER 364 OF 2021 //
 
@@ -1750,7 +1750,7 @@ Status: IN EFFECT
 
   (2) The Treasurer shall allocate net earnings on amounts commingled in a pool to the appropriate State agencies entitled to receive interest earnings under subsection (a) of this section.
 
-§6-226. // EFFECTIVE JUNE 30, 2028 PER CHAPTER 364 OF 2021 //
+### Version: § 6-226 // EFFECTIVE JUNE 30, 2028 PER CHAPTER 364 OF 2021 //
 
 // EFFECTIVE UNTIL SEPTEMBER 30, 2028 PER CHAPTER 322 OF 2022 //
 
@@ -2212,7 +2212,7 @@ Status: IN EFFECT
 
   (2) The Treasurer shall allocate net earnings on amounts commingled in a pool to the appropriate State agencies entitled to receive interest earnings under subsection (a) of this section.
 
-§6-226. // EFFECTIVE SEPTEMBER 30, 2028 PER CHAPTER 322 OF 2022 //
+### Version: § 6-226 // EFFECTIVE SEPTEMBER 30, 2028 PER CHAPTER 322 OF 2022 //
 
 // EFFECTIVE UNTIL JUNE 30, 2029 PER CHAPTER 485 OF 2022 AND CHAPTER 627 OF 2023 //
 
@@ -2672,7 +2672,7 @@ Status: IN EFFECT
 
   (2) The Treasurer shall allocate net earnings on amounts commingled in a pool to the appropriate State agencies entitled to receive interest earnings under subsection (a) of this section.
 
-§6-226. // EFFECTIVE JUNE 30, 2029 PER CHAPTER 485 OF 2022 AND CHAPTER 627 OF 2023 //
+### Version: § 6-226 // EFFECTIVE JUNE 30, 2029 PER CHAPTER 485 OF 2022 AND CHAPTER 627 OF 2023 //
 
 // EFFECTIVE UNTIL SEPTEMBER 30, 2029 PER CHAPTERS 215 AND 216 OF 2025 //
 
@@ -3130,7 +3130,7 @@ Status: IN EFFECT
 
   (2) The Treasurer shall allocate net earnings on amounts commingled in a pool to the appropriate State agencies entitled to receive interest earnings under subsection (a) of this section.
 
-§6-226. // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTERS 215 AND 216 OF 2025 //
+### Version: § 6-226 // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTERS 215 AND 216 OF 2025 //
 
 // EFFECTIVE UNTIL JUNE 30, 2030 PER CHAPTER 74 OF 2021 AND CHAPTERS 185 AND 186 OF 2024 //
 
@@ -3586,7 +3586,7 @@ Status: IN EFFECT
 
   (2) The Treasurer shall allocate net earnings on amounts commingled in a pool to the appropriate State agencies entitled to receive interest earnings under subsection (a) of this section.
 
-§6-226. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 615 OF 2025 //
+### Version: § 6-226 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 615 OF 2025 //
 
 // EFFECTIVE UNTIL DECEMBER 31, 2030 PER CHAPTERS 377 AND 378 OF 2026 //
 
@@ -4034,7 +4034,7 @@ Status: IN EFFECT
 
   (2) The Treasurer shall allocate net earnings on amounts commingled in a pool to the appropriate State agencies entitled to receive interest earnings under subsection (a) of this section.
 
-§6-226. // EFFECTIVE DECEMBER 31, 2030 PER CHAPTER 615 OF 2025 //
+### Version: § 6-226 // EFFECTIVE DECEMBER 31, 2030 PER CHAPTER 615 OF 2025 //
 
 // EFFECTIVE UNTIL JUNE 30, 2031 PER CHAPTERS 377 AND 378 OF 2026 //
 
@@ -4480,7 +4480,7 @@ Status: IN EFFECT
 
   (2) The Treasurer shall allocate net earnings on amounts commingled in a pool to the appropriate State agencies entitled to receive interest earnings under subsection (a) of this section.
 
-§6-226. // EFFECTIVE JUNE 30, 2031 PER CHAPTERS 377 AND 378 OF 2026 //
+### Version: § 6-226 // EFFECTIVE JUNE 30, 2031 PER CHAPTERS 377 AND 378 OF 2026 //
 
 // EFFECTIVE UNTIL SEPTEMBER 30, 2032 PER CHAPTER 92 OF 2022 //
 
@@ -4924,7 +4924,7 @@ Status: IN EFFECT
 
   (2) The Treasurer shall allocate net earnings on amounts commingled in a pool to the appropriate State agencies entitled to receive interest earnings under subsection (a) of this section.
 
-§6-226. // EFFECTIVE SEPTEMBER 30, 2032 PER CHAPTER 92 OF 2022 //
+### Version: § 6-226 // EFFECTIVE SEPTEMBER 30, 2032 PER CHAPTER 92 OF 2022 //
 
 (a) (1) Except as otherwise specifically provided by law or by regulation of the Treasurer, the Treasurer shall credit to the General Fund any interest on or other income from State money that the Treasurer invests.
 

@@ -8,6 +8,7 @@
   mdlaw.py toc "COMAR 26.11"         # chapters in a COMAR title/subtitle (with file:line)
   mdlaw.py toc 10.15.03              # regulations in one COMAR chapter
   mdlaw.py toc constitution          # every constitutional provision
+  mdlaw.py toc "TP 14-833" [--depth 2]   # outline of one long section's subsections
   mdlaw.py where statute/real-property/title-08.md:470   # grep hit -> "Md. Code, Real Property § 8-203(e)(4)"
   mdlaw.py defs "personal use amount" [--scope statute] [--in criminal-law]
 
@@ -440,11 +441,20 @@ _MARK = re.compile(r"(\([0-9A-Za-z.\-]+\)|[A-Z]{1,2}\.|\d{1,2}\.)\s+")
 
 
 def line_paths(section_text: str):
-    """Yield (line_index, path) for each line of a section; path like ['e', '4'] or ['B', '7']."""
-    stack: list[str] = []
+    """Yield (line_index, path) for each line of a section.
+
+    path is a list of designators as written, e.g. ['(e)', '(4)'] or ['B.', '(7)', '(a)', '1.'].
+    Nesting comes from 2-space indentation; several markers on one line ("(a) (1) In this...")
+    open several levels. A '### Version:' line (another version of the section) resets the path.
+    """
+    stack: list = []  # [(depth, marker)]
     for i, line in enumerate(section_text.split("\n")):
+        if line.startswith("### "):
+            stack = []
+            yield i, []
+            continue
         if i < 1 or not line.strip() or line.startswith(("Source:", "Status:", "History:", "Authority:")):
-            yield i, list(stack)
+            yield i, [m for _, m in stack]
             continue
         depth = (len(line) - len(line.lstrip(" "))) // 2
         rest = line.lstrip(" ")
@@ -453,19 +463,22 @@ def line_paths(section_text: str):
             m = _MARK.match(rest)
             if not m:
                 break
-            marks.append(m.group(1).strip("().") if m.group(1).startswith("(") else m.group(1).rstrip("."))
+            marks.append(m.group(1))
             rest = rest[m.end():]
         if marks:
-            stack = stack[:depth] + marks
-        yield i, list(stack)
+            stack = [(d, mk) for d, mk in stack if d < depth]
+            for k, mk in enumerate(marks):
+                stack.append((depth + k, mk))
+        yield i, [m for _, m in stack]
 
 
 def fmt_path(heading: str, path: list) -> str:
-    if not path:
-        return ""
-    if heading.startswith("COMAR") and path and re.fullmatch(r"[A-Z]{1,2}", path[0]):
-        return path[0] + "".join(f"({p})" for p in path[1:])
-    return "".join(f"({p})" for p in path)
+    """['(e)', '(4)'] -> '(e)(4)'; ['B.', '(7)'] -> 'B(7)'; ['(iv)', '1.'] -> '(iv)1'."""
+    return "".join(p if p.startswith("(") else p.rstrip(".") for p in path)
+
+
+def _norm_pin(p: str) -> str:
+    return p.strip("().").lower()
 
 
 def cite_of(heading: str, path: list) -> str:
@@ -518,14 +531,19 @@ def cmd_get(a):
     is_group = out.startswith("# ")
     if pins and not is_group:
         lines = out.split("\n")
-        want = [p.lower() for p in pins]
-        keep = [i for i, p in line_paths(out) if [x.lower() for x in p[:len(want)]] == want]
+        want = [_norm_pin(p) for p in pins]
+        cur_end = next((i for i, l in enumerate(lines) if l.startswith("### Version")), len(lines))
+        keep = [i for i, p in line_paths(out) if i < cur_end and [_norm_pin(x) for x in p[:len(want)]] == want]
         if not keep:
-            sys.exit(f"Subsection {fmt_path(lines[0][3:], pins)} not found in {lines[0][3:]} ({rel}:{first}-{last}).")
+            sys.exit(f"Subsection {''.join('(' + p + ')' for p in pins)} not found in {lines[0][3:]} ({rel}:{first}-{last}).")
         head = [l for l in lines[:6] if l.startswith(("## ", "Source:", "Status:"))]
-        print(f"# file: {rel}:{first + keep[0]}-{first + keep[-1]}  (subsection {fmt_path(lines[0][3:], pins)}"
+        pin_txt = fmt_path(lines[0][3:], dict(line_paths(out))[keep[0]][:len(want)])
+        print(f"# file: {rel}:{first + keep[0]}-{first + keep[-1]}  (subsection {pin_txt}"
               f" of {lines[0][3:]}, lines {first}-{last})\n")
         print("\n".join(head) + "\n\n" + "\n".join(lines[keep[0]:keep[-1] + 1]).rstrip())
+        if cur_end < len(lines):
+            print("\n[Note: this section also has another version (see '### Version:' in the full section); "
+                  "the subsection above is from the current version.]")
         print("\n" + footer())
         return
     note = ""
@@ -537,6 +555,10 @@ def cmd_get(a):
     if note:
         print(note)
     print(out)
+    nv = out.count("\n### Version:")
+    if nv and not is_group:
+        print(f"\n[Note: this section contains {nv + 1} versions; the first is the one marked by its Status line, "
+              "each later one starts with '### Version:' and its effective date.]")
     print("\n" + footer())
 
 
@@ -566,18 +588,21 @@ def cmd_where(a):
 
 def cmd_defs(a):
     term = norm(a.term).strip().strip('"')
-    rx = re.compile(r'"' + re.escape(term).replace(r"\ ", r"\s+") + r'"\s+(means|has the meaning|includes|does not include)', re.I)
+    t = re.escape(term).replace(r"\ ", r"\s+")
+    rx = re.compile(r'"' + t + r's?"(?:\s*(?:,|and|or)\s*"[^"]+")*\s+(means?|has the meaning|have the meanings?|includes?|does not include)', re.I)
+    rx2 = re.compile(r'"[^"\n]+"(?:\s*(?:,|and|or)\s*)"' + t + r's?"\s+(means?|has the meaning|includes?)', re.I)
     n = 0
     for f in files_for(a.scope, None):
         rel = f.relative_to(DATA).as_posix()
         if a.within and a.within.lower() not in rel.lower():
             continue
         text = f.read_text(encoding="utf-8")
-        if not rx.search(text):
+        if not (rx.search(text) or rx2.search(text)):
             continue
         secs = split_sections(text)
         starts = [x[1] for x in secs]
-        for m in rx.finditer(text):
+        found = sorted(list(rx.finditer(text)) + list(rx2.finditer(text)), key=lambda m: m.start())
+        for m in found:
             i = bisect.bisect_right(starts, m.start()) - 1
             if i < 0:
                 continue
@@ -585,9 +610,21 @@ def cmd_defs(a):
             body = text[st:e]
             idx = body.count("\n", 0, m.start() - st)
             path = dict(line_paths(body)).get(idx, [])
-            line = body.split("\n")[idx].strip()
+            blines = body.split("\n")
+            raw = blines[idx]
+            line = raw.strip()
             print(f"{cite_of(h, path)}   {rel}:{text.count(chr(10), 0, m.start()) + 1}")
             print(f"    {line[:400]}{'...' if len(line) > 400 else ''}")
+            if line.endswith(":"):  # list-style definition: show its items
+                ind = len(raw) - len(raw.lstrip(" "))
+                shown = 0
+                for nxt in blines[idx + 1:]:
+                    if not nxt.strip():
+                        continue
+                    if len(nxt) - len(nxt.lstrip(" ")) <= ind or shown >= 12:
+                        break
+                    print(f"    {nxt.rstrip()[:300]}")
+                    shown += 1
             n += 1
             if n >= a.n:
                 print(f"[stopped after {a.n}; narrow with --in or --scope]")
@@ -603,6 +640,26 @@ def first_line(body: str) -> str:
 
 def cmd_toc(a):
     target = a.target.strip()
+    if re.search(r"\d+[A-Z]?(?:\.\d+)?-\d", target) or re.search(r"\d{2}[A-Z]?\.\d{2}\.\d{2,4}\.\d{2}", target):
+        f, rx, err = lookup(split_pinpoint(target)[0])  # a single section/regulation: outline it
+        if not err and rx is not None and rx.pattern.startswith("^## "):
+            text = f.read_text(encoding="utf-8")
+            m = rx.search(text)
+            if m:
+                body = extract(text, m)
+                base = text.count("\n", 0, m.start()) + 1
+                blines = body.split("\n")
+                print(f"### {f.relative_to(DATA).as_posix()}:{base}-{base + len(blines) - 1}  {blines[0][3:]}")
+                prev = None
+                for i, path in line_paths(body):
+                    l = blines[i]
+                    if l.startswith("### "):
+                        print(f"{base + i:7}  {l[4:]}")
+                        prev = None
+                    elif path and path[:a.depth] != prev and _MARK.match(l.lstrip(" ")):
+                        print(f"{base + i:7}  {fmt_path(blines[0], path[:a.depth]):12} {l.strip()[:100]}")
+                        prev = path[:a.depth]
+                return
     m = re.match(r"(?:comar\s*)?(\d{2}[A-Z]?)(?:\.(\d{2}))?(?:\.(\d{2,4}))?$", target, re.I)
     if m and m.group(3):  # a single chapter: list its regulations
         f, rx, err = lookup(f"COMAR {target}")
@@ -668,6 +725,7 @@ def main(argv=None):
     t = sub.add_parser("toc", help="outline of a Code article/title or COMAR title/subtitle")
     t.add_argument("target")
     t.add_argument("title", nargs="?")
+    t.add_argument("--depth", type=int, default=1, help="for a single section: subsection levels to show")
     t.set_defaults(fn=cmd_toc)
     w = sub.add_parser("where", help="turn a grep hit FILE:LINE into a pinpoint citation + Source URL")
     w.add_argument("location")

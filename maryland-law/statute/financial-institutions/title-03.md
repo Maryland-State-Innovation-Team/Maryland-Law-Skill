@@ -22,7 +22,7 @@ Status: IN EFFECT
 
 (g) "Trust company" means an institution that is incorporated under the laws of this State as a trust company.
 
-§3-101. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 3-101 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) In this title the following words have the meanings indicated.
 
@@ -54,7 +54,7 @@ Status: IN EFFECT
 
 Every trust company has the powers granted by, and is subject to, the provisions of this article that relate to trust companies. However, except as provided in § 3-209(b) of this title as to the establishment of branches, the provisions of this article do not repeal, modify, or affect any special right, privilege, or power given by charter to a trust company that was organized and doing business before April 8, 1910.
 
-§3-102. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 3-102 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) Except as provided in subsections (b) and (c) of this section, every trust company has the powers granted by, and is subject to, the provisions of this article that relate to trust companies.
 
@@ -122,7 +122,7 @@ Status: IN EFFECT
 
   (2) Any provision that defines, limits, or denies the preemptive rights of stockholders to acquire additional stock of the State bank or trust company.
 
-§3-202. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 3-202 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) The incorporators shall sign and acknowledge two copies of articles of incorporation.
 
@@ -272,7 +272,7 @@ Status: IN EFFECT
 
   (13) Exercise all of the powers usual in carrying on a banking business.
 
-§3-206. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 3-206 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) Except as otherwise provided in this article, a commercial bank has all of the general powers granted to Maryland corporations under the Maryland General Corporation Law.
 
@@ -356,7 +356,7 @@ In addition to the powers set forth elsewhere in this article, a trust company m
 
   (8) Act as guardian, receiver, or trustee of the estate of any person under order or appointment of a court and as depositary of money paid to the court for the benefit of the person.
 
-§3-207. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 3-207 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) This section does not apply to a nondepository trust company authorized by the Commissioner in accordance with Title 14 of this article to engage in business as:
 
@@ -422,7 +422,7 @@ Status: IN EFFECT
 
 (c) Unless otherwise provided by law, the unimpaired capital and surplus of a commercial bank include its debt instruments issued under § 3-312 of this title.
 
-§3-209. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 3-209 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) (1) Before the Commissioner issues a certificate to do business, the required capital stock and the required surplus shall be paid in full.
 
@@ -514,7 +514,7 @@ Status: IN EFFECT
 
   (3) A nondepository trust company may not obtain a surety bond from any affiliate, as defined in § 5-401 of this article.
 
-§3-211.1. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 3-211.1 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) In this section, "receivership" means a proceeding in which:
 

@@ -174,7 +174,7 @@ Status: IN EFFECT
 
 (g) Beginning in fiscal year 2026, the Governor shall include an annual appropriation to the Fund of at least $16,500,000.
 
-§8-102. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 497 OF 2007 **
+### Version: § 8-102 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 497 OF 2007 **
 
 (a) There is a Senator William H. Amoss Fire, Rescue, and Ambulance Fund.
 

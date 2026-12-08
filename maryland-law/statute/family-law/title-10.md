@@ -584,7 +584,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTER 162 OF 2008 **
 
   (2) deduct fees from the child support payment.
 
-§10-110. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 162 OF 2008 **
+### Version: § 10-110 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 162 OF 2008 **
 
 (a) The Administration may:
 
@@ -1562,7 +1562,7 @@ Status: IN EFFECT
 
   (2) The employer's liability under this subsection shall be in addition to any amounts paid directly or indirectly by the obligor.
 
-§10-129. ** TAKES EFFECT OCTOBER 1, 2028 PER CHAPTER 868 OF 2026 **
+### Version: § 10-129 ** TAKES EFFECT OCTOBER 1, 2028 PER CHAPTER 868 OF 2026 **
 
 (a) (1) Except as provided in paragraph (2) of this subsection and the federal Consumer Credit Protection Act, on receipt of a copy of an earnings withholding order or earnings withholding notice an employer shall, beginning with the next pay period after receipt of the earnings withholding order or earnings withholding notice:
 

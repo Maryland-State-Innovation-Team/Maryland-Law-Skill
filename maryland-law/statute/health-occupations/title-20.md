@@ -328,7 +328,7 @@ Status: IN EFFECT
 
   (2) Presents to the Board satisfactory evidence that the applicant worked as a residential child and youth care practitioner in the State for at least 2 years before October 1, 2015.
 
-§20-302.1. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 640 AND 641 OF 2026 **
+### Version: § 20-302.1 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 640 AND 641 OF 2026 **
 
 (a) To qualify for a certificate as a residential child and youth care practitioner, an applicant shall be an individual who meets the requirements of this section.
 

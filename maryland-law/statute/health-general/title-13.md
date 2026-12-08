@@ -1424,7 +1424,7 @@ Status: IN EFFECT
 
   (2) $500,000.
 
-§13-901. // EFFECTIVE SEPTEMBER 30, 2027 PER CHAPTERS 273 AND 274 OF 2022 //
+### Version: § 13-901 // EFFECTIVE SEPTEMBER 30, 2027 PER CHAPTERS 273 AND 274 OF 2022 //
 
 (a) (1) There is an Organ and Tissue Donation Awareness Fund.
 
@@ -5066,7 +5066,7 @@ Status: IN EFFECT
 
 (c) The Secretary may use up to 20% of Program funds to support research centers, including the University of Maryland Institute for Health Computing, in the collection, analysis, and processing of Program outcome data for the purposes of assessing, maximizing, and improving the effectiveness and clinical utility of the cancer screening funded by the Program.
 
-§13-4006. // EFFECTIVE JUNE 30, 2030 PER CHAPTERS 639 AND 640 OF 2025 //
+### Version: § 13-4006 // EFFECTIVE JUNE 30, 2030 PER CHAPTERS 639 AND 640 OF 2025 //
 
 (a) (1) For fiscal years 2021 through 2024, the Governor shall include at least $100,000 in the annual budget for the Program.
 
@@ -6998,7 +6998,7 @@ Status: IN EFFECT
 
   (3) Any funds generated from the assessment authorized under paragraph (1) of this subsection may be used only for the expenses described in subsection (f) of this section.
 
-§13-5602. // EFFECTIVE DECEMBER 31, 2027 PER CHAPTER 615 OF 2025 //
+### Version: § 13-5602 // EFFECTIVE DECEMBER 31, 2027 PER CHAPTER 615 OF 2025 //
 
 // EFFECTIVE UNTIL DECEMBER 31, 2030 PER CHAPTER 615 OF 2025 //
 

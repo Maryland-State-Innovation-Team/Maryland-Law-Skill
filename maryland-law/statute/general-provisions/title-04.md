@@ -1366,7 +1366,7 @@ Status: IN EFFECT
 
   (3) by an employee or agent of an agency in an investigation or a proceeding relating to the imposition of or indemnification from civil liability under § 21-202.1, § 21-704.1, § 21-706.1, § 21-707.1, § 21-809, § 21-810, § 21-810.1, § 21-1134, § 22-612, or § 24-111.3 of the Transportation Article.
 
-§4-321. ** TAKES EFFECT JULY 1, 2028 PER CHAPTERS 463 AND 464 OF 2025 AND CHAPTER 11 OF THE 2025 SPECIAL SESSION **
+### Version: § 4-321 ** TAKES EFFECT JULY 1, 2028 PER CHAPTERS 463 AND 464 OF 2025 AND CHAPTER 11 OF THE 2025 SPECIAL SESSION **
 
 // EFFECTIVE UNTIL JULY 1, 2029 PER CHAPTERS 463 AND 464 OF 2025 //
 
@@ -1400,7 +1400,7 @@ Status: IN EFFECT
 
   (3) by an employee or agent of an agency in an investigation or a proceeding relating to the imposition of or indemnification from civil liability under § 21-202.1, § 21-704.1, § 21-706.1, § 21-707.1, § 21-809, § 21-810, § 21-810.1, § 21-1134, or § 24-111.3 of the Transportation Article.
 
-§4-321. ** TAKES EFFECT JULY 1, 2029 PER CHAPTERS 463 AND 464 OF 2025 **
+### Version: § 4-321 ** TAKES EFFECT JULY 1, 2029 PER CHAPTERS 463 AND 464 OF 2025 **
 
 (a) In this section, "recorded image" or "recorded images" has the meaning stated in § 21-202.1, § 21-706.1, § 21-809, § 21-810, § 21-810.1, § 21-1134, or § 24-111.3 of the Transportation Article.
 

@@ -478,7 +478,7 @@ Status: IN EFFECT
 
 (e) "Western Maryland code county" means a code county in the Western Maryland class as established under § 9-302 of this article.
 
-§20-401. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-401 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) In this part the following words have the meanings indicated.
 
@@ -562,7 +562,7 @@ Status: IN EFFECT
 
 (b) To the extent this part conflicts with another law that applies to a charter county, the other law shall prevail over this part.
 
-§20-402. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-402 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) This part applies to each county in the State.
 
@@ -600,7 +600,7 @@ Status: IN EFFECT
 
     (ii) may not be part of the annual budget hearing.
 
-§20-403. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-403 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) Except as provided in § 20-404 of this subtitle, a county may impose, by resolution, a hotel rental tax.
 
@@ -660,7 +660,7 @@ Status: IN EFFECT
 
   (3) a unit or instrumentality of a state or the federal government.
 
-§20-404. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-404 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) The hotel rental tax does not apply to the sale of a right to occupy an accommodation as a transient guest at a dormitory or other lodging facility that:
 
@@ -704,7 +704,7 @@ Status: IN EFFECT
 
 (d) The hotel rental tax rate in Washington County is 6%.
 
-§20-405. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-405 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) Subject to this section, the hotel rental tax rate is the rate that the county sets by resolution.
 
@@ -752,7 +752,7 @@ Status: IN EFFECT
 
 (b) A hotel shall hold any hotel rental tax collected in trust for the county that imposes the tax until the hotel pays the tax to that county as required under this part.
 
-§20-406. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-406 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) A hotel or an accommodations provider shall:
 
@@ -778,7 +778,7 @@ Status: IN EFFECT
 
 A person shall pay the hotel rental tax to the hotel when the person pays the transient charge.
 
-§20-407. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-407 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) A person shall pay the hotel rental tax to the hotel or accommodations provider when the person pays the taxable price.
 
@@ -836,7 +836,7 @@ A hotel shall complete, sign, and file a hotel rental tax return with:
 
     (iv) Washington County, on or before the 25th day of each month.
 
-§20-408. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-408 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) A hotel or an accommodations provider shall complete, sign, and file a hotel rental tax return with:
 
@@ -874,7 +874,7 @@ A hotel rental tax return for a county:
 
     (ii) the hotel rental tax required to be collected during the prior calendar month.
 
-§20-409. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-409 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) For a booking transaction that is not facilitated by an accommodations intermediary, a hotel rental tax return for a county:
 
@@ -896,7 +896,7 @@ Status: IN EFFECT
 
 A hotel shall pay to the county the hotel rental tax collected for a calendar month with the return that covers that month.
 
-§20-410. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-410 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) A hotel or an accommodations provider shall pay to the county the hotel rental tax collected for a calendar month with the return that covers that month.
 
@@ -916,7 +916,7 @@ Status: IN EFFECT
 
 (b) In Calvert County, Carroll County, Charles County, St. Mary's County, and Washington County, the county commissioners may determine whether a hotel is eligible to receive a discount.
 
-§20-411. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-411 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) Except in Calvert County, Carroll County, Charles County, St. Mary's County, and Washington County, a hotel, an accommodations intermediary, or an accommodations provider is allowed, for administrative costs, a discount equal to 1.5% of the gross amount of hotel rental tax collected if, on or before the due date, the hotel, accommodations intermediary, or accommodations provider:
 
@@ -948,7 +948,7 @@ Status: IN EFFECT
 
   (2) The county shall treat the fee as a hotel rental tax administrative cost.
 
-§20-413. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-413 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) The Comptroller shall:
 
@@ -1118,7 +1118,7 @@ Status: IN EFFECT
 
 A county shall make the distributions required under this part between the 15th day and the 30th day of each calendar month.
 
-§20-423. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-423 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 A county shall make the distributions required under this part:
 
@@ -1158,7 +1158,7 @@ Status: IN EFFECT
 
   (2) for any other county, 0.5%.
 
-§20-425. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-425 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) If a hotel, an accommodations provider, or an accommodations intermediary fails to pay the hotel rental tax as required under this part, the hotel, accommodations provider, or accommodations intermediary shall pay interest on the unpaid tax from the date on which the hotel, accommodations provider, or accommodations intermediary is required to pay the tax to the date that the tax is paid.
 
@@ -1178,7 +1178,7 @@ Status: IN EFFECT
 
 (b) If a hotel fails to pay the hotel rental tax to Talbot County or Wicomico County within 120 days after the payment is due under § 20-410 of this subtitle, the hotel shall pay a tax penalty of 10% of the unpaid tax.
 
-§20-426. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-426 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) Except in Wicomico County, if a hotel, an accommodations provider, or an accommodations intermediary required to collect the hotel rental tax fails to pay the hotel rental tax to a county within 1 month after the payment is due under § 20-410 of this subtitle, the hotel, accommodations provider, or accommodations intermediary shall pay a tax penalty of 10% of the unpaid tax.
 
@@ -1200,7 +1200,7 @@ Status: IN EFFECT
 
   (2) collectible in the same manner as the property tax may be collected under the Tax - Property Article.
 
-§20-427. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-427 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) A county may file a civil action to collect unpaid hotel rental tax from a hotel or an accommodations provider on booking transactions not facilitated by an accommodations intermediary.
 
@@ -1258,7 +1258,7 @@ Status: IN EFFECT
 
   (2) sell the security and apply the proceeds of the sale to the hotel rental tax due.
 
-§20-428. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-428 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) (1) Subject to paragraph (2) of this subsection, to protect hotel rental tax revenue, a county may require a hotel or an accommodations provider to file security with the county in an amount that the county determines.
 
@@ -1316,7 +1316,7 @@ Status: IN EFFECT
 
     (ii) accommodations other than sleeping accommodations.
 
-§20-431. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-431 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) In this part the following words have the meanings indicated.
 
@@ -1374,7 +1374,7 @@ Status: IN EFFECT
 
   (2) does not impose a tax on a transient charge paid to a hotel.
 
-§20-432. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-432 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) Except as provided in subsections (b), (c), and (d) of this section, a municipality may impose, by ordinance or resolution, a hotel rental tax.
 
@@ -1408,7 +1408,7 @@ Status: IN EFFECT
 
 (b) The hotel rental tax for a municipality may not exceed 2%.
 
-§20-433. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-433 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) Subject to subsection (b) of this section, a municipality shall set the rate of the hotel rental tax.
 
@@ -1434,7 +1434,7 @@ A municipality that imposes a hotel rental tax may:
 
   (3) impose penalties for failure to collect, report, or pay the tax.
 
-§20-434. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-434 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) Except as provided in subsection (b) of this section, a municipality that imposes a hotel rental tax may:
 
@@ -1478,7 +1478,7 @@ Status: IN EFFECT
 
 If a county has the authority under Part I of this subtitle or any other law to impose a tax on transient charges paid to hotels, to accommodate a tax imposed under this part by a municipality, the county may impose a tax rate on transient charges paid to hotels located in the municipality that is lower than the tax rate imposed on transient charges paid to hotels outside the municipality.
 
-§20-436. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-436 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 If a county has the authority under Part I of this subtitle or any other law to impose a hotel rental tax to accommodate a hotel rental tax imposed under this part by a municipality, the county may impose a hotel rental tax rate in the municipality that is lower than the hotel rental tax rate imposed outside the municipality.
 
@@ -1766,7 +1766,7 @@ Status: IN EFFECT
 
   (3) does not offer lodging services to the general public.
 
-§20-603. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 20-603 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) By ordinance, Anne Arundel County may impose a sales or use tax on:
 

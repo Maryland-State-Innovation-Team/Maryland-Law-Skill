@@ -1026,7 +1026,7 @@ Status: IN EFFECT
 
   (2) A registry that is not established by or under contract with the State shall comply with subsections (d) and (e) of this section.
 
-§4-516. // EFFECTIVE SEPTEMBER 30, 2027 PER CHAPTERS 273 AND 274 OF 2022 //
+### Version: § 4-516 // EFFECTIVE SEPTEMBER 30, 2027 PER CHAPTERS 273 AND 274 OF 2022 //
 
 (a) In this section, "qualified nonprofit entity" means a procurement organization exempt from taxation under § 501(c)(3) of the Internal Revenue Code or an entity exempt from taxation under § 501(c)(3) of the Internal Revenue Code that actively functions in a supporting relationship to one or more procurement organizations if the procurement organization or other entity has a board of directors whose members are experienced in:
 

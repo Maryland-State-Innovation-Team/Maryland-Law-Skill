@@ -96,7 +96,7 @@ Status: IN EFFECT
 
   (2) Agricultural lands that are managed consistently with criteria set forth by the Department of Agriculture.
 
-§5-101. ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
+### Version: § 5-101 ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
 
 (a) In this title the following words have the meanings indicated.
 
@@ -262,7 +262,7 @@ Status: IN EFFECT
 
   (8) Developing and enhancing programs with a sustainable forestry component, including a forest mitigation banking system, a carbon credit or carbon sequestration program, a clean water credit trading system, an environmental services credit trading program, and a renewable energy credit trading system.
 
-§5-102. ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
+### Version: § 5-102 ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
 
 (a) The General Assembly finds that:
 
@@ -1378,7 +1378,7 @@ Status: IN EFFECT
 
   (4) Up to $100,000 for the Maryland Recreation Communication Boards Pilot Program.
 
-§5-221. // EFFECTIVE JUNE 30, 2028 PER CHAPTER 568 OF 2024 //
+### Version: § 5-221 // EFFECTIVE JUNE 30, 2028 PER CHAPTER 568 OF 2024 //
 
 (a) In this section, "Fund" means the Park System Capital Improvements and Acquisition Fund.
 
@@ -5198,7 +5198,7 @@ AGREEMENT
 
 recreational or educational purpose as defined in the Natural Resources Article
 
-§ 5-1101, I agree to adhere to every law, observe every safety precaution and
+### Version: § 5-1101 , I agree to adhere to every law, observe every safety precaution and
 
 practice, take every precaution against fire, and assume all responsibility and
 
@@ -6112,7 +6112,7 @@ Being all the same land described as the third tract of land in a deed dated Oct
 
 Beginning at a point, said point indicated as monument number 75 on a plat of survey by the United States Department of Agriculture titled "Survey of Land Purchased, Project LU-MD-38-2, Garrett County Maryland", said point also having coordinate values of north 756159.75, east 686447.24 (Maryland State plane grid system NAD83), then running on the westernmost right of way of Hetrick Road in a southerly direction to a rebar and cap at corner 76, then leaving said right of way and running with the boundary of Savage River State Forest south 78 degrees 30 minutes 46 seconds west 228.83 feet to a pipe at corner 77, then south 02 degrees 13 minutes 50 seconds east 1305.63 feet to a pipe at corner 78, then north 77 degrees 17 minutes 46 seconds west 178.57 feet to a pipe at corner 79, then south 23 degrees 44 minutes 09 seconds west 489.1 feet to a pipe at corner 80, then south 58 degrees 36 minutes 46 seconds east 629.61 feet to a pipe at corner 81, then south 08 degrees 06 minutes 42 seconds west 389.15 feet to a pipe at corner 82, then south 06 degrees 32 minutes 25 seconds east 1256.9 feet to a point, then leaving said State Forest Boundary and running south 85 degrees 43 minutes 50 seconds west 744.6 feet to a point, then south 04 degrees 06 minutes 14 seconds west 666.8 feet to a pipe at corner 84, then running with the boundary of Savage River State Forest south 83 degrees 30 minutes 53 seconds west 1327.86 feet to a pipe at corner 85, then north 02 degrees 28 minutes 42 seconds west 427.07 feet to a pipe at corner 86, then north 82 degrees 06 minutes 26 seconds west 626.63 feet to a pipe at corner 87, then north 16 degrees 14 minutes 06 seconds west 1969.51 feet to a pipe at corner 88, then leaving said State Forest Boundary and running north 23 degrees 23 minutes 35 seconds west 285.4 feet to a point on the easternmost edge of a woods road, then running with the easternmost edge of said woods road in a northerly direction to a point on the northernmost boundary of Savage River State Forest and the Maryland-Pennsylvania state line, said point having coordinate values north 756220.05, east 682835.04 (Maryland State plane grid system NAD83), then running with said boundary line in an easterly direction to the point of beginning.
 
-§5-1203. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 572 OF 2025 **
+### Version: § 5-1203 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 572 OF 2025 **
 
 (a) (1) In order to assure that an increasing population, accompanied by expanding settlement and growing mechanization, does not occupy and modify all areas within the State, leaving no lands designated for preservation and protection in their natural condition, it is the policy of the General Assembly to secure for the people of present and future generations the benefits of an enduring resource of State wildlands.
 
@@ -7448,7 +7448,7 @@ Status: IN EFFECT
 
 (qq) "Whip" means an unbranched woody plant greater than 24 inches in height and having a diameter of less than 1 inch caliper measured at 2 inches above the root collar.
 
-§5-1601. ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
+### Version: § 5-1601 ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
 
 (a) In this subtitle the following words have the meanings indicated.
 
@@ -7640,7 +7640,7 @@ Status: IN EFFECT
 
 (d) For an application for subdivision or sediment and erosion control or grading for a site with more than 50% of the net tract area governed by Title 8, Subtitle 18 of this article, the Department or local authority may allow an applicant to extend critical area forest protection measures instead of meeting the requirements of this subtitle.
 
-§5-1602. ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
+### Version: § 5-1602 ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
 
 (a) Except as provided in subsection (b) of this section, this subtitle shall apply to any public or private subdivision plan or application for a grading or sediment control permit by any person, including a unit of State or local government on areas 40,000 square feet or greater.
 
@@ -7762,7 +7762,7 @@ Status: IN EFFECT
 
 (g) A local authority or the Department in its administration of a State forest conservation program in jurisdictions which do not have an approved local program in effect may establish reasonable and appropriate procedures for the recovery of all costs incurred in the development, implementation, administration, and enforcement of the local forest conservation program or the State forest conservation program for jurisdictions without an approved forest conservation program.
 
-§5-1603. ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
+### Version: § 5-1603 ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
 
 (a) (1) A unit of local government having planning and zoning authority shall develop a local forest conservation program:
 
@@ -7970,7 +7970,7 @@ Status: IN EFFECT
 
 (g) A unit of local government with planning and zoning authority may adopt forest conservation thresholds and afforestation and reforestation requirements as part of its local forest conservation program that are more stringent than the forest conservation thresholds and afforestation and reforestation requirements in this section.
 
-§5-1606. ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
+### Version: § 5-1606 ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
 
 (a) (1) For the following land use categories, tracts having less than 20% of the net tract area in forest cover shall be afforested up to 20% of the net tract area:
 
@@ -8170,7 +8170,7 @@ Status: IN EFFECT
 
 (f) An owner may place land that is forested, afforested, or reforested under this subtitle in the forest conservation and management program under § 8-211 et seq. of the Tax - Property Article or in a forest management plan prepared by a licensed forester and approved by the local authority or the State. Reforestation shall be required when the final regeneration harvest is complete or if determined to be necessary due to the lack of adequate natural regeneration.
 
-§5-1607. ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
+### Version: § 5-1607 ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
 
 (a) The preferred sequence for afforestation and reforestation shall be established by the State or local authority in accordance with the following after all techniques for retaining existing forest cover on-site have been exhausted:
 
@@ -8464,7 +8464,7 @@ Status: IN EFFECT
 
   (2) A mitigation bank that requires construction shall maintain sufficient credits in reserve to cover anticipated expenses of completion of the mitigation bank.
 
-§5-1610.1. ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
+### Version: § 5-1610.1 ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 457 OF 2024 **
 
 (a) The Department shall develop standards and adopt regulations for the creation and use of forest mitigation banks, including criteria for tracking, crediting, maintaining, bonding, and reporting mitigation bank activities.
 

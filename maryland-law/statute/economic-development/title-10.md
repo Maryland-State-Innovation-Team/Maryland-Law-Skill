@@ -7408,7 +7408,7 @@ Status: IN EFFECT
 
 (e) Maryland Sports is encouraged to promote private fund-raising by maintaining relationships with each affiliated foundation established under § 10-612 of this subtitle.
 
-§10-611. ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 376 OF 2026 **
+### Version: § 10-611 ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 376 OF 2026 **
 
 (a) There is an office known as Maryland Sports in the Authority.
 
@@ -7614,7 +7614,7 @@ Status: IN EFFECT
 
 (h) In any fiscal year, after providing the budget committees of the General Assembly an opportunity for review and comment, the Authority may grant up to $500,000 of the Authority's available nonbudgeted money to affiliated foundations established under this section.
 
-§10-612. ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 376 OF 2026 **
+### Version: § 10-612 ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 376 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 
@@ -7698,7 +7698,7 @@ Status: IN EFFECT
 
 (e) The Authority may adopt regulations to carry out this section.
 
-§10-612.1. ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 376 OF 2026 **
+### Version: § 10-612.1 ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 376 OF 2026 **
 
 (a) In this section, "Fund" means the Michael Erin Busch Sports Fund.
 

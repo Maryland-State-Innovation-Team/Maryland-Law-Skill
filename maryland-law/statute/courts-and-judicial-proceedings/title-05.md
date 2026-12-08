@@ -652,7 +652,7 @@ Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcj&sec
 
     (vi) The Tri-County Council for Western Maryland.
 
-§5-301. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 296 OF 2016 **
+### Version: § 5-301 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 296 OF 2016 **
 
 (a) In this subtitle the following words have the meanings indicated.
 

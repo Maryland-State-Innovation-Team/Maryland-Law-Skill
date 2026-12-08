@@ -1288,7 +1288,7 @@ Status: IN EFFECT
 
 (s) "Subscriber" means a person covered for benefits under a preferred provider insurance policy issued by a person that is not an insurer.
 
-§14-201. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 736 AND 737 OF 2026 **
+### Version: § 14-201 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 736 AND 737 OF 2026 **
 
 (a) In this subtitle the following words have the meanings indicated.
 
@@ -1554,7 +1554,7 @@ Status: IN EFFECT
 
   (4) the insured paid the nonpreferred provider the full amount due at the time of service.
 
-§14-205.3. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 736 AND 737 OF 2026 **
+### Version: § 14-205.3 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 736 AND 737 OF 2026 **
 
 (a) This section does not apply to on-call physicians or hospital-based physicians.
 

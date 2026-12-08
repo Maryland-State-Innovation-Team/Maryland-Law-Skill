@@ -3276,7 +3276,7 @@ Status: IN EFFECT
 
   (2) An individual subject to a license suspension under this subsection may request a hearing as provided for a suspension or revocation under Title 12, Subtitle 2 of this article.
 
-§16-404. // EFFECTIVE JUNE 30, 2031 PER CHAPTERS 869 AND 870 OF 2026 //
+### Version: § 16-404 // EFFECTIVE JUNE 30, 2031 PER CHAPTERS 869 AND 870 OF 2026 //
 
 (a) The Administration shall take the following actions for points accumulated within any 2-year period:
 

@@ -1070,7 +1070,7 @@ Status: IN EFFECT
 
   (6) any other items the Secretary deems relevant to the successful implementation of the project.
 
-§3.5-309. // EFFECTIVE JUNE 30, 2031 PER CHAPTERS 436 AND 437 OF 2026 //
+### Version: § 3.5-309 // EFFECTIVE JUNE 30, 2031 PER CHAPTERS 436 AND 437 OF 2026 //
 
 (a) There is an Information Technology Investment Fund.
 

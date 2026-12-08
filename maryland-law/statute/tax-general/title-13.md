@@ -276,7 +276,7 @@ In this subtitle, "tax information" means:
 
     (xix) a transportation services assessment return.
 
-§13-201. **TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026**
+### Version: § 13-201 **TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026**
 
 In this subtitle, "tax information" means:
 
@@ -838,7 +838,7 @@ Status: IN EFFECT
 
   (2) shall mail to the person a notice of final determination.
 
-§13-508. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 13-508 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) Within 30 days after the date on which a notice of assessment of the admissions and amusement tax, alcoholic beverage tax, boxing and wrestling tax, digital advertising gross revenues tax, hotel rental tax, income tax, motor carrier tax, motor fuel tax, public service company franchise tax, financial institution franchise tax, sales and use tax, or tobacco tax is mailed, a person or governmental unit against which the assessment is made may submit to the tax collector:
 
@@ -888,7 +888,7 @@ Status: IN EFFECT
 
 (d) The Comptroller's refusal to enter an order under subsection (a) of this section shall be final and not subject to appeal.
 
-§13-509. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
+### Version: § 13-509 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 6 OF 2026 **
 
 (a) Notwithstanding a person's failure to file a timely application for revision or claim for refund of an assessment of the admissions and amusement tax, alcoholic beverage tax, boxing and wrestling tax, digital advertising gross revenues tax, hotel rental tax, income tax, motor carrier tax, motor fuel tax, sales and use tax, or tobacco tax under § 13-508(a) of this subtitle, the Comptroller or the Comptroller's designee may issue an order decreasing or abating an assessment to correct an erroneous assessment.
 

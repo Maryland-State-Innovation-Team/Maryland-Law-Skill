@@ -790,7 +790,7 @@ Status: IN EFFECT
 
   (3) The Department of Agriculture and the Department of the Environment may enter into agreements with appropriate federal and local governmental entities to assist in administering this subtitle.
 
-§8-704. // EFFECTIVE JUNE 30, 2026 PER CHAPTER 120 OF 2021 //
+### Version: § 8-704 // EFFECTIVE JUNE 30, 2026 PER CHAPTER 120 OF 2021 //
 
 (a) (1) Except as provided in paragraph (2) of this subsection, State cost sharing in any project may be made available for up to 87.5% of eligible costs, not to exceed a dollar amount of up to $200,000 as determined by a regulation adopted jointly by the Secretary of Agriculture and the Secretary of the Environment.
 

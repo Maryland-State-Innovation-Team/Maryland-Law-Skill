@@ -678,7 +678,7 @@ The Council shall:
 
   (2) Submit, in coordination with the Commission on Behavioral Health Care Treatment and Access, an annual report to the Governor and, in accordance with § 2-1257 of the State Government Article, the General Assembly on or before December 31 of each year.
 
-§7.5-305. // EFFECTIVE JUNE 30, 2027 PER CHAPTERS 41 AND 42 OF 2024 //
+### Version: § 7.5-305 // EFFECTIVE JUNE 30, 2027 PER CHAPTERS 41 AND 42 OF 2024 //
 
 The Council shall:
 
@@ -864,7 +864,7 @@ Status: IN EFFECT
 
 (i) "Telephone company" has the meaning stated in § 1-101 of the Public Utilities Article.
 
-§7.5-5A-01. ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 780 AND 781 OF 2024 **
+### Version: § 7.5-5A-01 ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 780 AND 781 OF 2024 **
 
 (a) In this subtitle the following words have the meanings indicated.
 
@@ -968,7 +968,7 @@ Status: IN EFFECT
 
 (m) After making the distribution required by subsection (l) of this section, the Comptroller shall deposit the 9-8-8 fee revenue in the Fund.
 
-§7.5-5A-02. ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 780 AND 781 OF 2024 **
+### Version: § 7.5-5A-02 ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 780 AND 781 OF 2024 **
 
 (a) There is a 9-8-8 Trust Fund.
 
@@ -1158,7 +1158,7 @@ On or before December 1 each year, the Department shall submit a report to the L
 
   (5) The reasons funds identified under item (4) of this section were not spent.
 
-§7.5-5A-04. ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 780 AND 781 OF 2024 **
+### Version: § 7.5-5A-04 ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 780 AND 781 OF 2024 **
 
 On or before December 1 each year, the Department shall submit a report to the Legislative Policy Committee, the Senate Budget and Taxation Committee, and the House Appropriations Committee, in accordance with § 2-1257 of the State Government Article, that includes for the immediately preceding fiscal year a detailed description of:
 

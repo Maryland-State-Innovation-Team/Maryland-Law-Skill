@@ -37,10 +37,11 @@ and conversely search `regs/` for a statute number (e.g. `grep -rln "8-203" regs
 | Schools, teachers, compulsory attendance, higher education, school discipline | `education` | 13A State Board of Ed.; 13B Higher Ed. |
 | Child care centers, family child care | `education` (Title 9.5) | 13A.15-13A.18 |
 | Elections, voter registration, campaign finance, petitions | `election-law` | 33 State Board of Elections |
-| Environment: air, water, stormwater, wetlands, lead paint, waste, wells, septic | `environment` (Title 4 water/stormwater; 6 lead; 9 water supply/sewage; 2 air) | 26 Environment (26.16 lead; 26.17 water mgmt) |
+| Environment: air, water, stormwater, wetlands, lead paint, waste, wells, septic | `environment` (Title 4 water/stormwater; 6 lead; 9 water supply/sewage; 2 air) | 26 Environment (26.04.02-.03 septic/on-site sewage; 26.16 lead; 26.17 water mgmt/stormwater) |
 | Fishing, hunting, boating, forests, parks, Chesapeake Bay Critical Area | `natural-resources` (Title 8 waters/critical area) | 08 Natural Resources; 27 Critical Area Commission |
 | Farming, pesticides, animals, veterinarians, spay/neuter | `agriculture` | 15 Agriculture |
 | Alcohol, cannabis licensing | `alcoholic-beverages-and-cannabis` (cannabis: Title 36) | 14.17 Cannabis Admin.; 03.02 |
+| Tobacco and vapes (sales age, retailer licensing) | `criminal-law` Title 10 (§ 10-107); `business-regulation` Title 16.7; `health-general` § 24-305 | 03.02.02 tobacco tax; indoor smoking bans 10.19.04, 09.12.23 |
 | Cannabis possession (criminal/civil) | `criminal-law` (§ 5-601, 5-601.1) | |
 | Income tax, sales tax, estate/inheritance tax | `tax-general` (Title 10 income; 11 sales; 7 estate/inheritance) | 03 Comptroller |
 | Property tax, assessments, homestead credit, tax sales | `tax-property` | 18 Assessments & Taxation |
@@ -62,7 +63,10 @@ and conversely search `regs/` for a statute number (e.g. `grep -rln "8-203" regs
 - **Use statutory words, not everyday words.** "sick leave" -> `earned sick and safe leave`; "cell phone" ->
   `handheld telephone` (texting: `text messaging`); "my landlord punished me for complaining" ->
   `retaliatory action`; "mandated reporter" -> `reason to believe` `abuse or neglect`; "ID" -> `identification card`;
-  "permit to carry" -> `wear, carry, or transport a handgun`; "records request" -> `custodian` `application`; "drunk driving" -> `under the influence of alcohol per se`;
+  "permit to carry" -> `wear, carry, or transport a handgun`; "records request" -> `custodian` `application`;
+  "late fee" -> `penalty for the late payment`; "vape" -> `electronic smoking device`; "septic" ->
+  `on-site sewage disposal` / `percolation`; "dog bite" -> `owner of a dog` `rebuttable presumption`;
+  "final paycheck" -> `termination of employment` `wages due`; "fired/laid off" -> `discharge`; "drunk driving" -> `under the influence of alcohol per se`;
   "sue" -> `civil action`; "landlord keeps my deposit" -> `security deposit`; "fired" -> `discharge`;
   "kids" -> `minor` / `child`; "car" -> `motor vehicle`; "cops" -> `law enforcement officer`; "gun" ->
   `firearm` / `handgun`; "public records request" -> `custodian` `public record` `inspect`; "weed" ->
@@ -80,13 +84,20 @@ and conversely search `regs/` for a statute number (e.g. `grep -rln "8-203" regs
   `grep -rn -i "per se" statute/transportation/title-21.md`. Numbers in the text are written as digits
   ("45 days", "$5,000", "0.08") except some older text ("three years").
 - **Grep the COMAR index** (`regs/INDEX.md`) for agency programs: it holds every chapter heading,
-  e.g. `grep -i "food service\|swimming pool" regs/INDEX.md`.
+  e.g. `grep -i "food service\|swimming pool" regs/INDEX.md`. Scope by title so other agencies'
+  look-alike chapters don't crowd the output: `grep -i sewage regs/INDEX.md | grep "^- 26\."`.
+- **Finding regulations that implement a statute**: COMAR writes citations without a space (`§10-213(f)`)
+  and often paraphrases instead of citing, so try `grep -rn "10-208" regs/28-*/` and the chapter's
+  `Authority:` line, then fall back to `toc` of the likely chapter.
 - **Use definitions sections.** Most subtitles start with `In this subtitle the following words have the
   meanings indicated.` Use `mdlaw.py defs "security deposit"`, or grep unanchored (definitions are indented
   and numbered): `grep -rn -i '"security deposit" means' statute/`. Operative numbers often live in a
   definition (e.g. a "personal use amount"), and some articles keep definitions in a separate title
   (Transportation Title 11 defines terms used in the Vehicle Law; Criminal Law § 5-101 for drug terms).
-- **Outline unfamiliar territory**: `mdlaw.py toc real-property 8` shows the first line of every section.
+- **Outline unfamiliar territory**: `mdlaw.py toc real-property 8` shows the first line of every section;
+  `mdlaw.py toc "TP 14-833"` outlines one long section's subsections (`--depth 2` for more), which beats
+  printing 200 lines. Some sections are mostly tables (e.g. the child support schedule in FL § 12-204) -
+  outline them and `get` the subsection you need.
 - **Follow cross-references** ("as defined in § 9-101 of the State Government Article") with
   `mdlaw.py get "State Government § 9-101"`.
 
@@ -106,9 +117,10 @@ and conversely search `regs/` for a statute number (e.g. `grep -rln "8-203" regs
 
 - Read the **entire section**, including exceptions ("Except as provided in subsection (c)..."),
   applicability ("This section does not apply to..."), and effective/termination notes
-  (`IN EFFECT`, `// EFFECTIVE UNTIL ... //`). `Status: IN EFFECT` means the MGA site marks this as the
-  current version - usually because a different version has a future or past effective date; only the
-  current version is included here, so mention that a change may be scheduled.
+  (`IN EFFECT`, `// EFFECTIVE UNTIL ... //`). `Status: IN EFFECT` marks the version in force today. When a change
+  is already enacted, the **future version follows in the same section** under a line like
+  `### Version: § 10-110 // EFFECTIVE SEPTEMBER 30, 2030 PER CHAPTER 181 OF 2025 //`. Quote the current
+  version and mention the scheduled change. Pinpoint `get` returns the current version only.
 - Check whether a **county or municipal** rule may also apply (e.g. Montgomery County and Baltimore City
   have their own landlord-tenant and minimum wage laws). This data has state law only.
 - Statutes often authorize amounts that change by schedule (e.g. minimum wage, fees indexed to

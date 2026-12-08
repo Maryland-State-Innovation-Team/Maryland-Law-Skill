@@ -5472,7 +5472,7 @@ Status: IN EFFECT
 
 (g) In consultation with the Aquaculture Coordinating Council, the Department shall establish by regulation the hours for harvesting shellfish within leased areas.
 
-§4-11A-10. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 255 OF 2026 //
+### Version: § 4-11A-10 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 255 OF 2026 //
 
 (a) A leaseholder shall:
 

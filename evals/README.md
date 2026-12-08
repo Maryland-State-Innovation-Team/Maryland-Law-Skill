@@ -54,6 +54,22 @@ Friction reported, and what changed:
 | Read the topic map up front | SKILL.md step 1 now says so |
 | Data version for the disclaimer | printed in every `mdlaw.py` footer |
 
-### Agent evaluation, round 2 (held-out set)
+### Agent evaluation, round 2 (held-out set, 3 agents x 6 questions, after the round-1 changes)
 
-See the table appended below after the run.
+- **18/18** answers cited the controlling provision and stated the gold fact (e.g. 70 mph interstate
+  cap, 5% late-fee cap, 180-day emergency regulation limit, three-fifths veto override, 1:3 infant ratio).
+- ~3.7 tool calls per question (range 2-6), plus 2 for reading SKILL.md and the search guide.
+- Agents also flagged apparent drafting inconsistencies in the source text (e.g. HG § 24-305(b)(3)(ii)
+  "including the assistance" vs. BR § 16.7-204.1(b)(2)(ii) "without the assistance" of a device;
+  COMAR 10.17.01.02B(25)(f)(v) cross-reference). These are reproduced as published, not corrected.
+
+Friction reported, and what changed:
+
+| Feedback | Change |
+|---|---|
+| Sections with a future version (e.g. CR § 10-110 effective 2030) - pinpoint `get` ran into it; guide wrongly said only the current version is included | builder now marks `### Version: § 10-110 // EFFECTIVE ... //`; pinpoints stay in the current version; `get` notes other versions; guide corrected |
+| Malformed pinpoints `§ 8A-404(1)(2)`, `(g)(1)(iv)(5)` | nesting fixed for unlettered lead-ins; `1.`/`A.` levels print without parentheses (`(g)(1)(iv)5`, `B(7)`) |
+| `defs` missed `"X" and "Y" mean`; printed only the first line of list definitions | both fixed |
+| Long sections (TP § 14-833, FL § 12-204 schedule) needed sed/grep outlines | `toc "TP 14-833" [--depth 2]` outlines a section |
+| "late fee" vs. `penalty for the late payment`; vape, septic, dog bite vocabulary | synonyms added |
+| COMAR index grep crowded by other titles; COMAR cites statutes without a space | tips added |

@@ -230,7 +230,7 @@ Status: IN EFFECT
 
   (8) The cost of the contract with the vendor to operate the installment payment program shall be paid entirely by reasonable fees imposed on homeowners enrolled in the program.
 
-§2-112. ** TAKES EFFECT MAY 1, 2027 PER CHAPTER 108 OF 2025 **
+### Version: § 2-112 ** TAKES EFFECT MAY 1, 2027 PER CHAPTER 108 OF 2025 **
 
 ** IN EFFECT UNTIL JULY 1, 2027 PER CHAPTERS 718 AND 719 OF 2026 **
 
@@ -320,7 +320,7 @@ Status: IN EFFECT
 
   (8) The cost of the contract with the vendor to operate the installment payment program shall be paid entirely by reasonable fees imposed on homeowners enrolled in the program.
 
-§2-112. ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 718 AND 719 OF 2026 **
+### Version: § 2-112 ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 718 AND 719 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 

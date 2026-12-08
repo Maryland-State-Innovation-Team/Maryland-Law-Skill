@@ -700,7 +700,7 @@ The Board shall:
 
   (4) perform other functions that are consistent with the intent of this subtitle.
 
-§13-504. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 74 OF 2021 //
+### Version: § 13-504 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 74 OF 2021 //
 
 The Board shall:
 

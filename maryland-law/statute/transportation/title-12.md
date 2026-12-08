@@ -434,7 +434,7 @@ Status: IN EFFECT
 
     (ii) A law enforcement agency that receives recorded images or associated data under subparagraph (i)3 of this paragraph is subject to the prohibitions and requirements of this section.
 
-§12-113.1. // EFFECTIVE JUNE 30, 2028 PER CHAPTER 712 OF 2025 //
+### Version: § 12-113.1 // EFFECTIVE JUNE 30, 2028 PER CHAPTER 712 OF 2025 //
 
 // EFFECTIVE UNTIL JULY 1, 2029 PER CHAPTERS 463 AND 464 OF 2025 //
 
@@ -546,7 +546,7 @@ Status: IN EFFECT
 
     (ii) A law enforcement agency that receives recorded images or associated data under subparagraph (i)3 of this paragraph is subject to the prohibitions and requirements of this section.
 
-§12-113.1. ** TAKES EFFECT JULY 1, 2029 PER CHAPTERS 463 AND 464 OF 2025 **
+### Version: § 12-113.1 ** TAKES EFFECT JULY 1, 2029 PER CHAPTERS 463 AND 464 OF 2025 **
 
 (a) (1) In this section the following words have the meanings indicated.
 

@@ -576,7 +576,7 @@ Status: IN EFFECT
 
 (l) The addition under subsection (a) of this section includes any amount deducted as a donation, as defined under § 10-736 or § 10-749 of this title, to the extent that the amount of the donation is included in an application for a credit that is certified under § 10-736 or § 10-749 of this title.
 
-§10-204. // EFFECTIVE DECEMBER 31, 2028 PER CHAPTER 77 OF 2022 //
+### Version: § 10-204 // EFFECTIVE DECEMBER 31, 2028 PER CHAPTER 77 OF 2022 //
 
 (a) To the extent excluded from federal adjusted gross income, the amounts under this section are added to the federal adjusted gross income of a resident to determine Maryland adjusted gross income.
 
@@ -1674,7 +1674,7 @@ Status: IN EFFECT
 
 (cc) For a taxable year beginning after December 31, 2024, the subtraction under subsection (a) of this section includes the amount of tuition assistance provided to students who are eligible dependents or surviving spouses of fallen transportation workers in accordance with Title 18, Subtitle 40 of the Education Article.
 
-§10-208. // EFFECTIVE JUNE 30, 2027 PER CHAPTER 784 OF 2024 //
+### Version: § 10-208 // EFFECTIVE JUNE 30, 2027 PER CHAPTER 784 OF 2024 //
 
 // EFFECTIVE UNTIL JUNE 30, 2029 PER CHAPTERS 5 AND 6 OF 2022 //
 
@@ -2156,7 +2156,7 @@ Status: IN EFFECT
 
 (bb) For a taxable year beginning after December 31, 2024, the subtraction under subsection (a) of this section includes the amount of tuition assistance provided to students who are eligible dependents or surviving spouses of fallen transportation workers in accordance with Title 18, Subtitle 40 of the Education Article.
 
-§10-208. // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 5 AND 6 OF 2022 //
+### Version: § 10-208 // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 5 AND 6 OF 2022 //
 
 (a) In addition to the modification under § 10-207 of this subtitle, the amounts under this section are subtracted from the federal adjusted gross income of a resident to determine Maryland adjusted gross income.
 
@@ -3250,7 +3250,7 @@ Status: IN EFFECT
 
 (c) In the case of a regulated investment company, the subtraction under subsection (a) of this section includes an amount equal to the exempt-interest dividends paid by the company that are attributable to amounts received by the company that are included in the addition modification for dividends and interest from state or local obligations of another state under § 10-305(d)(1) of this subtitle.
 
-§10-308. // EFFECTIVE JUNE 30, 2027 PER CHAPTER 784 OF 2024 //
+### Version: § 10-308 // EFFECTIVE JUNE 30, 2027 PER CHAPTER 784 OF 2024 //
 
 (a) In addition to the modification under § 10-307 of this subtitle, the amounts under this section are subtracted from the federal taxable income of a corporation to determine Maryland modified income.
 
@@ -7244,7 +7244,7 @@ Status: IN EFFECT
 
     (ii) any agent of the limited liability company or limited liability partnership who is required to withhold and pay the income tax.
 
-§10-906. ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
+### Version: § 10-906 ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
 
 (a) Except as provided in § 10-907 of this subtitle, each employer or payor shall:
 

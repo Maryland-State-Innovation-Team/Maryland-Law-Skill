@@ -546,7 +546,7 @@ Status: IN EFFECT
 
   (2) The Maryland Department of Health may use money received under this subsection only for the purpose of funding drug treatment and education programs.
 
-§7-302. // EFFECTIVE JUNE 30, 2028 PER CHAPTER 712 OF 2025 //
+### Version: § 7-302 // EFFECTIVE JUNE 30, 2028 PER CHAPTER 712 OF 2025 //
 
 // EFFECTIVE UNTIL SEPTEMBER 30, 2028 PER CHAPTER 610 OF 2023 //
 
@@ -674,7 +674,7 @@ Status: IN EFFECT
 
   (2) The Maryland Department of Health may use money received under this subsection only for the purpose of funding drug treatment and education programs.
 
-§7-302. // EFFECTIVE SEPTEMBER 30, 2028 PER CHAPTER 610 OF 2023 //
+### Version: § 7-302 // EFFECTIVE SEPTEMBER 30, 2028 PER CHAPTER 610 OF 2023 //
 
 // EFFECTIVE UNTIL JUNE 30, 2029 PER CHAPTER 678 OF 2024 AND CHAPTER 569 OF 2026 //
 
@@ -800,7 +800,7 @@ Status: IN EFFECT
 
   (2) The Maryland Department of Health may use money received under this subsection only for the purpose of funding drug treatment and education programs.
 
-§7-302. // EFFECTIVE JUNE 30, 2029 PER CHAPTER 678 OF 2024 //
+### Version: § 7-302 // EFFECTIVE JUNE 30, 2029 PER CHAPTER 678 OF 2024 //
 
 // EFFECTIVE UNTIL JUNE 30, 2030 PER CHAPTER 582 OF 2025 //
 
@@ -912,7 +912,7 @@ Status: IN EFFECT
 
   (2) The Maryland Department of Health may use money received under this subsection only for the purpose of funding drug treatment and education programs.
 
-§7-302. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 582 OF 2025 //
+### Version: § 7-302 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 582 OF 2025 //
 
 (a) Except as provided in subsections (b) through (g) of this section, the clerks of the District Court shall:
 

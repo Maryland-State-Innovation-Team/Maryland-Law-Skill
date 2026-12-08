@@ -390,7 +390,7 @@ Status: IN EFFECT
 
   (2) Any money in the Insufficiency Assessment Reserve Fund from a previous year shall be paid to the Fund on December 31 of each year.
 
-§20-405. ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 741 AND 742 OF 2026 **
+### Version: § 20-405 ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 741 AND 742 OF 2026 **
 
 // EFFECTIVE UNTIL JUNE 30, 2029 PER CHAPTERS 741 AND 742 OF 2026 //
 
@@ -426,7 +426,7 @@ Status: IN EFFECT
 
   (2) Any money in the Insufficiency Assessment Reserve Fund from a previous year shall be paid to the Fund on December 31 of each year.
 
-§20-405. // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 741 AND 742 OF 2026 //
+### Version: § 20-405 // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 741 AND 742 OF 2026 //
 
 (a) In this section, "net direct written premiums" means direct gross premiums written on all policies of motor vehicle liability insurance and motor vehicle physical damage insurance less return premiums or dividends paid or credited to policyholders with respect to those policies.
 
@@ -816,7 +816,7 @@ meets the requirements of § 27-216 of this article.
 
     (ii) be submitted in accordance with § 2-1257 of the State Government Article.
 
-§20-507. ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 741 AND 742 OF 2026 **
+### Version: § 20-507 ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 741 AND 742 OF 2026 **
 
 // EFFECTIVE UNTIL JUNE 30, 2029 PER CHAPTERS 741 AND 742 OF 2026 //
 
@@ -902,7 +902,7 @@ meets the requirements of § 27-216 of this article.
 
     (ii) be submitted in accordance with § 2-1257 of the State Government Article.
 
-§20-507. // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 741 AND 742 OF 2026 //
+### Version: § 20-507 // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 741 AND 742 OF 2026 //
 
 (a) Subject to the authority of the Commissioner to determine whether rates are excessive, inadequate, or unfairly discriminatory, as provided in Title 11, Subtitle 2 or Subtitle 3 of this article, the Executive Director shall determine the premiums to be charged on policies issued by the Fund.
 

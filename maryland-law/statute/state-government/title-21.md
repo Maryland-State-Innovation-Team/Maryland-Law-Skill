@@ -116,7 +116,7 @@ Status: IN EFFECT
 
     (ii) if appropriate, forward a recommendation made under item (i) of this item to the Maryland Department of Health for inclusion in the database.
 
-§21-106. // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTER 166 OF 2026 //
+### Version: § 21-106 // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTER 166 OF 2026 //
 
 (a) The Secretary shall:
 

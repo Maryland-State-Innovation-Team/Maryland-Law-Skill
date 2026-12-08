@@ -3912,7 +3912,7 @@ Status: IN EFFECT
 
     (ii) Submitted to the Senate Finance Committee and the House Health and Government Operations Committee in accordance with § 2-1257 of the State Government Article.
 
-§19-214.2. // EFFECTIVE JUNE 30, 2028 PER CHAPTER 750 OF 2025 //
+### Version: § 19-214.2 // EFFECTIVE JUNE 30, 2028 PER CHAPTER 750 OF 2025 //
 
 (a) (1) Each hospital annually shall submit to the Commission:
 
@@ -4424,7 +4424,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTERS 244 AND 245 OF 2008 **
 
   (3) On request of the Secretary, assist in the implementation of federally approved model programs.
 
-§19-219. ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 244 AND 245 OF 2008 **
+### Version: § 19-219 ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 244 AND 245 OF 2008 **
 
 (a) The Commission may review the costs, and rates, quality, and efficiency of facility services, and make any investigation that the Commission considers necessary to assure each purchaser of health care facility services that:
 
@@ -4476,7 +4476,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTERS 244 AND 245 OF 2008 **
 
     (ii) Hospital financial performance.
 
-§19-219. ** CONTINGENCY - IN EFFECT - CHAPTERS 244 AND 245 OF 2008 **
+### Version: § 19-219 ** CONTINGENCY - IN EFFECT - CHAPTERS 244 AND 245 OF 2008 **
 
 // EFFECTIVE UNTIL JUNE 30, 2028 PER CHAPTER 750 OF 2028 //
 
@@ -4506,7 +4506,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTERS 244 AND 245 OF 2008 **
 
   (3) On request of the Secretary, assist in the implementation of federally approved model programs.
 
-§19-219. // EFFECTIVE JULY 1, 2028 PER CHAPTER 750 OF 2025 //
+### Version: § 19-219 // EFFECTIVE JULY 1, 2028 PER CHAPTER 750 OF 2025 //
 
 ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 244 AND 245 OF 2008 **
 
@@ -8222,7 +8222,7 @@ Status: IN EFFECT
 
   (5) A hospital immediately shall notify the coordinators, through a system designated by the Department, about a pediatric hospital overstay patient.
 
-§19-390. // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTER 160 OF 2026 //
+### Version: § 19-390 // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTER 160 OF 2026 //
 
 (a) The Department and the Department of Human Services shall establish a pediatric hospital overstay coordinator within each department.
 
@@ -12304,7 +12304,7 @@ Status: IN EFFECT
 
   (2) Beginning July 1, 2025, and every 6 months thereafter, the Office of Health Care Quality shall report to the local area agency on aging for each county the name of each nursing home in the county that was surveyed in the immediately preceding 6 months and the date each survey was conducted.
 
-§19-1408. // EFFECTIVE MAY 31, 2029 PER CHAPTER 680 OF 2025 //
+### Version: § 19-1408 // EFFECTIVE MAY 31, 2029 PER CHAPTER 680 OF 2025 //
 
 (a) (1) Subject to subsection (c) of this section, the Department shall make a site visit and conduct a full survey of each licensed nursing home at least once per calendar year.
 
@@ -12532,7 +12532,7 @@ Status: IN EFFECT
 
     (ii) On a form provided by the Department.
 
-§19-1410. ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
+### Version: § 19-1410 ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
 
 (a) Each nursing home shall develop and implement a quality assurance program.
 
@@ -12632,7 +12632,7 @@ Status: IN EFFECT
 
 (d) In conducting an annual assessment of workplace safety issues, the committee assigned to conduct the assessment under subsection (c)(1) of this section shall consult with geriatric nursing assistants and other employees of the nursing home who are involved in assisting residents with activities of daily living.
 
-§19-1410.2. ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
+### Version: § 19-1410.2 ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
 
 (a) In this section, "workplace safety" means the prevention of any physical assault or threatening behavior against an employee in a nursing home.
 
@@ -14346,7 +14346,7 @@ Status: IN EFFECT
 
 (j) The Fund shall be subject to an audit by the Office of Legislative Audits as provided for in § 2-1220 of the State Government Article.
 
-§19-2201. // EFFECTIVE JUNE 30, 2029 PER CHAPTER 644 OF 2023 //
+### Version: § 19-2201 // EFFECTIVE JUNE 30, 2029 PER CHAPTER 644 OF 2023 //
 
 (a) In this section, "Fund" means the Community Health Resources Commission Fund.
 

@@ -1042,7 +1042,7 @@ Status: IN EFFECT
 
   (5) The Comptroller shall adopt regulations to implement this subsection.
 
-§7-309. ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 551 OF 2026 **
+### Version: § 7-309 ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 551 OF 2026 **
 
 (a) Notwithstanding an Act of Congress that repeals or reduces the federal credit under § 2011 of the Internal Revenue Code, the provisions of this subtitle in effect before the passage of the Act of Congress shall apply with respect to a decedent who dies after the effective date of the Act of Congress so as to continue the Maryland estate tax in force without reduction in the same manner as if the federal credit had not been repealed or reduced.
 

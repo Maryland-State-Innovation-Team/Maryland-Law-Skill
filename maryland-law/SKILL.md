@@ -55,7 +55,9 @@ Run commands from this skill folder. Use `python3` (use `python` only if `python
    - `grep -rn -i "security deposit" statute/real-property/` - exact; then `$M where FILE:LINE` turns any
      grep hit into a pinpoint citation (e.g. `Md. Code, Real Property § 8-203(e)(4)`) and Source URL.
    - COMAR chapters: `grep -i "child care" regs/INDEX.md`, then `$M toc 13A.16.08`.
-   - Defined terms: `$M defs "personal use amount"` (operative numbers often live in definitions).
+   - Defined terms: `$M defs "personal use amount" [--in criminal-law]` (operative numbers often live in
+     definitions; list-style definitions print with their items).
+   - Long sections: `$M toc "TP 14-833"` outlines the subsections so you can `get` just the one you need.
 5. **Read with `get`, not `sed`/`cut`.** `$M get "RP 8-203"` prints the whole section (never truncated),
    `$M get "RP 8-203(e)"` just a subsection. Lines can be 1,000+ characters - don't pipe through
    `cut`; use `fold -w 200` if you must. Then check the definitions section for the subtitle (usually

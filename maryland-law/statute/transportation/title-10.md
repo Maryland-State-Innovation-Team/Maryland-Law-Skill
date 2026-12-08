@@ -1314,7 +1314,7 @@ The provisions of this title and of the agreements thereunder shall be severable
 
 This title shall be adopted by the Signatories in the manner provided by law therefor and shall be signed and sealed in four duplicate original copies. One such copy shall be filed with the Secretary of State of each of the Signatory parties or in accordance with the laws of the state in which the filing is made, and one copy shall be filed and retained in the archives of the Authority upon its organization. This title shall become effective ninety days after the enactment of concurring legislation by or on behalf of the District of Columbia, Maryland and Virginia and consent thereto by the Congress and all other acts or actions have been taken, including the signing and execution of the title by the Governors of Maryland and Virginia and the Mayor and Council of the District of Columbia.
 
-§10-204. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 193 OF 2020 **
+### Version: § 10-204 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 193 OF 2020 **
 
 TITLE III
 

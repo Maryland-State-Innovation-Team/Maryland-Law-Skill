@@ -1822,7 +1822,7 @@ Status: IN EFFECT
 
   (2) During the migratory Canada goose (Atlantic population) hunting season, the bag limit for all Canada geese in the State, including geese found in the Atlantic Flyway Resident Population Hunt Zone and the Atlantic Population Hunt Zone, shall conform to the bag limit for Atlantic population Canada geese adopted annually by the Department of the Interior's U.S. Fish and Wildlife Service.
 
-§10-409. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 554 OF 2025 //
+### Version: § 10-409 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 554 OF 2025 //
 
 Pursuant to § 10-205 of this title, the Department shall establish and publish by April 25 each year the bag limits per day for game birds and mammals by regulation for the ensuing year. The bag limits for ducks, geese, brant, railbirds, woodcock, mergansers, doves, and snipe may conform to the federal migratory bird rules and regulations adopted annually by the Secretary of the Interior of the United States.
 
@@ -2078,7 +2078,7 @@ Status: IN EFFECT
 
     (ii) In Anne Arundel County, from July 1, 1990, through June 30, 1992, a person may sell or possess a snare trap.
 
-§10-410. ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 421 OF 2026 **
+### Version: § 10-410 ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 421 OF 2026 **
 
 // EFFECTIVE UNTIL JUNE 30, 2030 PER CHAPTER 421 OF 2026 //
 
@@ -2198,7 +2198,7 @@ Status: IN EFFECT
 
     (ii) In Anne Arundel County, from July 1, 1990, through June 30, 1992, a person may sell or possess a snare trap.
 
-§10-410. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 421 OF 2026 //
+### Version: § 10-410 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 421 OF 2026 //
 
 (a) (1) (i) The Department may allow a person to hunt on each Sunday of the game bird and game mammal seasons in:
 
@@ -3708,7 +3708,7 @@ Status: IN EFFECT
 
 (g) If a regulated shooting ground permit is suspended, a new permit may not be issued for that regulated shooting ground, regardless of who applies, until the period of suspension ends.
 
-§10-906. ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 421 OF 2026 **
+### Version: § 10-906 ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 421 OF 2026 **
 
 // EFFECTIVE UNTIL JUNE 30, 2030 PER CHAPTER 421 OF 2026 //
 
@@ -3774,7 +3774,7 @@ Status: IN EFFECT
 
 (g) If a regulated shooting ground permit is suspended, a new permit may not be issued for that regulated shooting ground, regardless of who applies, until the period of suspension ends.
 
-§10-906. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 421 OF 2026 //
+### Version: § 10-906 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 421 OF 2026 //
 
 (a) Any person desiring to establish and operate a regulated shooting ground shall first obtain a permit from the Department.
 

@@ -268,7 +268,7 @@ Status: IN EFFECT
 
 (h) Money expended from the Trust Fund for the restoration of the Chesapeake and Atlantic Coastal Bays and their tributaries, including the Patuxent River, is supplemental to and is not intended to take the place of funding that otherwise would be appropriated for bay restoration.
 
-§8-2A-02. // EFFECTIVE JUNE 30, 2031 PER CHAPTER 645 OF 2021 //
+### Version: § 8-2A-02 // EFFECTIVE JUNE 30, 2031 PER CHAPTER 645 OF 2021 //
 
 (a) There is a Chesapeake and Atlantic Coastal Bays 2010 Trust Fund.
 
@@ -538,7 +538,7 @@ Status: IN EFFECT
 
     (ii) Paying for quantified and verified water quality-related environmental outcomes that exceed the quantity of environmental outcomes anticipated under particular grants or contracts.
 
-§8-2A-04. // EFFECTIVE JUNE 30, 2031 PER CHAPTER 645 OF 2021 //
+### Version: § 8-2A-04 // EFFECTIVE JUNE 30, 2031 PER CHAPTER 645 OF 2021 //
 
 (a) The BayStat Program shall direct the administration of the Trust Fund in accordance with this section.
 
@@ -1478,7 +1478,7 @@ Article V - General Provisions
 
 Each proposed amendment shall be presented in resolution form to the Governor of each State and the Baltimore District Engineer of the U.S. Army Corps of Engineers. An amendment to this Compact shall become effective only after it has been ratified by the legislatures of both signatory States and concurred in by the U.S. Army Corps of Engineers, Baltimore District. Amendments shall become effective thirty days after the date of the last concurrence or ratification.
 
-§8-4A-01. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 37 OF 2004 **
+### Version: § 8-4A-01 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 37 OF 2004 **
 
 The Governor is hereby authorized and directed to execute a Compact on behalf of the State of Maryland with the State of West Virginia, with participation through concurrence by the United States Army Corps of Engineers legally joining in the form substantially as follows:
 
@@ -4938,7 +4938,7 @@ Status: IN EFFECT
 
   (2) Additional areas proposed for inclusion by local jurisdictions and approved by the Commission.
 
-§8-1807. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 119 OF 2008 **
+### Version: § 8-1807 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 119 OF 2008 **
 
 (a) The initial planning area for determination of the Chesapeake Bay Critical Area consists of the following areas, as indicated on the Statewide Base Map:
 
@@ -6186,7 +6186,7 @@ Status: IN EFFECT
 
       B. May enter the property that is the subject of the violation for restoration or mitigation purposes in accordance with § 8-1815 of this subtitle.
 
-§8-1815.1. // EFFECTIVE SEPTEMBER 30, 2027 PER CHAPTER 595 OF 2025 //
+### Version: § 8-1815.1 // EFFECTIVE SEPTEMBER 30, 2027 PER CHAPTER 595 OF 2025 //
 
 (a) (1) The provisions of this section are in addition to any other sanction, remedy, or penalty provided by law.
 

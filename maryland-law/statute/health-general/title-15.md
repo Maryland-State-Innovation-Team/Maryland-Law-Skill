@@ -466,7 +466,7 @@ Status: IN EFFECT
 
 (i) By regulation, the Department shall adopt a methodology to ensure that federally qualified health centers are paid reasonable cost-based reimbursement that is consistent with federal law.
 
-§15-103. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 628, 629, 636, AND 637 OF 2026 **
+### Version: § 15-103 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 628, 629, 636, AND 637 OF 2026 **
 
 (a) The Secretary shall administer the Maryland Medical Assistance Program.
 
@@ -1410,7 +1410,7 @@ Status: IN EFFECT
 
     (viii) The mean and median processing times for redeterminations of eligibility.
 
-§15-103.11. // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTER 175 OF 2026 //
+### Version: § 15-103.11 // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTER 175 OF 2026 //
 
 (a) (1) In this section the following words have the meanings indicated.
 

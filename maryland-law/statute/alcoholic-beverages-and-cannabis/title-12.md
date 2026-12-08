@@ -260,7 +260,7 @@ Status: IN EFFECT
 
   (2) The executive secretary and the deputy executive secretary shall serve at the pleasure of the Board.
 
-§12-206. // EFFECTIVE JUNE 30, 2026 PER CHAPTER 1042 OF 2024 //
+### Version: § 12-206 // EFFECTIVE JUNE 30, 2026 PER CHAPTER 1042 OF 2024 //
 
 (a) (1) (i) The chair and each other regular member of the Board shall receive an annual salary that:
 
@@ -4058,7 +4058,7 @@ Status: IN EFFECT
 
 (g) The Board shall adopt regulations that establish tiered penalties for violations under this title, including the revocation of a 7-day sales privilege granted under § 12-1604.2 of this title if the licensee violates the provisions of the required memorandum of understanding three or more times within a 2-year period.
 
-§12-2802. // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 3 AND 74 OF 2026 //
+### Version: § 12-2802 // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 3 AND 74 OF 2026 //
 
 (a) For a violation that is cause for suspension of a license, the Board may:
 

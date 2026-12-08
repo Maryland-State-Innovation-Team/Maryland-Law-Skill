@@ -2018,7 +2018,7 @@ The Maryland Judiciary Case Search may not in any way refer to the existence of 
 
   (3) nolle prosequi, except nolle prosequi with the requirement of drug or alcohol treatment.
 
-§10-401. ** TAKES EFFECT JANUARY 31, 2026 PER CHAPTER 95 OF 2025 **
+### Version: § 10-401 ** TAKES EFFECT JANUARY 31, 2026 PER CHAPTER 95 OF 2025 **
 
 (a) The Maryland Judiciary Case Search may not in any way refer to the existence of records of a charge in a case with electronic records if the charge resulted in:
 

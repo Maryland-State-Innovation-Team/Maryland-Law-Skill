@@ -1390,7 +1390,7 @@ Status: IN EFFECT
 
 (j) A provision in a motor vehicle liability insurance policy issued after July 1, 1975, about coverage for damages sustained by the insured as a result of the operation of an uninsured motor vehicle that requires a dispute between the insured and the insurer to be submitted to binding arbitration is prohibited and is of no legal effect.
 
-§19-509. // EFFECTIVE JUNE 30, 2029 PER CHAPTER 514 OF 2023 //
+### Version: § 19-509 // EFFECTIVE JUNE 30, 2029 PER CHAPTER 514 OF 2023 //
 
 (a) In this section, "uninsured motor vehicle" means a motor vehicle:
 
@@ -1538,7 +1538,7 @@ Status: IN EFFECT
 
 (k) A provision in a private passenger motor vehicle liability insurance policy issued on or after July 1, 2018, about coverage for damages sustained by the insured as a result of the operation of an underinsured motor vehicle that requires a dispute between the insured and the insurer to be submitted to binding arbitration is prohibited and is of no legal effect.
 
-§19-509.1. // EFFECTIVE JUNE 30, 2029 PER CHAPTER 514 OF 2023 //
+### Version: § 19-509.1 // EFFECTIVE JUNE 30, 2029 PER CHAPTER 514 OF 2023 //
 
 (a) In this section, "underinsured motor vehicle" means a motor vehicle that has liability coverage in an amount less than, more than, or equal to the uninsured motorist coverage provided under the insured party's motor vehicle liability insurance policy.
 
@@ -1648,7 +1648,7 @@ Status: IN EFFECT
 
   (2) An insurer that violates this subsection is subject to the penalties provided by §§ 4-113 and 4-114 of this article.
 
-§19-510. // EFFECTIVE JUNE 30, 2029 PER CHAPTER 514 OF 2023 //
+### Version: § 19-510 // EFFECTIVE JUNE 30, 2029 PER CHAPTER 514 OF 2023 //
 
 (a) This section applies only when:
 
@@ -1718,7 +1718,7 @@ Status: IN EFFECT
 
   (2) does not constitute an admission by the uninsured motorist insurer as to any issue raised in an action against the uninsured motorist insurer.
 
-§19-511. // EFFECTIVE JUNE 30, 2029 PER CHAPTER 514 OF 2023 //
+### Version: § 19-511 // EFFECTIVE JUNE 30, 2029 PER CHAPTER 514 OF 2023 //
 
 (a) This section does not apply when the first named insured under a policy or binder of private passenger motor vehicle liability insurance has elected to obtain enhanced underinsured motorist coverage under § 19-509.1 of this subtitle instead of the uninsured motorist coverage required under § 19-509 of this subtitle.
 
@@ -1782,7 +1782,7 @@ Status: IN EFFECT
 
   (2) does not constitute an admission by the uninsured motorist insurer as to any issue raised in an action against the enhanced underinsured motorist insurer.
 
-§19-511.1. // EFFECTIVE JUNE 30, 2029 PER CHAPTER 514 OF 2023 //
+### Version: § 19-511.1 // EFFECTIVE JUNE 30, 2029 PER CHAPTER 514 OF 2023 //
 
 (a) This section applies only when the first named insured under a policy or binder of private passenger motor vehicle liability insurance has elected to obtain enhanced underinsured motorist coverage under § 19-509.1 of this subtitle instead of the uninsured motorist coverage required under § 19-509 of this subtitle.
 

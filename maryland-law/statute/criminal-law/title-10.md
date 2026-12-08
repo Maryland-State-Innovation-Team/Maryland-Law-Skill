@@ -384,7 +384,7 @@ Status: IN EFFECT
 
 (l) This section may be cited as the "Illegal Dumping and Litter Control Law".
 
-§10-110. // EFFECTIVE SEPTEMBER 30, 2030 PER CHAPTER 181 OF 2025 //
+### Version: § 10-110 // EFFECTIVE SEPTEMBER 30, 2030 PER CHAPTER 181 OF 2025 //
 
 (a) (1) In this section the following words have the meanings indicated.
 

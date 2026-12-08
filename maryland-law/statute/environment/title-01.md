@@ -702,7 +702,7 @@ Status: IN EFFECT
 
       2. The local government with jurisdiction over a county or municipality where the in-person meeting or hearing would otherwise be held.
 
-§1-601. // EFFECTIVE JUNE 30, 2030 PER CHAPTERS 441 AND 442 OF 2025 //
+### Version: § 1-601 // EFFECTIVE JUNE 30, 2030 PER CHAPTERS 441 AND 442 OF 2025 //
 
 // EFFECTIVE UNTIL SEPTEMBER 30, 2036 PER CHAPTERS 474 AND 475 OF 2025 //
 
@@ -764,7 +764,7 @@ Status: IN EFFECT
 
       2. The local government with jurisdiction over a county or municipality where the in-person meeting or hearing would otherwise be held.
 
-§1-601. // EFFECTIVE SEPTEMBER 30, 2036 PER CHAPTERS 474 AND 475 OF 2025 //
+### Version: § 1-601 // EFFECTIVE SEPTEMBER 30, 2036 PER CHAPTERS 474 AND 475 OF 2025 //
 
 (a) Permits issued by the Department under the following sections shall be issued in accordance with this subtitle:
 

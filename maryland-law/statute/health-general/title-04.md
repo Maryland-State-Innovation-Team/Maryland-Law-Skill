@@ -1404,7 +1404,7 @@ Status: IN EFFECT
 
   (3) Prohibit an entity to which this section applies from connecting and interoperating with the State-designated health information exchange in a manner and scope beyond that required under this section.
 
-§4-302.3. // EFFECTIVE DECEMBER 31, 2030 PER CHAPTER 615 OF 2025 //
+### Version: § 4-302.3 // EFFECTIVE DECEMBER 31, 2030 PER CHAPTER 615 OF 2025 //
 
 (a) (1) In this section the following words have the meanings indicated.
 

@@ -772,7 +772,7 @@ Status: IN EFFECT
 
     (ii) On acceptance of the application for payment and application to retire, the Board of Trustees shall commence payment of an accidental disability allowance to the DROP member as provided in § 29-110 of this article, except that the DROP member's average final compensation shall be computed as of the effective date of the DROP member's application for an accidental disability retirement allowance.
 
-§26-401.1. ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 306 OF 2026 **
+### Version: § 26-401.1 ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 306 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 

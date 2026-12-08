@@ -740,7 +740,7 @@ Status: IN EFFECT
 
 (b) After submitting vouchers under the regulations adopted by the county board, a member is entitled to the allowances for travel and other expenses provided for in the Baltimore County budget.
 
-§3-2B-06. ** TAKES EFFECT JULY 1, 2026 PER CHAPTERS 357 AND 358 OF 2024 **
+### Version: § 3-2B-06 ** TAKES EFFECT JULY 1, 2026 PER CHAPTERS 357 AND 358 OF 2024 **
 
 (a) (1) (i) Each nonstudent member of the county board who is not the chair of the county board is entitled to receive $16,500 annually as compensation.
 

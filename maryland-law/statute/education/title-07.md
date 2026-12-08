@@ -492,7 +492,7 @@ Status: IN EFFECT
 
 (h) Notwithstanding any other law and subject only to this section, each county board annually shall set the start and end dates of the school year for schools in the county.
 
-§7-103. // EFFECTIVE JUNE 30, 2027 PER CHAPTER 346 OF 2025 //
+### Version: § 7-103 // EFFECTIVE JUNE 30, 2027 PER CHAPTER 346 OF 2025 //
 
 (a) Except as provided in subsections (b), (e), and (f) of this section, each public school under the jurisdiction of a county board:
 
@@ -3942,7 +3942,7 @@ Status: IN EFFECT
 
   (3) The restitution may be in the form of monetary restitution not to exceed the lesser of the fair market value of the property or $2,500, or the student's assignment to a school work project, or both.
 
-§7-305. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 347 OF 1995 **
+### Version: § 7-305 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 347 OF 1995 **
 
 (a) (1) Except as provided in subsection (b) of this section and § 7-305.1 of this subtitle, in accordance with the rules and regulations of the county board, each principal of a public school may suspend for cause, for not more than 10 school days, any student in the school who is under the direction of the principal.
 
@@ -4248,7 +4248,7 @@ Status: IN EFFECT
 
   (4) Shall sign the child's report card, insure that the report card is returned to school, and include a copy of the report card in the child's case record.
 
-§7-309. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 640 AND 641 OF 2026 **
+### Version: § 7-309 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 640 AND 641 OF 2026 **
 
 (a) (1) In this section, "residential child care program" means a program that:
 

@@ -278,7 +278,7 @@ Status: IN EFFECT
 
     (vii) Title 14, Subtitle 12 of the Commercial Law Article.
 
-§2-105.1. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 2-105.1 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 
@@ -414,7 +414,7 @@ or
 
   (2) An other-state bank chartered by a state that does not charge a fee to a banking institution for establishing a branch in that state.
 
-§2-108. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 2-108 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) The Commissioner shall charge and collect, in advance, the following nonrefundable fees:
 
@@ -534,7 +534,7 @@ Status: IN EFFECT
 
   (4) An affiliate of an institution described in item (1), (2), or (3) of this subsection over which the Commissioner has no jurisdiction.
 
-§2-113. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
+### Version: § 2-113 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 513 AND 514 OF 2026 **
 
 (a) In this section, "affiliate" has the meaning stated in § 5-401(b) of this article.
 

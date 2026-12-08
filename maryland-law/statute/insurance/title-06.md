@@ -152,7 +152,7 @@ Status: IN EFFECT
 
   (3) Notwithstanding § 2-114 of this article, the remainder of the assessment required under this section after any transfers made under paragraphs (1) and (2) of this subsection shall be distributed by the Commissioner to the Maryland Health Benefit Exchange Fund established under § 31-107 of this article.
 
-§6-102.1. ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 597 AND 598 OF 2019 **
+### Version: § 6-102.1 ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 597 AND 598 OF 2019 **
 
 (a) (1) This section applies to:
 

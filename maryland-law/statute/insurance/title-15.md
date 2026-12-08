@@ -790,7 +790,7 @@ Status: IN EFFECT
 
   (4) The Commissioner shall develop a uniform form that carriers, providers, and health care systems shall use for requests to continue to receive health services in accordance with subsection (b) of this section or 42 U.S.C. § 300GG-113.
 
-§15-112. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 706 AND 707 OF 2026 **
+### Version: § 15-112 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 706 AND 707 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 
@@ -1446,7 +1446,7 @@ Status: IN EFFECT
 
     (ii) use of the provider credentialing application is not conditioned on submitting the provider credentialing application to a carrier through the online credentialing system.
 
-§15-112.1. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 706 AND 707 OF 2026 **
+### Version: § 15-112.1 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 706 AND 707 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 
@@ -1672,7 +1672,7 @@ Status: IN EFFECT
 
     (iii) any other person that performs credentialing functions on behalf of a provider.
 
-§15-112.3. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 706 AND 707 OF 2026 **
+### Version: § 15-112.3 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 706 AND 707 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 
@@ -6436,7 +6436,7 @@ Status: IN EFFECT
 
 (b) If a policy, contract, or certificate subject to this section provides for reimbursement for a service that is within the lawful scope of practice of a licensed clinical professional counselor, a licensed clinical marriage and family therapist, a licensed clinical alcohol and drug counselor, or a licensed clinical professional art therapist, the insured or any other person covered by the policy or certificate is entitled to reimbursement for the service.
 
-§15-704. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 43 AND 44 OF 2026 **
+### Version: § 15-704 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 43 AND 44 OF 2026 **
 
 (a) This section applies to each individual, group, or blanket health insurance policy, contract, or certificate of an insurer or nonprofit health service plan that:
 
@@ -6504,7 +6504,7 @@ Status: IN EFFECT
 
 (b) If a policy or certificate subject to this section provides for reimbursement for a service that is within the lawful scope of practice of a licensed certified social worker, the insured or any other person covered by the policy or certificate is entitled to reimbursement for the service regardless of whether the service is performed by a physician or licensed certified social worker-clinical.
 
-§15-707. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 43 AND 44 OF 2026 **
+### Version: § 15-707 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 43 AND 44 OF 2026 **
 
 (a) This section applies to each individual, group, or blanket health insurance policy of an insurer or nonprofit health service plan that:
 
@@ -6650,7 +6650,7 @@ Status: IN EFFECT
 
 (b) Notwithstanding any other provision of a policy, contract, or certificate subject to this section, if the policy, contract, or certificate provides for reimbursement for a service that is within the lawful scope of practice of a licensed psychologist, the insured or any other person covered by the policy, contract, or certificate is entitled to reimbursement for the service regardless of whether the service is performed by a physician or licensed psychologist.
 
-§15-714. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 43 AND 44 OF 2026 **
+### Version: § 15-714 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 43 AND 44 OF 2026 **
 
 (a) This section applies to each individual or group health insurance policy, contract, or certificate that:
 
@@ -7338,7 +7338,7 @@ Status: IN EFFECT
 
 (b) Each health insurance contract that is delivered or issued for delivery in the State by a nonprofit health service plan and that provides hospital benefits shall provide benefits for orthopedic braces.
 
-§15-820. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 628 AND 629 OF 2026 **
+### Version: § 15-820 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 628 AND 629 OF 2026 **
 
 (a) (1) In this section, "orthosis" means a rigid or semi-rigid device that is used to:
 
@@ -7636,7 +7636,7 @@ Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&sec
 
   (3) If an insured or enrollee is covered under a high-deductible health plan, as defined in 26 U.S.C. § 223, an entity subject to this subsection may subject male sterilization to the deductible requirement of the high-deductible health plan.
 
-§15-826.2. ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 64 AND 65 OF 2018 **
+### Version: § 15-826.2 ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 64 AND 65 OF 2018 **
 
 (a) (1) In this subsection, "group" means a group that is not a group covered under a health insurance policy or contract or under a health maintenance organization contract issued or delivered to a small employer, as defined in § 31-101 of this article.
 
@@ -7996,7 +7996,7 @@ Status: IN EFFECT
 
 (i) This section may not be construed to limit the provisions in § 19-710(p) of the Health - General Article.
 
-§15-830. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 636 AND 637 OF 2026 **
+### Version: § 15-830 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 636 AND 637 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 
@@ -8642,7 +8642,7 @@ Status: IN EFFECT
 
 (h) An entity subject to this section that uses a provider panel for a policy or contract described in subsection (b) of this section and the provision of covered benefits under this section shall comply with § 15-112(b)(3) of this title.
 
-§15-844. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 628 AND 629 OF 2026 **
+### Version: § 15-844 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTERS 628 AND 629 OF 2026 **
 
 (a) (1) In this section, "prosthesis" means an artificial device to replace, in whole or in part, a leg, an arm, or an eye.
 
@@ -13794,7 +13794,7 @@ Status: IN EFFECT
 
   (4) Health benefit plans offered after the time period described in paragraph (2) of this subsection are subject to the requirements of this section.
 
-§15-1316. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 787 OF 2026 **
+### Version: § 15-1316 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 787 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 

@@ -448,7 +448,7 @@ Status: IN EFFECT
 
   (2) The authority granted in this section is in addition to, and is not limited by, the authority granted by any other Act of the General Assembly.
 
-§17-204. // EFFECTIVE APRIL 24, 2028 PER CHAPTER 241 OF 2023 //
+### Version: § 17-204 // EFFECTIVE APRIL 24, 2028 PER CHAPTER 241 OF 2023 //
 
 (a) (1) Subject to paragraph (2) of this subsection, the Commission may enter into a contract or agreement concerning the construction, maintenance, and operation of the water supply, sewer, or drainage systems under its control or under the control or ownership of the District of Columbia or any other agency, authority, or commission specified in this section.
 

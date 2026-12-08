@@ -2924,7 +2924,7 @@ Status: IN EFFECT
 
 (f) "Program" means the Maryland Loan Assistance Repayment Program for Nurses and Nursing Support Staff.
 
-§24-1901. ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
+### Version: § 24-1901 ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
 
 (a) In this subtitle the following words have the meanings indicated.
 

@@ -2490,7 +2490,7 @@ Status: IN EFFECT
 
   (2) Engages in commercial cooking and water heating.
 
-§2-1602. // EFFECTIVE DECEMBER 31, 2029 PER CHAPTER 38 OF 2022 //
+### Version: § 2-1602 // EFFECTIVE DECEMBER 31, 2029 PER CHAPTER 38 OF 2022 //
 
 (a) The Department shall develop building energy performance standards for covered buildings that achieve a 20% reduction in net direct greenhouse gas emissions on or before January 1, 2030, as compared with 2025 levels for average buildings of similar construction.
 

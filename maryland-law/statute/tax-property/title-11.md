@@ -32,7 +32,7 @@ Status: IN EFFECT
 
 (e) On or before December 31, 2019, the Department shall adopt regulations on the granting of exemptions from the reporting requirement under this section.
 
-§11-101. // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTERS 513 AND 514 OF 2019 //
+### Version: § 11-101 // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTERS 513 AND 514 OF 2019 //
 
 (a) On or before April 15 of each year, a person shall submit an annual report to the Department if:
 

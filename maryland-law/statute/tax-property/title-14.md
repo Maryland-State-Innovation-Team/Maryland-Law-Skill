@@ -936,7 +936,7 @@ Status: IN EFFECT
 
 (e) In Baltimore City, the notice required under subsection (a) of this section shall be sent by first-class certified mail.
 
-§14-812. ** TAKES EFFECT MAY 1, 2027 PER CHAPTER 108 OF 2025 **
+### Version: § 14-812 ** TAKES EFFECT MAY 1, 2027 PER CHAPTER 108 OF 2025 **
 
 (a) (1) At least 30 days before any property is first advertised for sale under this subtitle, the collector shall have mailed to the person who last appears as owner of the property on the collector's tax roll, at the last address shown on the tax roll, a statement giving the name of the person, and the amounts of taxes due.
 

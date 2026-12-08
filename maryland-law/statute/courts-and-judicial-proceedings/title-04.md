@@ -234,7 +234,7 @@ Except as provided in § 4-402 of this subtitle, and subject to the venue provis
 
   (18) A civil action for an injunction or for a civil penalty for a violation of § 8-605(f) of the Transportation Article.
 
-§4-401. // EFFECTIVE JUNE 30, 2028 PER CHAPTER 712 OF 2025 //
+### Version: § 4-401 // EFFECTIVE JUNE 30, 2028 PER CHAPTER 712 OF 2025 //
 
 // EFFECTIVE UNTIL JUNE 30, 2029 PER CHAPTER 678 OF 2024 //
 
@@ -314,7 +314,7 @@ Except as provided in § 4-402 of this subtitle, and subject to the venue provis
 
   (18) A civil action for an injunction or for a civil penalty for a violation of § 8-605(f) of the Transportation Article.
 
-§4-401. // EFFECTIVE JUNE 30, 2029 PER CHAPTER 678 OF 2024 //
+### Version: § 4-401 // EFFECTIVE JUNE 30, 2029 PER CHAPTER 678 OF 2024 //
 
 Except as provided in § 4-402 of this subtitle, and subject to the venue provisions of Title 6 of this article, the District Court has exclusive original civil jurisdiction in:
 

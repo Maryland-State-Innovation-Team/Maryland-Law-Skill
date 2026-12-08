@@ -420,7 +420,7 @@ Status: IN EFFECT
 
   (3) The Secretary of Budget and Management, in consultation with the Secretary, shall determine the positions for which the Secretary may set compensation under paragraph (2) of this subsection.
 
-§8-204. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 416 OF 2025 //
+### Version: § 8-204 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 416 OF 2025 //
 
 (a) A majority of the appointed members serving on the Board is a quorum.
 
@@ -608,7 +608,7 @@ Status: IN EFFECT
 
 (g) The Legislative Auditor shall audit the accounts and transactions of the Board of Nursing Fund as provided in § 2-1220 of the State Government Article.
 
-§8-206. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 416 OF 2025 //
+### Version: § 8-206 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 416 OF 2025 //
 
 (a) There is a Board of Nursing Fund.
 
@@ -2074,7 +2074,7 @@ Status: IN EFFECT
 
 (p) "Lapsed certificate" means a certificate that was not renewed because a certificate holder failed to renew the certificate or otherwise did not meet the renewal requirements of this subtitle.
 
-§8-6A-01. ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025**
+### Version: § 8-6A-01 ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025**
 
 (a) In this subtitle the following words have the meanings indicated.
 
@@ -2456,7 +2456,7 @@ Status: IN EFFECT
 
   (2) The Board may not issue a certificate if the criminal history record information required under § 8-303 of this title has not been received.
 
-§8-6A-07. ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
+### Version: § 8-6A-07 ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
 
 (a) Subject to subsection (g) of this section, the Board shall certify any applicant who meets the requirements of this subtitle.
 
@@ -2656,7 +2656,7 @@ Status: IN EFFECT
 
   (2) Regulations adopted under paragraph (1) of this subsection must be consistent with federal law.
 
-§8-6A-08. ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025**
+### Version: § 8-6A-08 ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025**
 
 (a) A certificate expires on the 28th day of the birth month of the nursing assistant, dialysis technician, or medication technician, unless the certificate is renewed for a 2-year term as provided in this section.
 
@@ -3076,7 +3076,7 @@ Status: IN EFFECT
 
 (f) The provisions of this section may not be interpreted to impose additional requirements for geriatric nursing assistants beyond those required under federal law.
 
-§8-6A-14. ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
+### Version: § 8-6A-14 ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
 
 (a) The Board, in conjunction with the Maryland Higher Education Commission, shall approve each nursing assistant training program prior to its implementation and provide periodic survey of all programs in the State.
 
@@ -5216,7 +5216,7 @@ Status: IN EFFECT
 
   (2) The patient's condition does not allow delegation of the nursing task.
 
-§8-701. ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
+### Version: § 8-701 ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
 
 (a) Except as otherwise provided in this title, an individual may not practice, attempt to practice, or offer to practice registered nursing, advanced practice registered nursing, or licensed practical nursing in this State unless licensed by the Board to practice registered nursing, advanced practice registered nursing, or licensed practical nursing, respectively.
 
@@ -5286,7 +5286,7 @@ Status: IN EFFECT
 
 (j) Unless authorized to practice as a certified dialysis technician under this title, an individual may not use the words or terms "dialysis technician" or "certified dialysis technician", the abbreviation "C.D.T.", or any other title, symbol, abbreviation, sign, card, device, or other representation with the intent to represent that the individual practices as a certified dialysis technician.
 
-§8-703. ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
+### Version: § 8-703 ** TAKES EFFECT APRIL 1, 2026 PER CHAPTER 416 OF 2025 **
 
 (a) (1) Unless authorized to practice registered nursing under this title, an individual may not represent to the public by title, by description of services, methods, or procedures, or otherwise, that the individual is authorized to practice registered nursing in this State.
 

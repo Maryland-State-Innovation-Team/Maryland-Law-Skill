@@ -4126,7 +4126,7 @@ Status: IN EFFECT
 
 (c) A child may not be transported together with adults who have been charged with or convicted of a crime unless the court has waived its jurisdiction and the child is being proceeded against as an adult.
 
-§3-8A-16. ** TAKES EFFECT OCTOBER 1, 2029 PER CHAPTER 609 OF 2026 **
+### Version: § 3-8A-16 ** TAKES EFFECT OCTOBER 1, 2029 PER CHAPTER 609 OF 2026 **
 
 (a) A child, including one subject to adult criminal court jurisdiction, who has been arrested, has been convicted, or is awaiting trial on criminal charges may not be detained or confined in any institution in which the child has contact with or comes within sight or sound of an incarcerated adult.
 
@@ -5034,7 +5034,7 @@ Status: IN EFFECT
 
 (h) This section does not prohibit the Department of Public Safety and Correctional Services or a supervising authority, as defined in § 11-701 of the Criminal Procedure Article, from accessing or using the part of a juvenile record that identifies an offense committed by a juvenile for purposes of complying with Title 11, Subtitle 7 of the Criminal Procedure Article.
 
-§3-8A-27. // EFFECTIVE SEPTEMBER 30, 2031 PER CHAPTER 733 OF 2026 //
+### Version: § 3-8A-27 // EFFECTIVE SEPTEMBER 30, 2031 PER CHAPTER 733 OF 2026 //
 
 (a) (1) A police record concerning a child is confidential and shall be maintained separate from those of adults. Its contents may not be divulged, by subpoena or otherwise, except by order of the court upon good cause shown or as otherwise provided in § 7-303 of the Education Article.
 
@@ -5484,7 +5484,7 @@ Status: IN EFFECT
 
   (4) Recommendations to improve the function of current Truancy Reduction Pilot Programs.
 
-§3-8C-12. // EFFECTIVE DECEMBER 31, 2026 PER CHAPTER 577 OF 2025 //
+### Version: § 3-8C-12 // EFFECTIVE DECEMBER 31, 2026 PER CHAPTER 577 OF 2025 //
 
 On or before November 1 of each year, the Chief Justice of the Supreme Court of Maryland shall report to the General Assembly, in accordance with § 2-1257 of the State Government Article, on each Truancy Reduction Pilot Program established under this subtitle.
 

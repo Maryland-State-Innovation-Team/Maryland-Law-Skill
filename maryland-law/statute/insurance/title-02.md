@@ -228,7 +228,7 @@ In addition to any powers and duties set forth elsewhere by the laws of the Stat
 
   (4) in addition to examinations and investigations expressly authorized, may conduct examinations and investigations of insurance matters as necessary to fulfill the purposes of this article.
 
-§2-108. ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
+### Version: § 2-108 ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
 
 In addition to any powers and duties set forth elsewhere by the laws of the State, the Commissioner:
 
@@ -242,7 +242,7 @@ In addition to any powers and duties set forth elsewhere by the laws of the Stat
 
   (5) shall enforce § 4A-12A-11 of the Corporations and Associations Article.
 
-§2-108. // EFFECTIVE MAY 18, 2025 PER CHAPTER 224 OF 2023 //
+### Version: § 2-108 // EFFECTIVE MAY 18, 2025 PER CHAPTER 224 OF 2023 //
 
 In addition to any powers and duties set forth elsewhere by the laws of the State, the Commissioner:
 
@@ -938,7 +938,7 @@ Status: IN EFFECT
 
 (b) If the Commissioner conducts an examination of an administrative services organization that administers the delivery system for specialty mental health services established under § 15-103(b)(21) of the Health - General Article, the administrative services organization may not use State funds or otherwise pass onto the State the expenses described in subsection (a) of this section.
 
-§2-208. // EFFECTIVE MAY 18, 2025 PER CHAPTER 224 OF 2023 //
+### Version: § 2-208 // EFFECTIVE MAY 18, 2025 PER CHAPTER 224 OF 2023 //
 
 The expense incurred in an examination made under § 2-205 of this subtitle, § 2-206 of this subtitle for surplus lines brokers and insurance holding corporations, § 23-207 of this article for premium finance companies, § 15-10B-19 of this article for private review agents, § 15-10B-20 of this article, or § 14-610 of this article for discount medical plan organizations and discount drug plan organizations shall be paid by the person examined in the following manner:
 

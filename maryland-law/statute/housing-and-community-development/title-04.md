@@ -664,7 +664,7 @@ Status: IN EFFECT
 
   (5) The Administration shall adopt regulations to implement the Live Near Your School program established under this subsection.
 
-§4-217. // EFFECTIVE SEPTEMBER 30, 2030 PER CHAPTER 265 OF 2024 //
+### Version: § 4-217 // EFFECTIVE SEPTEMBER 30, 2030 PER CHAPTER 265 OF 2024 //
 
 (a) A project, undertaking, or a part of a project or undertaking, including the real, personal, and mixed property involved, qualifies as a community development project if it is planned, acquired, owned, developed, constructed, reconstructed, rehabilitated, repaired, renovated, or improved to promote sound community development.
 
@@ -904,7 +904,7 @@ Status: IN EFFECT
 
   (6) a promissory note that may be converted to an equity ownership interest and liquidated at the earliest opportunity to realize the highest market value for the Administration.
 
-§4-223. ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 380 OF 2022 **
+### Version: § 4-223 ** TAKES EFFECT JULY 1, 2026 PER CHAPTER 380 OF 2022 **
 
 (a) A project qualifies as a business project if the project is:
 
@@ -2692,7 +2692,7 @@ Status: IN EFFECT
 
   (3) For fiscal year 2026 and each fiscal year thereafter, the Governor shall include in the annual budget bill or the capital budget bill an appropriation of $50,000,000 to the Fund.
 
-§4-511. // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTERS 215 AND 216 OF 2025 AND CHAPTERS 388 AND 389 OF 2026 //
+### Version: § 4-511 // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTERS 215 AND 216 OF 2025 AND CHAPTERS 388 AND 389 OF 2026 //
 
 (a) In this section, "Fund" means the Continuing the CORE Partnership Fund.
 

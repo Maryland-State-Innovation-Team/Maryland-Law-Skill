@@ -52,7 +52,7 @@ Status: IN EFFECT
 
 (b) Each member of the Board shall receive, in addition to a County Commissioner's salary, $300 annually for services in acting as a member of the Board.
 
-§24-202. NOT IN EFFECT
+### Version: § 24-202 NOT IN EFFECT
 
 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 236 OF 1991 **
 
@@ -132,7 +132,7 @@ The Board may:
 
   (2) set the compensation of the employees.
 
-§24-203. NOT IN EFFECT
+### Version: § 24-203 NOT IN EFFECT
 
 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 236 OF 1991 **
 

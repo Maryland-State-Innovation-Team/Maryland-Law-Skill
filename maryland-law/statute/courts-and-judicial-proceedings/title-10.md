@@ -508,7 +508,7 @@ Status: IN EFFECT
 
 (h) In any other judicial proceeding, a recorded image produced by a vehicle height monitoring system, traffic control signal monitoring system, speed monitoring system, work zone speed control system, safety corridor speed monitoring system, stop sign monitoring system, school bus monitoring camera, or bus lane monitoring system or a recorded image and any relevant recorded audio produced by a noise abatement monitoring system in conjunction with a noise measuring device is admissible as otherwise provided by law.
 
-§10-311. // EFFECTIVE JUNE 30, 2028 PER CHAPTER 712 OF 2025 //
+### Version: § 10-311 // EFFECTIVE JUNE 30, 2028 PER CHAPTER 712 OF 2025 //
 
 // EFFECTIVE UNTIL JUNE 30, 2029 PER CHAPTER 678 OF 2024 //
 
@@ -526,7 +526,7 @@ Status: IN EFFECT
 
 (g) In any other judicial proceeding, a recorded image produced by a vehicle height monitoring system, traffic control signal monitoring system, speed monitoring system, work zone speed control system, safety corridor speed monitoring system, stop sign monitoring system, school bus monitoring camera, or bus lane monitoring system is admissible as otherwise provided by law.
 
-§10-311. // EFFECTIVE JUNE 30, 2029 PER CHAPTER 678 OF 2024 //
+### Version: § 10-311 // EFFECTIVE JUNE 30, 2029 PER CHAPTER 678 OF 2024 //
 
 (a) A recorded image of a motor vehicle produced by a traffic control signal monitoring system in accordance with § 21-202.1 of the Transportation Article is admissible in a proceeding concerning a civil citation issued under that section for a violation of § 21-202(h) of the Transportation Article without authentication.
 

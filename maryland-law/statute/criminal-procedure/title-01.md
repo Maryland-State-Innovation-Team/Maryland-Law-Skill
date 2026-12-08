@@ -572,7 +572,7 @@ Status: IN EFFECT
 
   (2) supersede the authority of a department to require an applicant or a licensee to submit to a criminal history records review in accordance with this section.
 
-§1-209. // EFFECTIVE JUNE 30, 2029 PER CHAPTER 302 OF 2026 //
+### Version: § 1-209 // EFFECTIVE JUNE 30, 2029 PER CHAPTER 302 OF 2026 //
 
 (a) (1) In this section, "department" means:
 

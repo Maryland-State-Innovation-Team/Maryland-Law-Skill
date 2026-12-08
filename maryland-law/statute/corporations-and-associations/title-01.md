@@ -526,7 +526,7 @@ Application for a ground rent redemption or a ground rent extinguishment, or pay
 
 (e) Of the $150 collected under subsection (b)(10) of this section, $50 shall be credited to the Maryland Nonprofit Development Center Program Fund established under § 5-1204 of the Economic Development Article.
 
-§1-203. ** TAKES EFFECT JANUARY 1, 2028 PER CHAPTER 312 OF 2026 **
+### Version: § 1-203 ** TAKES EFFECT JANUARY 1, 2028 PER CHAPTER 312 OF 2026 **
 
 (a) In addition to any organization and capitalization fee required under § 1-204 of this subtitle, subject to subsection (c) of this section, the Department shall collect the fees specified in subsection (b) of this section.
 
@@ -702,7 +702,7 @@ Status: IN EFFECT
 
     (ii) Charge reasonable fees for services provided in accordance with this paragraph.
 
-§1-203.2. ** TAKES EFFECT JANUARY 1, 2028 PER CHAPTER 312 OF 2026
+### Version: § 1-203.2 ** TAKES EFFECT JANUARY 1, 2028 PER CHAPTER 312 OF 2026
 
 **
 
@@ -1054,7 +1054,7 @@ Status: IN EFFECT
 
   (2) Service under the Maryland Rules is equivalent to personal service on a resident agent or other agent or officer of a corporation, partnership, limited partnership, limited liability partnership, limited liability company, or real estate investment trust mentioned in paragraph (1) of this subsection.
 
-§1-401. ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
+### Version: § 1-401 ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
 
 (a) Service of process on the resident agent of a corporation, partnership, limited partnership, limited liability partnership, limited liability company, limited worker cooperative association, or real estate investment trust, or any other person constitutes effective service of process under the Maryland Rules on the corporation, partnership, limited partnership, limited liability partnership, limited liability company, limited worker cooperative association, or real estate investment trust, or other person in any action, suit, or proceeding which is pending, filed, or instituted against it under the provisions of this article.
 
@@ -1104,7 +1104,7 @@ Status: IN EFFECT
 
   (3) A limited liability partnership from using the terms "limited liability partnership" or "L.L.P." in its name.
 
-§1-404. ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
+### Version: § 1-404 ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
 
 (a) Any person who owns, operates, or directs an unincorporated organization, firm, association, or other entity which includes in its name the word "corporation", "incorporated", or, except as provided in subsection (b) of this section, "limited" or an abbreviation of any of these words or which holds itself out to the public as a corporation is guilty of a misdemeanor and on conviction is subject to a fine not exceeding $500.
 
@@ -1306,7 +1306,7 @@ Status: IN EFFECT
 
     (ii) The name is the same as its corporate name except for the allowable omissions.
 
-§1-502. ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
+### Version: § 1-502 ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
 
 (a) (1) The name of a corporation must include one of the following words or an abbreviation of one of the following words:
 
@@ -1430,7 +1430,7 @@ Status: IN EFFECT
 
 (c) Except for words specified in § 1-502(f) of this subtitle, the name of a professional corporation may not use any other word, abbreviation, affix, or prefix that indicates it is a corporation.
 
-§1-503. ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
+### Version: § 1-503 ** TAKES EFFECT OCTOBER 1, 2026 PER CHAPTERS 198 AND 199 OF 2025 **
 
 (a) An entity name may not contain language stating or implying that the entity is organized for a purpose other than that allowed by the entity's:
 

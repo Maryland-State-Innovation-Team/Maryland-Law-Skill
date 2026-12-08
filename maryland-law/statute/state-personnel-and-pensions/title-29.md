@@ -260,7 +260,7 @@ Status: IN EFFECT
 
     (iii) the member should be retired.
 
-§29-109. ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 306 OF 2026 **
+### Version: § 29-109 ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 306 OF 2026 **
 
 (a) This section does not apply to the State Police Retirement System.
 
@@ -332,7 +332,7 @@ Status: IN EFFECT
 
     (ii) transfers the member's accumulated contributions in the Correctional Officers' Retirement System to the Employees' Pension System.
 
-§29-110. ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 306 OF 2026 **
+### Version: § 29-110 ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 306 OF 2026 **
 
 (a) This section does not apply to the State Police Retirement System.
 
@@ -450,7 +450,7 @@ Status: IN EFFECT
 
     (ii) a special disability retirement allowance computed in accordance with subsection (c) of this section.
 
-§29-111. ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 306 OF 2026 **
+### Version: § 29-111 ** TAKES EFFECT JULY 1, 2027 PER CHAPTER 306 OF 2026 **
 
 (a) This section applies to the State Police Retirement System.
 

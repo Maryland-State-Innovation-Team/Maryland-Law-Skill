@@ -110,7 +110,7 @@ Status: IN EFFECT
 
   (3) the University System of Maryland Office.
 
-§3-101. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 774 OF 2026 **
+### Version: § 3-101 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 774 OF 2026 **
 
 (a) In this title the following words have the meanings indicated.
 
@@ -348,7 +348,7 @@ Status: IN EFFECT
 
     (iii) supervisory employees of units of State government listed in subsection (a)(1)(i) through (iv) and (vi) through (xii) of this section who are not confidential employees shall have a separate bargaining unit.
 
-§3-102. ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 774 OF 2026 **
+### Version: § 3-102 ** TAKES EFFECT JULY 1, 2028 PER CHAPTER 774 OF 2026 **
 
 (a) Except as provided in this title or as otherwise provided by law, this title applies to:
 
@@ -486,7 +486,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
 
 This title and any agreement under this title do not limit or otherwise interfere with the powers of the Governor or the Maryland General Assembly under Article III, § 52 of the Maryland Constitution.
 
-§3-103. ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
+### Version: § 3-103 ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
 
 This title and any agreement under this title do not limit or otherwise interfere with the powers of the Governor or the Maryland General Assembly except to operate in accordance with and have the effect required by Article III, § 52 of the Maryland Constitution.
 
@@ -594,7 +594,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTERS 155 AND 156 OF 2026**
 
   (2) The terms of a memorandum of understanding executed by the Chancellor or the governing board of Morgan State University, St. Mary's College of Maryland, or Baltimore City Community College, or their respective designees, and the exclusive representative of a bargaining unit for employees of a State institution of higher education are not applicable to skilled service or professional service employees in the State Personnel Management System.
 
-§3-501. ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
+### Version: § 3-501 ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
 
 (a) (1) The following individuals or entities shall designate one or more representatives to participate as a party in collective bargaining on behalf of the State or the following institutions:
 
@@ -740,7 +740,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
 
   (2) may negotiate and reach agreement with regard to any such matter only if it is understood that the agreement with respect to such matter cannot become effective unless the applicable law is amended by the General Assembly.
 
-§3-502. ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
+### Version: § 3-502 ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
 
 (a) Collective bargaining shall include all matters relating to:
 
@@ -976,7 +976,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
 
   (2) On receipt of an action submitted by the exclusive representative, the court shall issue a status quo order without a finding of irreparable harm to maintain a memorandum of understanding and the terms in effect pending a final order in the action.
 
-§3-603. ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
+### Version: § 3-603 ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 155 AND 156 OF 2026 **
 
 (a) A memorandum of understanding may not expire until it is succeeded by a memorandum of understanding that is agreed to and ratified or adopted by arbitration under this title.
 

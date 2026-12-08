@@ -224,7 +224,7 @@ Status: IN EFFECT
 
   (3) A political committee may not receive or disburse money or any other thing of value if there is a vacancy in the office of chairman or the office of treasurer.
 
-§13-207. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
+### Version: § 13-207 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
 
 (a) This section applies to a political committee other than a political club.
 
@@ -330,7 +330,7 @@ An individual may appoint a campaign manager by:
 
   (2) filing the form with the board where the individual is required to file a certificate of candidacy.
 
-§13-212. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
+### Version: § 13-212 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
 
 A candidate, candidate's representative, or chair of a campaign finance entity may appoint a campaign manager.
 
@@ -376,7 +376,7 @@ Status: IN EFFECT
 
 (c) Subject to subsection (b) of this section, the chairman, treasurer, or campaign manager of a campaign finance entity may serve as the chairman, treasurer, or campaign manager of another campaign finance entity.
 
-§13-215. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
+### Version: § 13-215 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
 
 (a) Each chair and treasurer shall be a registered voter of the State.
 
@@ -436,7 +436,7 @@ Status: IN EFFECT
 
   (3) A chairman who is a candidate may not approve a disbursement for a campaign finance entity.
 
-§13-218. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
+### Version: § 13-218 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
 
 (a) The treasurer is the financial steward of the campaign finance entity.
 
@@ -528,7 +528,7 @@ Status: IN EFFECT
 
 (e) Within 30 days after filing a campaign finance report at the State Board, the treasurer of an authorized candidate campaign committee shall provide both the candidate and the chairman with a copy of the most recent campaign account bank statement.
 
-§13-220. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
+### Version: § 13-220 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
 
 (a) (1) Each campaign finance entity shall designate one or more campaign accounts.
 
@@ -1334,7 +1334,7 @@ Status: IN EFFECT
 
 A person who claims that money is due from a campaign finance entity shall present a claim for payment to the treasurer or subtreasurer not later than 30 days after the election for which the liability was incurred.
 
-§13-246. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
+### Version: § 13-246 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
 
 A person who claims that money is due from a campaign finance entity shall present a claim for payment to the treasurer not later than 30 days after the election for which the liability was incurred.
 
@@ -3080,7 +3080,7 @@ Status: IN EFFECT
 
 (s) Penalties collected under this section shall be distributed to the Fair Campaign Financing Fund established under § 15-103 of this article.
 
-§13-604.1. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
+### Version: § 13-604.1 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
 
 (a) In this section, "person" includes a political committee.
 

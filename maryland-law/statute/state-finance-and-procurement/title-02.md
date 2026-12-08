@@ -806,7 +806,7 @@ Status: IN EFFECT
 
   (2) monitor and report to the Department of Budget and Management on the State's progress towards implementing § 2-210 of this subtitle.
 
-§2-209. // EFFECTIVE JUNE 30, 2027 PER CHAPTERS 314 AND 315 OF 2025 //
+### Version: § 2-209 // EFFECTIVE JUNE 30, 2027 PER CHAPTERS 314 AND 315 OF 2025 //
 
 // EFFECTIVE UNTIL JUNE 30, 2029 PER CHAPTERS 28 AND 29 OF 2024 //
 
@@ -962,7 +962,7 @@ Status: IN EFFECT
 
 (e) The Department shall provide technical assistance and interpretations of policy requirements in order to ensure the effective and efficient implementation of this section.
 
-§2-210. // EFFECTIVE JUNE 30, 2027 PER CHAPTERS 314 AND 315 OF 2025 //
+### Version: § 2-210 // EFFECTIVE JUNE 30, 2027 PER CHAPTERS 314 AND 315 OF 2025 //
 
 // EFFECTIVE UNTIL JUNE 30, 2029 PER CHAPTERS 28 AND 29 OF 2024 //
 

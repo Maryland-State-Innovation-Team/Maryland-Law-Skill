@@ -932,7 +932,7 @@ Status: IN EFFECT
 
 (g) An eligible limited-income customer who participates in a mechanism under this section may also be eligible for other assistance programs offered in the State, including those offered by a utility company or the Office of Home Energy Programs, the Department of Housing and Community Development, or any other public or private source.
 
-§4-309. ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 525 AND 526 OF 2026 **
+### Version: § 4-309 ** TAKES EFFECT JULY 1, 2027 PER CHAPTERS 525 AND 526 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 

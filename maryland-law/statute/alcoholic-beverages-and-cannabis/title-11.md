@@ -1974,7 +1974,7 @@ Status: IN EFFECT
 
   (2) if the license was not in existence as of July 1, 2025, to a location outside the assessment district in which the license was originally issued.
 
-§11-1602. // EFFECTIVE DECEMBER 31, 2028 PER CHAPTERS 818 AND 819 OF 2025 //
+### Version: § 11-1602 // EFFECTIVE DECEMBER 31, 2028 PER CHAPTERS 818 AND 819 OF 2025 //
 
 (a) In this section, "assessment district" means a tax assessment district established by the county through local law.
 

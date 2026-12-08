@@ -2456,7 +2456,7 @@ Status: IN EFFECT
 
 (c) "Committee" means the Mortality and Quality Review Committee.
 
-§5-801. // EFFECTIVE DECEMBER 31, 2032 PER CHAPTER 221 OF 2022 //
+### Version: § 5-801 // EFFECTIVE DECEMBER 31, 2032 PER CHAPTER 221 OF 2022 //
 
 In this subtitle, "Committee" means the Mortality Review Committee.
 
@@ -2470,7 +2470,7 @@ Status: IN EFFECT
 
 (b) The purpose of the Committee is to prevent avoidable injuries and avoidable deaths and to improve the quality of care provided to persons with developmental disabilities.
 
-§5-802. // EFFECTIVE DECEMBER 31, 2032 PER CHAPTER 221 OF 2022 //
+### Version: § 5-802 // EFFECTIVE DECEMBER 31, 2032 PER CHAPTER 221 OF 2022 //
 
 (a) There is a Mortality Review Committee established within the Department.
 
@@ -2498,7 +2498,7 @@ The Committee shall:
 
   (4) Make recommendations to the Secretary and the Secretary of Disabilities to prevent avoidable injuries and avoidable deaths and improve quality of care.
 
-§5-803. // EFFECTIVE DECEMBER 31, 2032 PER CHAPTER 221 OF 2022 //
+### Version: § 5-803 // EFFECTIVE DECEMBER 31, 2032 PER CHAPTER 221 OF 2022 //
 
 The Committee shall:
 
@@ -2660,7 +2660,7 @@ Status: IN EFFECT
 
   (2) Preliminary findings or recommendations shall be confidential and not discoverable or admissible under § 1-401 of the Health Occupations Article.
 
-§5-808. // EFFECTIVE DECEMBER 31, 2032 PER CHAPTER 221 OF 2022 //
+### Version: § 5-808 // EFFECTIVE DECEMBER 31, 2032 PER CHAPTER 221 OF 2022 //
 
 (a) (1) At least once in a calendar year, the Committee shall prepare a report for public distribution.
 

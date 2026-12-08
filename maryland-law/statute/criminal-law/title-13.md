@@ -392,7 +392,7 @@ Status: IN EFFECT
 
 (g) "Raffle" means one or more drawings from a single series of chances sold.
 
-§13-501. // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 483 AND 484 OF 2026 //
+### Version: § 13-501 // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 483 AND 484 OF 2026 //
 
 (a) In this subtitle the following words have the meanings indicated.
 
@@ -462,7 +462,7 @@ Status: IN EFFECT
 
   (2) receive any of the proceeds of the gaming event for personal use or benefit.
 
-§13-503. // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 483 AND 484 OF 2026 //
+### Version: § 13-503 // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 483 AND 484 OF 2026 //
 
 (a) Before an organization listed in subsection (b) of this section may operate a gaming event, the organization shall obtain a permit from the commissioner.
 
@@ -530,7 +530,7 @@ Status: IN EFFECT
 
 (b) Except as provided in § 13-505.1(d)(1)(ii) of this subtitle, a permit holder may not conduct more than 12 raffles in a calendar year.
 
-§13-505. // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 483 AND 484 OF 2026 //
+### Version: § 13-505 // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 483 AND 484 OF 2026 //
 
 (a) A permit holder may award prizes in merchandise and money in a raffle in any amount.
 
@@ -766,7 +766,7 @@ Status: IN EFFECT
 
 (b) A person who violates this section is guilty of a misdemeanor and on conviction is subject to imprisonment not exceeding 1 year or a fine not exceeding $1,000 or both.
 
-§13-510. // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 483 AND 484 OF 2026 //
+### Version: § 13-510 // EFFECTIVE JUNE 30, 2029 PER CHAPTERS 483 AND 484 OF 2026 //
 
 (a) A person may not knowingly conduct or attempt to conduct a bazaar or raffle in violation of §§ 13-503 through 13-505 of this subtitle.
 

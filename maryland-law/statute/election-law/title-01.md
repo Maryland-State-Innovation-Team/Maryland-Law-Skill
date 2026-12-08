@@ -274,7 +274,7 @@ Status: IN EFFECT
 
 (zz) "Write-in vote" means a vote cast, in a contest at a general election, for an individual whose name is not on the ballot for that contest.
 
-§1-101. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
+### Version: § 1-101 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 441 OF 2026 **
 
 (a) In this article the following words have the meanings indicated unless a different meaning is clearly intended from the context.
 

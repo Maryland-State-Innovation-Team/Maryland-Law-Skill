@@ -78,7 +78,7 @@ Status: ** SUBJECT TO REFERENDUM NOVEMBER 2026 - CHAPTER 878 OF 2026 **
 
 (g) A member of the Commission may not receive any compensation for the member's services as such but shall be allowed any expenses necessarily incurred in the performance of the member's duties as such member.
 
-§4A. ** SUBJECT TO REFERENDUM NOVEMBER 2026 - CHAPTER 878 OF 2026 **
+### Version: § 4A ** SUBJECT TO REFERENDUM NOVEMBER 2026 - CHAPTER 878 OF 2026 **
 
 (a) There is a Commission on Judicial Disabilities composed of eleven persons appointed by the Governor of Maryland, by and with the advice and consent of the Senate.
 
@@ -138,7 +138,7 @@ Status: ** SUBJECT TO REFERENDUM NOVEMBER 2026 - CHAPTER 878 OF 2026 **
 
 (c) This section is alternative to, and cumulative with, the methods of retirement and removal provided in Sections 3 and 4 of this Article, and in Section 26 of Article III of this Constitution.
 
-§4B. ** SUBJECT TO REFERENDUM NOVEMBER 2026 - CHAPTER 878 OF 2026 **
+### Version: § 4B ** SUBJECT TO REFERENDUM NOVEMBER 2026 - CHAPTER 878 OF 2026 **
 
 (a) (1) The Commission on Judicial Disabilities has the power to:
 

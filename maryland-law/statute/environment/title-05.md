@@ -2928,7 +2928,7 @@ Status: IN EFFECT
 
 (b) The General Assembly declares that the Chesapeake Bay and the tidewater portions of its tributaries are a great natural asset and resource to the State and its counties. Portions of these areas are threatened with inundation by the unconfined dumping of vast quantities of spoil from dredging operations within Baltimore Harbor and certain dumpings of sewage sludge. This inundation and unconfined dumping will pollute and despoil valuable portions of the bottomland in the Chesapeake Bay and its tidewater tributaries and be grossly harmful to fish and marine life in these and adjacent waters, to use for recreation, and to the economic and social life of the people of this State.
 
-§5-1101. // EFFECTIVE MAY 31, 2029 PER CHAPTER 14 OF THE 2025 SPECIAL SESSION //
+### Version: § 5-1101 // EFFECTIVE MAY 31, 2029 PER CHAPTER 14 OF THE 2025 SPECIAL SESSION //
 
 (a) In this subtitle the following words have the meanings indicated.
 
@@ -2998,7 +2998,7 @@ Status: IN EFFECT
 
   (2) The Board of Public Works may not approve an application for the alteration of any tidal wetland or waters of the State submitted for the purpose of constructing a confined aquatic disposal cell from June 1, 2025, through May 31, 2029, both inclusive.
 
-§5-1102. // EFFECTIVE MAY 31, 2029 PER CHAPTER 14 OF THE 2025 SPECIAL SESSION //
+### Version: § 5-1102 // EFFECTIVE MAY 31, 2029 PER CHAPTER 14 OF THE 2025 SPECIAL SESSION //
 
 (a) A person may not redeposit in an unconfined manner dredged material from Baltimore Harbor into or onto any portion of the water or bottomland of the Chesapeake Bay or of the tidewater portions of any of the Chesapeake Bay's tributaries outside of Baltimore Harbor. However, the dredged material may be redeposited in contained areas approved by the Department.
 

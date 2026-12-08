@@ -1844,7 +1844,7 @@ Status: IN EFFECT
 
   (4) The EMS Board may delegate to the Office of Administrative Hearings the authority to hear contested cases and issue recommendations.
 
-§13-516. ** TAKES EFFECT JANUARY 1, 2030 PER CHAPTER 75 OF 2024 **
+### Version: § 13-516 ** TAKES EFFECT JANUARY 1, 2030 PER CHAPTER 75 OF 2024 **
 
 (a) (1) In this section the following words have the meanings indicated.
 

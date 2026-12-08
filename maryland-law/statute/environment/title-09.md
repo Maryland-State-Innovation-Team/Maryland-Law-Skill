@@ -12972,7 +12972,7 @@ Status: IN EFFECT
 
 (l) The Department shall adopt regulations that are necessary or appropriate to carry out the provisions of this section.
 
-§9-1605.2. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 150 OF 2012, CHAPTERS 366 AND 367 OF 2017, AND CHAPTERS 694 AND 695 OF 2021 //
+### Version: § 9-1605.2 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 150 OF 2012, CHAPTERS 366 AND 367 OF 2017, AND CHAPTERS 694 AND 695 OF 2021 //
 
 // EFFECTIVE UNTIL JUNE 30, 2031 PER CHAPTER 645 OF 2021 //
 
@@ -13482,7 +13482,7 @@ Status: IN EFFECT
 
 (l) The Department shall adopt regulations that are necessary or appropriate to carry out the provisions of this section.
 
-§9-1605.2. // EFFECTIVE JUNE 30, 2031 PER CHAPTER 645 OF 2021 //
+### Version: § 9-1605.2 // EFFECTIVE JUNE 30, 2031 PER CHAPTER 645 OF 2021 //
 
 (a) (1) There is a Bay Restoration Fund.
 

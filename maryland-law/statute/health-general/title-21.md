@@ -2982,7 +2982,7 @@ Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&sec
 
       2. The Attorney General.
 
-§21-2C-13. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 692 OF 2019 **
+### Version: § 21-2C-13 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 692 OF 2019 **
 
 (a) On or after January 1, 2022, the Board may set upper payment limits for prescription drug products that are:
 
@@ -3070,7 +3070,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTERS 610 AND 611 OF 2025 **
 
     (ii) Require additional funding to be allocated to the Maryland Medical Assistance Program budget.
 
-§21-2C-16. ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 610 AND 611 OF 2025 **
+### Version: § 21-2C-16 ** CONTINGENCY - NOT IN EFFECT - CHAPTERS 610 AND 611 OF 2025 **
 
 (a) (1) The Board, in consultation with the Stakeholder Council, shall determine whether, in addition to setting upper payment limits in accordance with § 21-2C-14 of this subtitle, it is in the best interest of the State for the Board to establish a process for setting upper payment limits for purchases and payor reimbursements of prescription drug products in the State that the Board determines have led or will lead to an affordability challenge.
 
@@ -3820,7 +3820,7 @@ Status: IN EFFECT
 
   (4) Agrees to permit access to the food establishment for purposes of any inspection permitted or required under this subtitle.
 
-§21-309. ** TAKES EFFECT JANUARY 31, 2027 PER CHAPTER 189 OF 2026 **
+### Version: § 21-309 ** TAKES EFFECT JANUARY 31, 2027 PER CHAPTER 189 OF 2026 **
 
 (a) In this section, temporary food service facility" means a food service facility that operates during a period of time of not more than 30 consecutive days at a fixed location in conjunction with a fair, carnival, public exhibition, construction project, recreational facility, or similar gathering.
 
@@ -5118,7 +5118,7 @@ Status: IN EFFECT
 
 (y) "Transfer station" means a place where milk is transferred directly from a milk tank truck to another milk tank truck for delivery to a milk plant.
 
-§21-401. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 530 OF 2019 **
+### Version: § 21-401 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 530 OF 2019 **
 
 (a) In this subtitle the following words have the meanings indicated.
 
@@ -5592,7 +5592,7 @@ After the milk product has been processed, each milk product shall be labeled wi
 
   (2) Any other information that the Secretary requires by rule or regulation.
 
-§21-424. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 530 OF 2019 **
+### Version: § 21-424 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 530 OF 2019 **
 
 (a) After the milk product has been processed, each milk product shall be labeled with:
 

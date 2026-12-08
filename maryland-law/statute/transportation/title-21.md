@@ -180,7 +180,7 @@ Status: IN EFFECT
 
   (3) Any person who violates any provision of this subsection is in violation of the law to the same extent and is subject to the same penalty as if the motor vehicle were driven on a highway.
 
-§21-101.1. // EFFECTIVE SEPTEMBER 30, 2028 PER CHAPTERS 421 AND 422 OF 2025 //
+### Version: § 21-101.1 // EFFECTIVE SEPTEMBER 30, 2028 PER CHAPTERS 421 AND 422 OF 2025 //
 
 (a) The provisions of this title relating to the driving of vehicles refer only to the driving of vehicles on highways, except:
 
@@ -3140,7 +3140,7 @@ Status: IN EFFECT
 
 (l) On or before October 1, 2030, and on or before October 1 every 5 years thereafter, Montgomery County or a municipality in Montgomery County shall evaluate each speed monitoring system used in accordance with subsection (b)(1)(vi)7 of this section for its effectiveness in reducing the motor vehicle speed at or below which 85% of the drivers travel at the location of the speed monitoring system.
 
-§21-809. // EFFECTIVE SEPTEMBER 30, 2028 PER CHAPTERS 606 AND 610 OF 2023 //
+### Version: § 21-809 // EFFECTIVE SEPTEMBER 30, 2028 PER CHAPTERS 606 AND 610 OF 2023 //
 
 // EFFECTIVE UNTIL JUNE 30, 2030 PER CHAPTER 582 OF 2025 //
 
@@ -3560,7 +3560,7 @@ Status: IN EFFECT
 
 (l) On or before October 1, 2030, and on or before October 1 every 5 years thereafter, Montgomery County or a municipality in Montgomery County shall evaluate each speed monitoring system used in accordance with subsection (b)(1)(vi)6 of this section for its effectiveness in reducing the motor vehicle speed at or below which 85% of the drivers travel at the location of the speed monitoring system.
 
-§21-809. // EFFECTIVE JUNE 30, 2030 PER CHAPTER 582 OF 2025 //
+### Version: § 21-809 // EFFECTIVE JUNE 30, 2030 PER CHAPTER 582 OF 2025 //
 
 (a) (1) In this section the following words have the meanings indicated.
 
@@ -7406,7 +7406,7 @@ Status: IN EFFECT
 
   (4) This subsection may be applied to enforce a reciprocal agreement entered into by the State and another jurisdiction in accordance with § 21-1415 of this subtitle.
 
-§21-1414. ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 482 OF 2026 **
+### Version: § 21-1414 ** TAKES EFFECT JANUARY 1, 2027 PER CHAPTER 482 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 

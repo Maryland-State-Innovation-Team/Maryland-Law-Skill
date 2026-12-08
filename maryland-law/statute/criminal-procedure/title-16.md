@@ -152,7 +152,7 @@ Status: IN EFFECT
 
 (c) Subsection (b)(1)(vii) of this section may not be construed to prevent a respondent from retaining private counsel at the respondent's own expense.
 
-§16-204. // EFFECTIVE JUNE 30, 2030 PER CHAPTERS 703 AND 704 OF 2024 //
+### Version: § 16-204 // EFFECTIVE JUNE 30, 2030 PER CHAPTERS 703 AND 704 OF 2024 //
 
 (a) Representation of an indigent individual may be provided in accordance with this title by the Public Defender or, subject to the supervision of the Public Defender, by the deputy public defender, district public defenders, assistant public defenders, or panel attorneys.
 

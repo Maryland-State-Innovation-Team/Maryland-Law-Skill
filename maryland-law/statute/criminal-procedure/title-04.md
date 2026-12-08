@@ -360,7 +360,7 @@ Status: IN EFFECT
 
   (2) If the District Court makes a finding under paragraph (1)(ii)3 of this subsection that detention in a secure juvenile facility would pose a risk of harm to the child or others, the District Court shall state the reasons for the finding on the record.
 
-§4-202. ** TAKES EFFECT OCTOBER 1, 2029 PER CHAPTER 609 OF 2026 **
+### Version: § 4-202 ** TAKES EFFECT OCTOBER 1, 2029 PER CHAPTER 609 OF 2026 **
 
 (a) (1) In this section the following words have the meanings indicated.
 

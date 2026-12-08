@@ -1336,7 +1336,7 @@ Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&sec
 
   (3) The State Highway Administrator shall promptly report to the General Assembly, in accordance with § 2-1257 of the State Government Article, regarding any decision to stop issuing or renewing exceptional hauling permits under this section and the reason for the decision.
 
-§24-113.2. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 353 OF 2017 **
+### Version: § 24-113.2 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 353 OF 2017 **
 
 (a) Unless otherwise provided by federal law, an exceptional hauling permit issued under this section is not valid on the interstate highway system, as defined in § 8-101(j) of this article.
 

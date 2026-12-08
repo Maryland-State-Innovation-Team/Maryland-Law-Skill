@@ -298,7 +298,7 @@ Status: IN EFFECT
 
   (2) if appropriate, forward a recommendation made under item (1) of this subsection to the Maryland Department of Health for inclusion in the database.
 
-§5-304. // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTER 166 OF 2026 //
+### Version: § 5-304 // EFFECTIVE SEPTEMBER 30, 2029 PER CHAPTER 166 OF 2026 //
 
 (a) (1) In this section the following words have the meanings indicated.
 
@@ -810,7 +810,7 @@ Status: ** CONTINGENCY - IN EFFECT - CHAPTER 229 OF 2002 **
 
   (2) the education program is expected to be completed in the calendar year that the child attains the age of 19 years.
 
-§5-310. ** CONTINGENCY - NOT IN EFFECT - CHAPTER 229 OF 2002 **
+### Version: § 5-310 ** CONTINGENCY - NOT IN EFFECT - CHAPTER 229 OF 2002 **
 
 (a) (1) For a recipient that is an assistance unit that includes adults and children or minor parents and children, the amount of assistance shall be designated as follows:
 
