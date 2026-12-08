@@ -1,0 +1,59 @@
+# Evaluation
+
+Two kinds of evaluation were used to develop and tune the skill's guidance and `scripts/mdlaw.py`.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `questions.json` | 40 development questions (24 from residents, 16 from agency staff), each with gold citations (`gold`, any of which counts), key facts, and a keyword `query` written the way the search guide recommends |
+| `heldout.json` | 18 held-out questions on topics that are **not** mentioned in the skill's guidance, used only to check the final guidance |
+| `agent_prompt.md` | Prompt template given to agent evaluators (read SKILL.md, answer from the files only, log every command, give feedback) |
+| `run_search_eval.py` | Retrieval benchmark: does `mdlaw.py search` rank a gold provision in the top k for the raw question and for the reformulated `query`? |
+
+```bash
+python evals/run_search_eval.py -k 10                       # dev set
+python evals/run_search_eval.py --data /fast/disk/maryland-law  # same, against a copy on a faster disk
+```
+
+## Results (data version 2026.12.08)
+
+### Retrieval benchmark (dev set, `mdlaw.py search`, hit@10)
+
+| Query form | Hit@10 | Correct section ranked #1 | MRR |
+|---|---|---|---|
+| Raw natural-language question | 22/40 | - | - |
+| Keyword reformulation (as the guide teaches), original length normalization | 40/40 | 30/40 | 0.840 |
+| Keyword reformulation, tuned length normalization (`LEN_B0=0.5, LEN_B=0.5, LEN_AVG=6000`) | 40/40 | 34/40 | 0.897 |
+
+Takeaway: the single biggest factor is **translating the question into statutory vocabulary**
+(e.g. "sick leave" -> `earned sick and safe leave`). That instruction is step 2 of SKILL.md.
+
+### Agent evaluation, round 1 (dev set, 4 agents x 10 questions)
+
+Agents followed only SKILL.md (plus whatever it pointed to) against a copy of the skill.
+
+- **40/40** answers cited the controlling provision and stated the key fact correctly; one gold "fact"
+  (a weekly job-contact count for unemployment) turned out not to be in the law text, and the agent
+  correctly said so.
+- ~3 tool calls per question on average (range 1-6).
+- One substantive catch: COMAR 29.03.02.03 still lists a "good and substantial reason" requirement
+  for handgun carry permits that PS § 5-306 no longer contains - now a documented pitfall ("COMAR can lag").
+
+Friction reported, and what changed:
+
+| Feedback | Change |
+|---|---|
+| Mapping a grep hit to a pinpoint citation took manual awk | `mdlaw.py where FILE:LINE` -> `Md. Code, Real Property § 8-203(e)(4)` + Source URL |
+| `get` truncated long sections; notice easy to miss | single sections never truncated; pinpoint `get "RP 8-203(e)"`; line spans `file:441-659` |
+| Operative numbers live in definitions | `mdlaw.py defs "personal use amount"` |
+| `Env`, `Envir.` not accepted | more abbreviations + "did you mean" suggestions |
+| `python` not installed, only `python3` | docs use `python3` |
+| Degree sign (`135°F`), rates in cents, numbers spelled out | added to search guide |
+| Penalties in other articles; special-case vs general sections; stale COMAR; when to stop | added to pitfalls |
+| Read the topic map up front | SKILL.md step 1 now says so |
+| Data version for the disclaimer | printed in every `mdlaw.py` footer |
+
+### Agent evaluation, round 2 (held-out set)
+
+See the table appended below after the run.
