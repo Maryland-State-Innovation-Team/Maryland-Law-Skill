@@ -37,36 +37,46 @@ Text is normalized for searching: straight quotes (`"`, `'`), ASCII hyphens in s
 
 ## How to research a question
 
-1. **Translate the question into the law's vocabulary** before searching. Statutes say "landlord/tenant",
-   "motor vehicle", "minor", "individual", "unit", "licensee"; agencies' regulations say "the
-   Administration", "the Board". See `references/search-guide.md` for a topic-to-article map and synonyms.
-2. **Pick the right body of law.** Rights, crimes, taxes, deadlines and penalties set by the General
-   Assembly are in `statute/`; the details an agency adopts to implement a statute (forms, fees,
-   procedures, standards) are in `regs/`; fundamental rights and structure of government are in
-   `constitution/`. Usually find the statute first, then the regulations that implement it.
-3. **Search.** Either:
-   - `python scripts/mdlaw.py search "security deposit" --scope statute` - ranked section-level results
-     with file:line and Source URL (`--in real-property` narrows to one article or folder; `--all` requires
-     every term); or
-   - `grep -rn -i "security deposit" statute/real-property/` - exact, fast, and works without Python.
-   - Find the right COMAR chapter fast: `grep -i "child care" regs/INDEX.md`.
-4. **Read the whole section, then its neighbors.** Open the file at the reported line. Check the
-   definitions section for the subtitle (usually the first section, e.g. `§ 8-101`, `.02 Definitions`),
-   exceptions, and cross-referenced sections (`python scripts/mdlaw.py get "RP 8-203"`).
-5. **Answer with citations and links.** Quote the operative language, cite each provision, and give its
-   Source URL. Note status lines (e.g. `IN EFFECT`, `// EFFECTIVE UNTIL ... //`, `EMERGENCY REGULATION`,
-   `[Repealed]`) when relevant. End with the disclaimer.
+Run commands from this skill folder. Use `python3` (use `python` only if `python3` is missing).
+`M="python3 scripts/mdlaw.py"` saves typing.
+
+1. **Orient first.** For any topic you don't already know the Code article for, read the topic map
+   and synonym list in `references/search-guide.md` (1 read; it usually saves several searches).
+2. **Translate the question into the law's vocabulary.** "sick leave" -> `earned sick and safe leave`,
+   "cell phone" -> `handheld telephone`, "drunk driving" -> `under the influence of alcohol per se`,
+   "sue" -> `civil action`. Agency rules say "the Administration", "the Board", "licensee".
+3. **Pick the body of law.** Rights, crimes, taxes, deadlines, and penalties set by the General Assembly
+   are in `statute/`. Agency details (forms, fees, procedures, standards, ratios, temperatures) are in
+   `regs/`. Fundamental rights and government structure are in `constitution/`. Usually find the
+   statute first, then the regulations that implement it (COMAR chapters name it on their `Authority:` line).
+4. **Search** - pick one:
+   - `$M search "security deposit 45 days" --scope statute [--in real-property]` - ranked sections with
+     `file:start-end`, the best-matching subsection as a pinpoint cite, and the Source URL.
+   - `grep -rn -i "security deposit" statute/real-property/` - exact; then `$M where FILE:LINE` turns any
+     grep hit into a pinpoint citation (e.g. `Md. Code, Real Property § 8-203(e)(4)`) and Source URL.
+   - COMAR chapters: `grep -i "child care" regs/INDEX.md`, then `$M toc 13A.16.08`.
+   - Defined terms: `$M defs "personal use amount"` (operative numbers often live in definitions).
+5. **Read with `get`, not `sed`/`cut`.** `$M get "RP 8-203"` prints the whole section (never truncated),
+   `$M get "RP 8-203(e)"` just a subsection. Lines can be 1,000+ characters - don't pipe through
+   `cut`; use `fold -w 200` if you must. Then check the definitions section for the subtitle (usually
+   the first section, e.g. `§ 8-101`, `.02 Definitions`), exceptions ("Except as provided in..."),
+   applicability ("This section does not apply..."), and cross-referenced sections.
+6. **Answer with citations and links.** Quote the operative language, pinpoint-cite each provision,
+   and give its Source URL. Mention status notes (`IN EFFECT`, `// EFFECTIVE UNTIL ... //`,
+   `EMERGENCY REGULATION`, `[Repealed]`) when relevant. End with the disclaimer, including the data
+   version shown at the bottom of `mdlaw.py` output (also in `SOURCES.md`).
 
 ## Looking up a citation
 
-`python scripts/mdlaw.py get "<citation>"` accepts most common forms:
-`CR 3-202`, `Crim. Law § 3-202`, `Criminal Law Article, §3-202`, `Md. Code Ann., Real Prop. § 8-203`,
-`HG 4-301`, `COMAR 10.09.24.02`, `10.09.24` (whole chapter), `Md. Const. art. IV, § 1`,
-`Declaration of Rights art. 24`. Without Python: `grep -n "^## .*Real Property § 8-203$" statute/real-property/title-08.md`.
+`$M get "<citation>"` accepts most common forms, with optional pinpoints:
+`CR 3-202`, `Crim. Law § 3-202(a)(1)`, `Criminal Law Article, §3-202`, `Md. Code Ann., Real Prop. § 8-203`,
+`HG 4-301`, `Envir. 4-203`, `COMAR 10.09.24.02B(8)`, `10.09.24` (whole chapter), `Md. Const. art. IV, § 1`,
+`Declaration of Rights art. 24`. Without Python: `grep -n "^## .*Real Property § 8-203$" statute/real-property/title-08.md`
+and read to the next `## ` line.
 
-`python scripts/mdlaw.py toc RP 8` prints the first line of every section in a title (statutes have
-no official catchlines in this data, so this is the quickest outline). `toc 26.11` lists COMAR chapters;
-`toc 10.15.03` lists the regulations in one chapter with line numbers.
+`$M toc RP 8` prints the first line of every section in a title (statutes have no official catchlines
+in this data, so this is the quickest outline). `toc 26.11` lists COMAR chapters; `toc 10.15.03` lists
+the regulations in one chapter with line numbers.
 
 ## Citing
 
@@ -84,5 +94,9 @@ no official catchlines in this data, so this is the quickest outline). `toc 26.1
 - Not official and possibly stale; check `SOURCES.md` for the data version and the Source URL for current text.
 - No county/municipal codes, Baltimore City Charter, session laws (Chapters), bills, or federal law.
 - Statute sections have no catchlines here; COMAR attachments/forms and images are linked, not included.
+- No agency guidance, manuals, forms, or policies (e.g. how many job contacts UI requires each week):
+  if the text doesn't say, stop searching and refer the user to the agency.
+- COMAR can lag behind statutes - when a regulation conflicts with a newer statute, the statute controls;
+  say so and compare the regulation's `History:` dates.
 
-More: `references/search-guide.md` (search strategy, topic map, synonyms, pitfalls).
+More: `references/search-guide.md` (topic map, synonyms, search tactics, reading pitfalls, answer template).

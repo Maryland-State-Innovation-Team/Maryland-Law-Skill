@@ -1,0 +1,20 @@
+[
+  {"id": "ho-01", "persona": "driver", "question": "What is the maximum speed limit on Maryland interstate highways?", "gold": ["TR 21-801.1"], "facts": ["70"]},
+  {"id": "ho-02", "persona": "contractor", "question": "Do I need a state license to do home improvement work like remodeling kitchens?", "gold": ["BR 8-301"], "facts": ["license"]},
+  {"id": "ho-03", "persona": "worker", "question": "Can my boss fire me for missing work because I was called for jury duty?", "gold": ["CJ 8-501"], "facts": ["may not"]},
+  {"id": "ho-04", "persona": "store clerk", "question": "How old does someone have to be to buy cigarettes or vapes in Maryland?", "gold": ["CR 10-107"], "facts": ["21"]},
+  {"id": "ho-05", "persona": "resident", "question": "I was arrested but the charges were dropped. Can I get the record expunged?", "gold": ["CP 10-105"], "facts": ["nolle prosequi", "petition"]},
+  {"id": "ho-06", "persona": "resident", "question": "What is the penalty for littering or illegal dumping?", "gold": ["CR 10-110"], "facts": ["fine"]},
+  {"id": "ho-07", "persona": "teenager", "question": "Do I need to take a hunter safety course before getting a hunting license?", "gold": ["NR 10-301.1"], "facts": ["certificate", "hunter safety"]},
+  {"id": "ho-08", "persona": "former employee", "question": "When does my former employer have to pay my final paycheck after I quit?", "gold": ["LE 3-505"], "facts": ["next regular"]},
+  {"id": "ho-09", "persona": "tenant", "question": "Is there a limit on how much my landlord can charge as a late fee for rent?", "gold": ["RP 8-208"], "facts": ["5%"]},
+  {"id": "ho-10", "persona": "dog owner", "question": "If my dog bites someone, am I automatically liable?", "gold": ["CJ 3-1901"], "facts": ["rebuttable presumption", "knew or should have known"]},
+  {"id": "ho-11", "persona": "parent", "question": "How is child support calculated in Maryland?", "gold": ["FL 12-204", "FL 12-202"], "facts": ["guidelines", "schedule"]},
+  {"id": "ho-12", "persona": "student", "question": "Can the Governor veto a bill, and how can the legislature override the veto?", "gold": ["Md. Const. art. II, § 17"], "facts": ["three-fifths"]},
+  {"id": "ho-13", "persona": "resident", "question": "Do I have a right to a jury trial in a civil lawsuit under the Maryland Constitution?", "gold": ["Decl. of Rights art. 23"], "facts": ["inviolably preserved", "$25,000"]},
+  {"id": "ho-14", "persona": "agency hearing officer", "question": "What notice must an agency give a party before a contested case hearing under the Administrative Procedure Act?", "gold": ["SG 10-207", "SG 10-208"], "facts": ["reasonable notice"]},
+  {"id": "ho-15", "persona": "agency regulations coordinator", "question": "How can a State agency adopt an emergency regulation and how long can it stay in effect?", "gold": ["SG 10-111"], "facts": ["AELR", "emergency"]},
+  {"id": "ho-16", "persona": "county sanitarian", "question": "What are the percolation test requirements for an on-site sewage disposal (septic) system?", "gold": ["COMAR 26.04.02"], "facts": ["percolation"]},
+  {"id": "ho-17", "persona": "pool operator", "question": "When is a lifeguard required at a public swimming pool, and what certification must they have?", "gold": ["COMAR 10.17.01"], "facts": ["lifeguard certificate"]},
+  {"id": "ho-18", "persona": "homeowner", "question": "My house was sold at a tax sale. How long do I have to redeem it?", "gold": ["TP 14-827", "TP 14-833", "TP 14-828"], "facts": ["redeem"]}
+]

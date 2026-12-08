@@ -2,12 +2,14 @@
 """Search and cite the bundled Maryland law text (Python 3.8+, standard library only).
 
   mdlaw.py search "security deposit interest" [--scope statute|regs|constitution] [--in real-property] [-n 15]
-  mdlaw.py get "RP 8-203"            # also: "Real Property § 8-203", "COMAR 10.09.24.02",
+  mdlaw.py get "RP 8-203(e)(4)"      # pinpoint subsections work; also: "Real Property § 8-203", "COMAR 10.09.24.02",
                                      #       "Md. Const. art. IV, § 1", "Decl. of Rights art. 24"
   mdlaw.py toc real-property 8       # first line of every section in Real Property Title 8
   mdlaw.py toc "COMAR 26.11"         # chapters in a COMAR title/subtitle (with file:line)
   mdlaw.py toc 10.15.03              # regulations in one COMAR chapter
   mdlaw.py toc constitution          # every constitutional provision
+  mdlaw.py where statute/real-property/title-08.md:470   # grep hit -> "Md. Code, Real Property § 8-203(e)(4)"
+  mdlaw.py defs "personal use amount" [--scope statute] [--in criminal-law]
 
 RESEARCH USE ONLY. This is an unofficial copy of Maryland law; it is not legal advice and does
 not reflect case law or judicial interpretation. Verify against the Source URL printed with each hit.
@@ -40,7 +42,7 @@ ARTICLES = {
     "gec": ("economic-development", ["ec", "econ dev", "economic development"]),
     "ged": ("education", ["ed", "educ", "education"]),
     "gel": ("election-law", ["el", "elec law", "election law"]),
-    "gen": ("environment", ["en", "envir", "envt", "environment"]),
+    "gen": ("environment", ["en", "env", "envir", "envt", "environment", "environmental"]),
     "get": ("estates-and-trusts", ["et", "est & trusts", "estates & trusts", "estates and trusts"]),
     "gfl": ("family-law", ["fl", "fam law", "family law"]),
     "gfi": ("financial-institutions", ["fi", "fin inst", "financial institutions"]),
@@ -50,7 +52,7 @@ ARTICLES = {
     "ghs": ("housing-and-community-development", ["hs", "hcd", "hous & cmty dev", "housing"]),
     "ghu": ("human-services", ["hu", "hum servs", "human services"]),
     "gin": ("insurance", ["in", "ins", "insurance"]),
-    "gle": ("labor-and-employment", ["le", "lab & empl", "labor & employment", "labor"]),
+    "gle": ("labor-and-employment", ["le", "lab & empl", "lab & emp", "labor & employment", "labor"]),
     "glu": ("land-use", ["lu", "land use"]),
     "glg": ("local-government", ["lg", "local gov't", "local govt", "local government"]),
     "gnr": ("natural-resources", ["nr", "nat res", "natural resources"]),
@@ -62,8 +64,10 @@ ARTICLES = {
     "gsp": ("state-personnel-and-pensions", ["sp", "spp", "state pers & pens", "state personnel"]),
     "gtg": ("tax-general", ["tg", "tax-gen", "tax gen", "tax - general", "tax general"]),
     "gtp": ("tax-property", ["tp", "tax-prop", "tax prop", "tax - property", "tax property"]),
-    "gtr": ("transportation", ["tr", "transp", "transportation"]),
+    "gtr": ("transportation", ["tr", "transp", "trans", "transportation", "md vehicle law"]),
 }
+
+LEN_B0, LEN_B, LEN_AVG = 0.5, 0.5, 6000  # BM25-style length normalization (tuned on evals/)
 
 STOP = set("a an and are as at be by can do does for from has have how i if in is it its may "
            "maryland md of on or that the their there this to under what when where which who "
@@ -122,6 +126,18 @@ def files_for(scope: str | None, within: str | None):
             if f.name == "INDEX.md":
                 continue
             yield f
+
+
+_CACHE: dict = {}
+
+
+def _load(f: Path):
+    """(normalized text, lowercased text) for a data file; cached for repeated searches in one process."""
+    hit = _CACHE.get(f)
+    if hit is None:
+        text = norm(f.read_text(encoding="utf-8"))
+        hit = _CACHE[f] = (text, text.lower())
+    return hit
 
 
 def source_of(body: str) -> str:
@@ -188,8 +204,7 @@ def search(query: str, scope=None, within=None, limit=15, require_all=False):
     df = [0] * len(terms)
     n_sections = 0
     for f in files_for(scope, within):
-        text = norm(f.read_text(encoding="utf-8"))
-        low = text.lower()
+        text, low = _load(f)
         if within and not (within.lower() in f.relative_to(DATA).as_posix().lower()
                            or norm(within).lower() in low):
             continue
@@ -231,7 +246,7 @@ def search(query: str, scope=None, within=None, limit=15, require_all=False):
                 if terms[ti][1].search(title):
                     score += 0.4 * idf[ti]
                 continue
-            tf = v * 1.2 / (v + 1.2 * (0.25 + 0.75 * length / 3000))
+            tf = v * 1.2 / (v + 1.2 * (LEN_B0 + LEN_B * length / LEN_AVG))
             score += idf[ti] * (1 + tf)
             if terms[ti][1].search(heading):
                 score += 0.6 * idf[ti]
@@ -271,13 +286,26 @@ def cmd_search(a):
     for score, sec, c, text in results:
         body = sec.body
         rel = sec.file.relative_to(DATA).as_posix()
+        first = sec.line
+        last = first + body.rstrip("\n").count("\n")
+        # best line: most distinct query terms, then earliest
+        lines = body.split("\n")
+        best_i, best_k = 0, 0
+        for i, l in enumerate(lines[1:], 1):
+            ll = norm(l).lower()
+            k = sum(1 for _, rx in terms if rx.search(ll))
+            if k > best_k:
+                best_i, best_k = i, k
+        pin = dict(line_paths(body)).get(best_i, []) if best_i else []
         print(f"[{score:5.1f}] {sec.heading}")
-        print(f"        {rel}:{sec.line}   {source_of(body)}")
+        print(f"        {rel}:{first}-{last}   {source_of(body)}")
         if rel.startswith("regs"):
             print(f"        in: {sec.context}")
+        if best_i:
+            print(f"        best match: line {first + best_i} -> {cite_of(sec.heading, pin)}")
         print(f"        {snippet(body, terms)}")
         print()
-    print("Unofficial research copy - verify at the Source URL; not legal advice.")
+    print(footer())
 
 
 # --------------------------------------------------------------------------- citation lookup
@@ -286,15 +314,37 @@ ROMAN = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii":
          "xviii": "18", "xix": "19", "xx": "20"}
 
 
-def find_article(name: str):
+def _article_names():
+    for code, (folder, abbrs) in ARTICLES.items():
+        names = {code, folder, folder.replace("-", " "), folder.replace("-and-", " & ").replace("-", " ")}
+        names |= {re.sub(r"[.,]", "", x) for x in abbrs}
+        yield code, folder, names
+
+
+def _clean_article(name: str) -> str:
     n = re.sub(r"[.,§]", "", norm(name).lower()).replace(" and ", " & ").strip()
     n = re.sub(r"\s+article$", "", n).strip()
-    n = re.sub(r"^(md|maryland)\s+(code\s+)?(ann\s+)?", "", n).strip()
-    for code, (folder, abbrs) in ARTICLES.items():
-        cands = {code, folder, folder.replace("-", " ")} | {re.sub(r"[.,]", "", x) for x in abbrs}
-        if n in cands or n.replace("&", "and") in cands:
+    n = re.sub(r"^(md|maryland)\s+(code\s+)?(ann(otated)?\s+)?(code\s+)?", "", n).strip()
+    return re.sub(r"\s+", " ", n)
+
+
+def find_article(name: str):
+    n = _clean_article(name)
+    for code, folder, names in _article_names():
+        if n in names or n.replace("&", "and") in names or n.replace(" - ", "-") in names:
             return code, folder
     return None
+
+
+def suggest_article(name: str) -> str:
+    import difflib
+    n = _clean_article(name)
+    pool = {}
+    for code, folder, names in _article_names():
+        for x in names:
+            pool[x] = folder
+    close = difflib.get_close_matches(n, list(pool), n=3, cutoff=0.5)
+    return ", ".join(sorted({pool[c] for c in close})) or "see statute/INDEX.md"
 
 
 TO_ROMAN = {v: k.upper() for k, v in ROMAN.items()}
@@ -305,6 +355,24 @@ def title_file(folder: str, title: str) -> Path:
     return DATA / "statute" / folder / f"title-{t.zfill(2) if t.isdigit() else t.zfill(3)}.md"
 
 
+_PIN = re.compile(r"((?:\([0-9A-Za-z.\-]+\))+)\s*$")
+
+
+def split_pinpoint(cite: str):
+    """'RP 8-203(e)(4)' -> ('RP 8-203', ['e','4']); 'COMAR 10.15.03.06B(7)' -> (..., ['B','7'])."""
+    c = norm(cite).strip()
+    pins = []
+    m = _PIN.search(c)
+    if m and re.search(r"\d", c[:m.start()]):
+        pins = re.findall(r"\(([^)]+)\)", m.group(1))
+        c = c[:m.start()].strip()
+    m = re.search(r"(\d{2}[A-Z]?\.\d{2}\.\d{2,4}\.\d{2}(?:-\d)?)([A-Z])$", c)
+    if m:  # COMAR letter subsection glued to the regulation number
+        pins = [m.group(2)] + pins
+        c = c[:m.end(1)]
+    return c, pins
+
+
 def lookup(cite: str):
     """Resolve a citation to (file, heading regex, error message).
 
@@ -312,7 +380,7 @@ def lookup(cite: str):
     constitutional article.
     """
     c = norm(cite).strip()
-    m = re.search(r"\b(\d{2}[A-Z]?)\.(\d{2})\.(\d{2,4})(?:\.(\d{2}[A-Z]?))?\b", c, re.I)
+    m = re.search(r"\b(\d{2}[A-Z]?)\.(\d{2})\.(\d{2,4})(?:\.(\d{2}(?:-\d)?))?\b", c, re.I)
     if m and ("comar" in c.lower() or re.fullmatch(r"\s*[\d.A-Z]+\s*", c, re.I)):
         t, s, ch, reg = m.groups()
         t = t.upper()
@@ -321,7 +389,7 @@ def lookup(cite: str):
             return None, None, (f"No file for COMAR {t}.{s}.{ch}; it may be repealed or vacant - "
                                 f"grep '^- {t}.{s}.{ch} ' regs/INDEX.md")
         if reg:
-            return files[0], re.compile(rf"^## COMAR {re.escape(f'{t}.{s}.{ch}.{reg.upper()}')}\b", re.M), ""
+            return files[0], re.compile(rf"^## COMAR {re.escape(f'{t}.{s}.{ch}.{reg.upper()}')}(?![\d-])", re.M), ""
         return files[0], re.compile(rf"^# COMAR {re.escape(f'{t}.{s}.{ch}')}\b", re.M), ""
     low = c.lower()
     if "const" in low or "decl" in low or "rights" in low or low.startswith("art"):
@@ -351,7 +419,8 @@ def lookup(cite: str):
         return None, None, "Could not parse citation. Examples: 'CR 3-202', 'Real Property § 8-203', 'COMAR 10.09.24.02'"
     art = find_article(mm.group(1))
     if not art:
-        return None, None, f"Unknown Code article {mm.group(1)!r}; see statute/INDEX.md"
+        return None, None, (f"Unknown Code article {mm.group(1)!r}. Did you mean: {suggest_article(mm.group(1))}? "
+                            "Abbreviations are listed in statute/INDEX.md.")
     secnum = mm.group(2).upper()
     f = title_file(art[1], secnum.split("-")[0])
     if not f.exists():
@@ -367,8 +436,73 @@ def extract(text: str, m) -> str:
     return text[m.start(): nxt.start() if nxt else len(text)].rstrip()
 
 
+_MARK = re.compile(r"(\([0-9A-Za-z.\-]+\)|[A-Z]{1,2}\.|\d{1,2}\.)\s+")
+
+
+def line_paths(section_text: str):
+    """Yield (line_index, path) for each line of a section; path like ['e', '4'] or ['B', '7']."""
+    stack: list[str] = []
+    for i, line in enumerate(section_text.split("\n")):
+        if i < 1 or not line.strip() or line.startswith(("Source:", "Status:", "History:", "Authority:")):
+            yield i, list(stack)
+            continue
+        depth = (len(line) - len(line.lstrip(" "))) // 2
+        rest = line.lstrip(" ")
+        marks = []
+        while True:
+            m = _MARK.match(rest)
+            if not m:
+                break
+            marks.append(m.group(1).strip("().") if m.group(1).startswith("(") else m.group(1).rstrip("."))
+            rest = rest[m.end():]
+        if marks:
+            stack = stack[:depth] + marks
+        yield i, list(stack)
+
+
+def fmt_path(heading: str, path: list) -> str:
+    if not path:
+        return ""
+    if heading.startswith("COMAR") and path and re.fullmatch(r"[A-Z]{1,2}", path[0]):
+        return path[0] + "".join(f"({p})" for p in path[1:])
+    return "".join(f"({p})" for p in path)
+
+
+def cite_of(heading: str, path: list) -> str:
+    """Pinpoint citation text for a section heading plus subsection path."""
+    h = re.sub(r" - .*$", "", heading) if heading.startswith("COMAR") else heading
+    return h + fmt_path(heading, path)
+
+
+def section_at(text: str, line_no: int):
+    """Find the '## ' section containing 1-based line_no -> (heading, start, end, line_index_in_section)."""
+    pos = 0
+    for _ in range(line_no - 1):
+        pos = text.find("\n", pos) + 1
+        if pos == 0:
+            return None
+    for h, st, e, ctx in split_sections(text):
+        if st <= pos < e:
+            return h, st, e, text.count("\n", st, pos)
+    return None
+
+
+def _version() -> str:
+    try:
+        m = re.search(r'data-version:\s*"?([^"\n]+)', (DATA / "SKILL.md").read_text(encoding="utf-8"))
+        return m.group(1).strip() if m else "unknown"
+    except OSError:
+        return "unknown"
+
+
+def footer() -> str:
+    return (f"(Data version {_version()}. Unofficial research copy - verify at the Source URL; not legal advice; "
+            "does not reflect case law.)")
+
+
 def cmd_get(a):
-    f, rx, err = lookup(a.citation)
+    cite, pins = split_pinpoint(a.citation)
+    f, rx, err = lookup(cite)
     if err:
         sys.exit(err)
     text = f.read_text(encoding="utf-8")
@@ -376,13 +510,90 @@ def cmd_get(a):
     m = rx.search(text)
     if not m:
         sys.exit(f"Not found in {rel}. It may be repealed, renumbered, or not yet in effect "
-                 f"(for COMAR check regs/INDEX.md; for statutes try grep -n on {rel}).")
+                 f"(for COMAR check regs/INDEX.md; for statutes try: grep -n '§ {cite.split()[-1]}' {rel}).")
     out = extract(text, m)
-    print(f"# file: {rel}:{text.count(chr(10), 0, m.start()) + 1}\n")
-    if len(out) > 8000 and not a.full:
-        out = out[:8000] + "\n\n...[truncated; rerun with --full, or get a single section/regulation]"
+    start, end = m.start(), m.start() + len(out)
+    first = text.count("\n", 0, start) + 1
+    last = first + out.count("\n")
+    is_group = out.startswith("# ")
+    if pins and not is_group:
+        lines = out.split("\n")
+        want = [p.lower() for p in pins]
+        keep = [i for i, p in line_paths(out) if [x.lower() for x in p[:len(want)]] == want]
+        if not keep:
+            sys.exit(f"Subsection {fmt_path(lines[0][3:], pins)} not found in {lines[0][3:]} ({rel}:{first}-{last}).")
+        head = [l for l in lines[:6] if l.startswith(("## ", "Source:", "Status:"))]
+        print(f"# file: {rel}:{first + keep[0]}-{first + keep[-1]}  (subsection {fmt_path(lines[0][3:], pins)}"
+              f" of {lines[0][3:]}, lines {first}-{last})\n")
+        print("\n".join(head) + "\n\n" + "\n".join(lines[keep[0]:keep[-1] + 1]).rstrip())
+        print("\n" + footer())
+        return
+    note = ""
+    if is_group and len(out) > 20000 and not a.full:
+        out = out[:20000]
+        note = (f"[TRUNCATED: this {'chapter' if 'COMAR' in out[:20] else 'article'} is {last - first + 1} lines; "
+                f"showing the first 20,000 characters. Use --full, `toc`, or get one regulation/section.]\n")
+    print(f"# file: {rel}:{first}-{last}\n")
+    if note:
+        print(note)
     print(out)
-    print("\n(Unofficial research copy - verify at the Source URL; not legal advice.)")
+    print("\n" + footer())
+
+
+def cmd_where(a):
+    m = re.match(r"^(.*?):(\d+)(?::.*)?$", a.location.strip())
+    if not m:
+        sys.exit("Usage: mdlaw.py where FILE:LINE   (e.g. the 'file:line' printed by grep -n)")
+    f = Path(m.group(1))
+    if not f.is_absolute():
+        f = (DATA / f) if (DATA / f).exists() else f.resolve()
+    if not f.exists():
+        sys.exit(f"No such file: {f}")
+    text = f.read_text(encoding="utf-8")
+    hit = section_at(text, int(m.group(2)))
+    if not hit:
+        sys.exit("That line is not inside a section (it may be a chapter/title header).")
+    h, st, e, idx = hit
+    body = text[st:e]
+    path = dict(line_paths(body)).get(idx, [])
+    line = body.split("\n")[idx].strip()
+    print(f"Citation: {cite_of(h, path)}")
+    print(f"Section:  {h}   ({f.relative_to(DATA).as_posix() if str(f).startswith(str(DATA)) else f}:"
+          f"{text.count(chr(10), 0, st) + 1}-{text.count(chr(10), 0, e)})")
+    print(f"Source:   {source_of(body)}")
+    print(f"Line:     {line[:300]}{'...' if len(line) > 300 else ''}")
+
+
+def cmd_defs(a):
+    term = norm(a.term).strip().strip('"')
+    rx = re.compile(r'"' + re.escape(term).replace(r"\ ", r"\s+") + r'"\s+(means|has the meaning|includes|does not include)', re.I)
+    n = 0
+    for f in files_for(a.scope, None):
+        rel = f.relative_to(DATA).as_posix()
+        if a.within and a.within.lower() not in rel.lower():
+            continue
+        text = f.read_text(encoding="utf-8")
+        if not rx.search(text):
+            continue
+        secs = split_sections(text)
+        starts = [x[1] for x in secs]
+        for m in rx.finditer(text):
+            i = bisect.bisect_right(starts, m.start()) - 1
+            if i < 0:
+                continue
+            h, st, e, ctx = secs[i]
+            body = text[st:e]
+            idx = body.count("\n", 0, m.start() - st)
+            path = dict(line_paths(body)).get(idx, [])
+            line = body.split("\n")[idx].strip()
+            print(f"{cite_of(h, path)}   {rel}:{text.count(chr(10), 0, m.start()) + 1}")
+            print(f"    {line[:400]}{'...' if len(line) > 400 else ''}")
+            n += 1
+            if n >= a.n:
+                print(f"[stopped after {a.n}; narrow with --in or --scope]")
+                return
+    if not n:
+        print(f'No definition of "{term}" found. Try a shorter/singular form, or grep -rn -i "{term}" statute/ regs/.')
 
 
 def first_line(body: str) -> str:
@@ -452,12 +663,21 @@ def main(argv=None):
     s.set_defaults(fn=cmd_search)
     g = sub.add_parser("get", help="print one section by citation")
     g.add_argument("citation")
-    g.add_argument("--full", action="store_true", help="when citing a whole chapter/article, print it all")
+    g.add_argument("--full", action="store_true", help="when getting a whole COMAR chapter/article, print it all")
     g.set_defaults(fn=cmd_get)
     t = sub.add_parser("toc", help="outline of a Code article/title or COMAR title/subtitle")
     t.add_argument("target")
     t.add_argument("title", nargs="?")
     t.set_defaults(fn=cmd_toc)
+    w = sub.add_parser("where", help="turn a grep hit FILE:LINE into a pinpoint citation + Source URL")
+    w.add_argument("location")
+    w.set_defaults(fn=cmd_where)
+    d = sub.add_parser("defs", help='find where a term is defined ("X" means ...)')
+    d.add_argument("term")
+    d.add_argument("--scope", choices=SCOPES)
+    d.add_argument("--in", dest="within", help="restrict to paths containing this text")
+    d.add_argument("-n", type=int, default=20)
+    d.set_defaults(fn=cmd_defs)
     a = ap.parse_args(argv)
     a.fn(a)
 

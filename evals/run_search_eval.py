@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -27,8 +28,10 @@ def gold_matchers(gold: list[str]):
         if err or f is None:
             print(f"  ! gold citation does not resolve: {g}: {err}", file=sys.stderr)
             continue
-        if rx is None:  # whole chapter/article
-            preds.append(lambda file, heading, f=f: file == f)
+        if rx is None or rx.pattern.startswith("^# "):  # whole chapter/article: any section in it
+            ch = re.search(r"(\d{2}[A-Z]?\.\d{2}\.\d{2,4})\s*$", g)
+            prefix = f"COMAR {ch.group(1)}." if ch else None
+            preds.append(lambda file, heading, f=f, p=prefix: file == f and (p is None or heading.startswith(p)))
         else:
             preds.append(lambda file, heading, f=f, rx=rx: file == f and rx.match("## " + heading))
     return preds

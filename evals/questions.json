@@ -1,42 +1,559 @@
 [
-  {"id": "res-01", "persona": "tenant", "question": "My lease ended and I moved out. How long does my landlord have to give back my security deposit, and what happens if they don't?", "gold": ["RP 8-203"], "facts": ["45 days", "threefold"]},
-  {"id": "res-02", "persona": "worker", "question": "What is the current state minimum wage in Maryland?", "gold": ["LE 3-413"], "facts": ["$15"]},
-  {"id": "res-03", "persona": "driver", "question": "What blood alcohol level counts as drunk driving per se in Maryland?", "gold": ["TR 21-902", "TR 11-174.1", "CJ 10-307"], "facts": ["0.08"]},
-  {"id": "res-04", "persona": "resident", "question": "How old do you have to be to get married in Maryland?", "gold": ["FL 2-301"], "facts": ["17", "18"]},
-  {"id": "res-05", "persona": "resident", "question": "Is it legal for me to secretly record a phone call with my contractor if I'm part of the call?", "gold": ["CJ 10-402"], "facts": ["all parties", "consent"]},
-  {"id": "res-06", "persona": "worker", "question": "Does my employer have to give me paid sick leave? How much do I earn?", "gold": ["LE 3-1304"], "facts": ["1 hour", "30 hours", "15 or more"]},
-  {"id": "res-07", "persona": "resident", "question": "How long do I have to file a lawsuit for a breach of contract or similar civil claim in Maryland?", "gold": ["CJ 5-101"], "facts": ["three years"]},
-  {"id": "res-08", "persona": "resident", "question": "What's the maximum amount I can sue for in small claims court?", "gold": ["CJ 4-405"], "facts": ["$5,000"]},
-  {"id": "res-09", "persona": "homeowner", "question": "Is there a property tax credit that caps how much my home assessment can increase each year?", "gold": ["TP 9-105"], "facts": ["homestead", "10%"]},
-  {"id": "res-10", "persona": "journalist", "question": "I filed a public records request with a state agency. How long do they have to respond?", "gold": ["GP 4-203"], "facts": ["30 days", "10 working days"]},
-  {"id": "res-11", "persona": "parent", "question": "Until what age does my child have to ride in a car seat or booster seat?", "gold": ["TR 22-412.2"], "facts": ["8"]},
-  {"id": "res-12", "persona": "resident", "question": "How much cannabis can an adult legally possess for personal use?", "gold": ["CR 5-601", "CR 5-601.1", "AB 1-101", "CR 5-101"], "facts": ["1.5 ounces", "personal use amount"]},
-  {"id": "res-13", "persona": "resident", "question": "What are the requirements to get a permit to carry a handgun in Maryland?", "gold": ["PS 5-306"], "facts": ["21", "training"]},
-  {"id": "res-14", "persona": "driver", "question": "Is it illegal to use a handheld phone while driving, and what's the fine?", "gold": ["TR 21-1124.2", "TR 27-101"], "facts": ["handheld"]},
-  {"id": "res-15", "persona": "resident", "question": "How many witnesses do I need for my will to be valid?", "gold": ["ET 4-102"], "facts": ["two"]},
-  {"id": "res-16", "persona": "resident", "question": "What are the grounds for getting an absolute divorce in Maryland?", "gold": ["FL 7-103"], "facts": ["6-month separation", "irreconcilable differences", "mutual consent"]},
-  {"id": "res-17", "persona": "resident", "question": "Does the Maryland Constitution protect freedom of speech and the press?", "gold": ["Decl. of Rights art. 40"], "facts": ["liberty of the press"]},
-  {"id": "res-18", "persona": "student", "question": "Is there a right to abortion or reproductive freedom in the Maryland Constitution?", "gold": ["Decl. of Rights art. 48"], "facts": ["reproductive freedom", "compelling State interest"]},
-  {"id": "res-19", "persona": "student", "question": "What are the qualifications to be Governor of Maryland, and how long is the term?", "gold": ["Md. Const. art. II, § 5", "Md. Const. art. II, § 1"], "facts": ["30 years", "four years"]},
-  {"id": "res-20", "persona": "parent", "question": "At what ages is school attendance compulsory in Maryland?", "gold": ["ED 7-301"], "facts": ["5", "18"]},
-  {"id": "res-21", "persona": "shopper", "question": "What is the Maryland sales tax rate?", "gold": ["TG 11-104"], "facts": ["6%"]},
-  {"id": "res-22", "persona": "tenant", "question": "My landlord is trying to raise my rent because I complained to the housing inspector. Is that allowed?", "gold": ["RP 8-208.1"], "facts": ["retaliat"]},
-  {"id": "res-23", "persona": "consumer", "question": "A debt collector keeps calling me. What practices are prohibited under Maryland law?", "gold": ["CL 14-202"], "facts": ["collector may not"]},
-  {"id": "res-24", "persona": "worker", "question": "I lost my job. What do I have to do each week to stay eligible for unemployment benefits?", "gold": ["LE 8-903", "COMAR 09.32.02"], "facts": ["work search", "3"]},
-  {"id": "agy-01", "persona": "local government clerk", "question": "What notice must a public body give before holding a meeting under the Open Meetings Act?", "gold": ["GP 3-302"], "facts": ["reasonable advance notice"]},
-  {"id": "agy-02", "persona": "procurement officer", "question": "What is the dollar threshold for a small procurement for a State agency, and where are the small procurement procedures?", "gold": ["SF 13-109", "COMAR 21.05.07"], "facts": ["$100,000"]},
-  {"id": "agy-03", "persona": "restaurant operator / health dept", "question": "What temperature must hot potentially hazardous food be held at in a food service facility?", "gold": ["COMAR 10.15.03"], "facts": ["135"]},
-  {"id": "agy-04", "persona": "landlord / MDE", "question": "What must an owner of a pre-1978 rental property do about lead paint before a new tenant moves in?", "gold": ["EN 6-815", "COMAR 26.16.02"], "facts": ["risk reduction standard"]},
-  {"id": "agy-05", "persona": "developer / county planner", "question": "What are the stormwater management requirements for new development, including environmental site design?", "gold": ["EN 4-201.1", "EN 4-203", "COMAR 26.17.02"], "facts": ["environmental site design", "maximum extent practicable"]},
-  {"id": "agy-06", "persona": "state official", "question": "Who has to file an annual financial disclosure statement with the State Ethics Commission and when is it due?", "gold": ["GP 5-601", "GP 5-602"], "facts": ["April 30"]},
-  {"id": "agy-07", "persona": "notary", "question": "Does a Maryland notary public have to keep a journal of notarial acts, and for how long?", "gold": ["SG 18-219", "COMAR 01.02.08"], "facts": ["journal", "10 years"]},
-  {"id": "agy-08", "persona": "county building official", "question": "What building code has the State adopted as the Maryland Building Performance Standards?", "gold": ["PS 12-503", "COMAR 09.12.51"], "facts": ["International Building Code"]},
-  {"id": "agy-09", "persona": "child care provider", "question": "What are the required staff-to-child ratios for infants in a licensed child care center?", "gold": ["COMAR 13A.16.08"], "facts": ["1:3", "infant"]},
-  {"id": "agy-10", "persona": "state agency staff", "question": "Is there a recent Governor's executive order about data center development? What does it require of agencies?", "gold": ["COMAR 01.01.2026.16"], "facts": ["Framework", "Dashboard"]},
-  {"id": "agy-11", "persona": "Medicaid caseworker", "question": "Where are the Maryland Medical Assistance (Medicaid) eligibility rules and how is 'household' or 'assistance unit' defined?", "gold": ["COMAR 10.09.24"], "facts": []},
-  {"id": "agy-12", "persona": "county planner", "question": "How wide is the minimum buffer from tidal waters in the Chesapeake Bay Critical Area?", "gold": ["NR 8-1808.10", "COMAR 27.01.09.01"], "facts": ["100 feet", "200 feet"]},
-  {"id": "agy-13", "persona": "employer", "question": "Is my business required to provide employees an earned sick and safe leave policy if I have 10 employees?", "gold": ["LE 3-1304"], "facts": ["unpaid", "15"]},
-  {"id": "agy-14", "persona": "school administrator", "question": "Do Maryland public schools have to report suspected child abuse, and to whom?", "gold": ["FL 5-704", "FL 5-705"], "facts": ["local department", "law enforcement"]},
-  {"id": "agy-15", "persona": "agency counsel", "question": "Which county home rule provisions in the Constitution allow a county to adopt a charter?", "gold": ["Md. Const. art. XI-A, § 1"], "facts": ["charter board"]},
-  {"id": "agy-16", "persona": "election official", "question": "What are the voter registration deadline and same-day registration rules?", "gold": ["EL 3-302", "EL 3-305"], "facts": ["21 days"]}
+ {
+  "id": "res-01",
+  "persona": "tenant",
+  "question": "My lease ended and I moved out. How long does my landlord have to give back my security deposit, and what happens if they don't?",
+  "gold": [
+   "RP 8-203"
+  ],
+  "facts": [
+   "45 days",
+   "threefold"
+  ],
+  "query": "security deposit return 45 days",
+  "scope": "statute"
+ },
+ {
+  "id": "res-02",
+  "persona": "worker",
+  "question": "What is the current state minimum wage in Maryland?",
+  "gold": [
+   "LE 3-413"
+  ],
+  "facts": [
+   "$15"
+  ],
+  "query": "State minimum wage rate",
+  "scope": "statute"
+ },
+ {
+  "id": "res-03",
+  "persona": "driver",
+  "question": "What blood alcohol level counts as drunk driving per se in Maryland?",
+  "gold": [
+   "TR 21-902",
+   "TR 11-174.1",
+   "CJ 10-307"
+  ],
+  "facts": [
+   "0.08"
+  ],
+  "query": "under the influence of alcohol per se",
+  "scope": "statute"
+ },
+ {
+  "id": "res-04",
+  "persona": "resident",
+  "question": "How old do you have to be to get married in Maryland?",
+  "gold": [
+   "FL 2-301"
+  ],
+  "facts": [
+   "17",
+   "18"
+  ],
+  "query": "may not marry age 17",
+  "scope": "statute"
+ },
+ {
+  "id": "res-05",
+  "persona": "resident",
+  "question": "Is it legal for me to secretly record a phone call with my contractor if I'm part of the call?",
+  "gold": [
+   "CJ 10-402"
+  ],
+  "facts": [
+   "all parties",
+   "consent"
+  ],
+  "query": "intercept wire oral communication consent",
+  "scope": "statute"
+ },
+ {
+  "id": "res-06",
+  "persona": "worker",
+  "question": "Does my employer have to give me paid sick leave? How much do I earn?",
+  "gold": [
+   "LE 3-1304"
+  ],
+  "facts": [
+   "1 hour",
+   "30 hours",
+   "15 or more"
+  ],
+  "query": "earned sick and safe leave accrue",
+  "scope": "statute"
+ },
+ {
+  "id": "res-07",
+  "persona": "resident",
+  "question": "How long do I have to file a lawsuit for a breach of contract or similar civil claim in Maryland?",
+  "gold": [
+   "CJ 5-101"
+  ],
+  "facts": [
+   "three years"
+  ],
+  "query": "civil action filed within three years accrues",
+  "scope": "statute"
+ },
+ {
+  "id": "res-08",
+  "persona": "resident",
+  "question": "What's the maximum amount I can sue for in small claims court?",
+  "gold": [
+   "CJ 4-405"
+  ],
+  "facts": [
+   "$5,000"
+  ],
+  "query": "small claim District Court amount",
+  "scope": "statute"
+ },
+ {
+  "id": "res-09",
+  "persona": "homeowner",
+  "question": "Is there a property tax credit that caps how much my home assessment can increase each year?",
+  "gold": [
+   "TP 9-105"
+  ],
+  "facts": [
+   "homestead",
+   "10%"
+  ],
+  "query": "homestead property tax credit assessment",
+  "scope": "statute"
+ },
+ {
+  "id": "res-10",
+  "persona": "journalist",
+  "question": "I filed a public records request with a state agency. How long do they have to respond?",
+  "gold": [
+   "GP 4-203"
+  ],
+  "facts": [
+   "30 days",
+   "10 working days"
+  ],
+  "query": "custodian grant or deny application 30 days",
+  "scope": "statute"
+ },
+ {
+  "id": "res-11",
+  "persona": "parent",
+  "question": "Until what age does my child have to ride in a car seat or booster seat?",
+  "gold": [
+   "TR 22-412.2"
+  ],
+  "facts": [
+   "8"
+  ],
+  "query": "child safety seat booster age 8",
+  "scope": "statute"
+ },
+ {
+  "id": "res-12",
+  "persona": "resident",
+  "question": "How much cannabis can an adult legally possess for personal use?",
+  "gold": [
+   "CR 5-601",
+   "CR 5-601.1",
+   "AB 1-101",
+   "CR 5-101"
+  ],
+  "facts": [
+   "1.5 ounces",
+   "personal use amount"
+  ],
+  "query": "cannabis personal use amount possess",
+  "scope": "statute"
+ },
+ {
+  "id": "res-13",
+  "persona": "resident",
+  "question": "What are the requirements to get a permit to carry a handgun in Maryland?",
+  "gold": [
+   "PS 5-306"
+  ],
+  "facts": [
+   "21",
+   "training"
+  ],
+  "query": "permit wear carry handgun qualifications training",
+  "scope": "statute"
+ },
+ {
+  "id": "res-14",
+  "persona": "driver",
+  "question": "Is it illegal to use a handheld phone while driving, and what's the fine?",
+  "gold": [
+   "TR 21-1124.2",
+   "TR 27-101"
+  ],
+  "facts": [
+   "handheld"
+  ],
+  "query": "handheld telephone motor vehicle driver",
+  "scope": "statute"
+ },
+ {
+  "id": "res-15",
+  "persona": "resident",
+  "question": "How many witnesses do I need for my will to be valid?",
+  "gold": [
+   "ET 4-102"
+  ],
+  "facts": [
+   "two"
+  ],
+  "query": "will attested signed credible witnesses",
+  "scope": "statute"
+ },
+ {
+  "id": "res-16",
+  "persona": "resident",
+  "question": "What are the grounds for getting an absolute divorce in Maryland?",
+  "gold": [
+   "FL 7-103"
+  ],
+  "facts": [
+   "6-month separation",
+   "irreconcilable differences",
+   "mutual consent"
+  ],
+  "query": "absolute divorce grounds",
+  "scope": "statute"
+ },
+ {
+  "id": "res-17",
+  "persona": "resident",
+  "question": "Does the Maryland Constitution protect freedom of speech and the press?",
+  "gold": [
+   "Decl. of Rights art. 40"
+  ],
+  "facts": [
+   "liberty of the press"
+  ],
+  "query": "liberty of the press speak write publish",
+  "scope": "constitution"
+ },
+ {
+  "id": "res-18",
+  "persona": "student",
+  "question": "Is there a right to abortion or reproductive freedom in the Maryland Constitution?",
+  "gold": [
+   "Decl. of Rights art. 48"
+  ],
+  "facts": [
+   "reproductive freedom",
+   "compelling State interest"
+  ],
+  "query": "reproductive freedom",
+  "scope": "constitution"
+ },
+ {
+  "id": "res-19",
+  "persona": "student",
+  "question": "What are the qualifications to be Governor of Maryland, and how long is the term?",
+  "gold": [
+   "Md. Const. art. II, § 5",
+   "Md. Const. art. II, § 1"
+  ],
+  "facts": [
+   "30 years",
+   "four years"
+  ],
+  "query": "eligible office of Governor age thirty term",
+  "scope": "constitution"
+ },
+ {
+  "id": "res-20",
+  "persona": "parent",
+  "question": "At what ages is school attendance compulsory in Maryland?",
+  "gold": [
+   "ED 7-301"
+  ],
+  "facts": [
+   "5",
+   "18"
+  ],
+  "query": "compulsory school attendance 5 years old under 18",
+  "scope": "statute"
+ },
+ {
+  "id": "res-21",
+  "persona": "shopper",
+  "question": "What is the Maryland sales tax rate?",
+  "gold": [
+   "TG 11-104"
+  ],
+  "facts": [
+   "6%"
+  ],
+  "query": "sales and use tax rate",
+  "scope": "statute"
+ },
+ {
+  "id": "res-22",
+  "persona": "tenant",
+  "question": "My landlord is trying to raise my rent because I complained to the housing inspector. Is that allowed?",
+  "gold": [
+   "RP 8-208.1"
+  ],
+  "facts": [
+   "retaliat"
+  ],
+  "query": "landlord retaliatory action increase rent complaint",
+  "scope": "statute"
+ },
+ {
+  "id": "res-23",
+  "persona": "consumer",
+  "question": "A debt collector keeps calling me. What practices are prohibited under Maryland law?",
+  "gold": [
+   "CL 14-202"
+  ],
+  "facts": [
+   "collector may not"
+  ],
+  "query": "collector may not collect debt",
+  "scope": "statute"
+ },
+ {
+  "id": "res-24",
+  "persona": "worker",
+  "question": "I lost my job. What do I have to do each week to stay eligible for unemployment benefits?",
+  "gold": [
+   "LE 8-903",
+   "COMAR 09.32.02"
+  ],
+  "facts": [
+   "able to work",
+   "available",
+   "actively seeking work"
+  ],
+  "query": "eligible for benefits able available actively seeking work",
+  "scope": "statute"
+ },
+ {
+  "id": "agy-01",
+  "persona": "local government clerk",
+  "question": "What notice must a public body give before holding a meeting under the Open Meetings Act?",
+  "gold": [
+   "GP 3-302"
+  ],
+  "facts": [
+   "reasonable advance notice"
+  ],
+  "query": "public body reasonable advance notice meeting",
+  "scope": "statute"
+ },
+ {
+  "id": "agy-02",
+  "persona": "procurement officer",
+  "question": "What is the dollar threshold for a small procurement for a State agency, and where are the small procurement procedures?",
+  "gold": [
+   "SF 13-109",
+   "COMAR 21.05.07"
+  ],
+  "facts": [
+   "$100,000"
+  ],
+  "query": "small procurement",
+  "scope": "statute"
+ },
+ {
+  "id": "agy-03",
+  "persona": "restaurant operator / health dept",
+  "question": "What temperature must hot potentially hazardous food be held at in a food service facility?",
+  "gold": [
+   "COMAR 10.15.03"
+  ],
+  "facts": [
+   "135"
+  ],
+  "query": "potentially hazardous food 135°F hot holding"
+ },
+ {
+  "id": "agy-04",
+  "persona": "landlord / MDE",
+  "question": "What must an owner of a pre-1978 rental property do about lead paint before a new tenant moves in?",
+  "gold": [
+   "EN 6-815",
+   "COMAR 26.16.02"
+  ],
+  "facts": [
+   "risk reduction standard"
+  ],
+  "query": "change in occupancy risk reduction standard affected property",
+  "scope": "statute"
+ },
+ {
+  "id": "agy-05",
+  "persona": "developer / county planner",
+  "question": "What are the stormwater management requirements for new development, including environmental site design?",
+  "gold": [
+   "EN 4-201.1",
+   "EN 4-203",
+   "COMAR 26.17.02"
+  ],
+  "facts": [
+   "environmental site design",
+   "maximum extent practicable"
+  ],
+  "query": "environmental site design maximum extent practicable stormwater",
+  "scope": "statute"
+ },
+ {
+  "id": "agy-06",
+  "persona": "state official",
+  "question": "Who has to file an annual financial disclosure statement with the State Ethics Commission and when is it due?",
+  "gold": [
+   "GP 5-601",
+   "GP 5-602"
+  ],
+  "facts": [
+   "April 30"
+  ],
+  "query": "financial disclosure statement April 30 Ethics Commission",
+  "scope": "statute"
+ },
+ {
+  "id": "agy-07",
+  "persona": "notary",
+  "question": "Does a Maryland notary public have to keep a journal of notarial acts, and for how long?",
+  "gold": [
+   "SG 18-219",
+   "COMAR 01.02.08"
+  ],
+  "facts": [
+   "journal",
+   "10 years"
+  ],
+  "query": "notary public journal notarial acts retain",
+  "scope": "statute"
+ },
+ {
+  "id": "agy-08",
+  "persona": "county building official",
+  "question": "What building code has the State adopted as the Maryland Building Performance Standards?",
+  "gold": [
+   "PS 12-503",
+   "COMAR 09.12.51"
+  ],
+  "facts": [
+   "International Building Code"
+  ],
+  "query": "Maryland Building Performance Standards International Building Code",
+  "scope": "statute"
+ },
+ {
+  "id": "agy-09",
+  "persona": "child care provider",
+  "question": "What are the required staff-to-child ratios for infants in a licensed child care center?",
+  "gold": [
+   "COMAR 13A.16.08"
+  ],
+  "facts": [
+   "1:3",
+   "infant"
+  ],
+  "query": "staff child ratio infants group size",
+  "scope": "regs"
+ },
+ {
+  "id": "agy-10",
+  "persona": "state agency staff",
+  "question": "Is there a recent Governor's executive order about data center development? What does it require of agencies?",
+  "gold": [
+   "COMAR 01.01.2026.16"
+  ],
+  "facts": [
+   "Framework",
+   "Dashboard"
+  ],
+  "query": "data center executive order",
+  "scope": "regs"
+ },
+ {
+  "id": "agy-11",
+  "persona": "Medicaid caseworker",
+  "question": "Where are the Maryland Medical Assistance (Medicaid) eligibility rules and how is 'household' or 'assistance unit' defined?",
+  "gold": [
+   "COMAR 10.09.24"
+  ],
+  "facts": [],
+  "query": "medical assistance eligibility assistance unit household",
+  "scope": "regs"
+ },
+ {
+  "id": "agy-12",
+  "persona": "county planner",
+  "question": "How wide is the minimum buffer from tidal waters in the Chesapeake Bay Critical Area?",
+  "gold": [
+   "NR 8-1808.10",
+   "COMAR 27.01.09.01"
+  ],
+  "facts": [
+   "100 feet",
+   "200 feet"
+  ],
+  "query": "critical area buffer 100 feet tidal waters"
+ },
+ {
+  "id": "agy-13",
+  "persona": "employer",
+  "question": "Is my business required to provide employees an earned sick and safe leave policy if I have 10 employees?",
+  "gold": [
+   "LE 3-1304"
+  ],
+  "facts": [
+   "unpaid",
+   "15"
+  ],
+  "query": "employer 14 or fewer employees unpaid earned sick and safe leave",
+  "scope": "statute"
+ },
+ {
+  "id": "agy-14",
+  "persona": "school administrator",
+  "question": "Do Maryland public schools have to report suspected child abuse, and to whom?",
+  "gold": [
+   "FL 5-704",
+   "FL 5-705"
+  ],
+  "facts": [
+   "local department",
+   "law enforcement"
+  ],
+  "query": "educator reason to believe child abuse neglect notify local department",
+  "scope": "statute"
+ },
+ {
+  "id": "agy-15",
+  "persona": "agency counsel",
+  "question": "Which county home rule provisions in the Constitution allow a county to adopt a charter?",
+  "gold": [
+   "Md. Const. art. XI-A, § 1"
+  ],
+  "facts": [
+   "charter board"
+  ],
+  "query": "charter board county charter petition",
+  "scope": "constitution"
+ },
+ {
+  "id": "agy-16",
+  "persona": "election official",
+  "question": "What are the voter registration deadline and same-day registration rules?",
+  "gold": [
+   "EL 3-302",
+   "EL 3-305"
+  ],
+  "facts": [
+   "21 days"
+  ],
+  "query": "voter registration closes 21st day",
+  "scope": "statute"
+ }
 ]
