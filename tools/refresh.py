@@ -18,21 +18,27 @@ ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
 SOURCES = ROOT / "sources"
 REGS_REPO = "https://github.com/maryland-dsd/law-xml-codified.git"
+# The repository's default branch is an old snapshot; DSD publishes the latest codified text to this branch
+# (CC BY-NC-SA 4.0). "trailing-180-days-cc0" is the public-domain copy, 180 days behind.
+REGS_BRANCH = "current-cc-by-nc-sa"
+REGISTER_REPO = "https://github.com/maryland-dsd/law-xml.git"  # Maryland Register issues (for PENDING.md)
 
 
-def run(*cmd, **kw):
-    print("+", " ".join(map(str, cmd)), flush=True)
-    return subprocess.run(list(map(str, cmd)), check=True, **kw)
-
-
-def update_regs_repo():
-    dest = SOURCES / "law-xml-codified"
+def shallow_clone(url: str, dest: Path, branch: str | None = None):
+    """Clone (or update) a shallow single-branch copy of a public GitHub repo."""
     if (dest / ".git").exists():
-        run("git", "-C", dest, "fetch", "--depth", "1", "origin")
+        ref = branch or "HEAD"
+        run("git", "-C", dest, "fetch", "--depth", "1", "origin", ref)
         run("git", "-C", dest, "reset", "--hard", "FETCH_HEAD")
     else:
         SOURCES.mkdir(exist_ok=True)
-        run("git", "clone", "--depth", "1", REGS_REPO, dest)
+        cmd = ["git", "clone", "--depth", "1"] + (["--branch", branch] if branch else []) + [url, dest]
+        run(*cmd)
+
+
+def update_regs_repo():
+    shallow_clone(REGS_REPO, SOURCES / "law-xml-codified", REGS_BRANCH)
+    shallow_clone(REGISTER_REPO, SOURCES / "law-xml")
 
 
 def count(pattern: str, folder: str) -> int:
@@ -45,6 +51,11 @@ def count(pattern: str, folder: str) -> int:
 def write_sources_md():
     today = dt.date.today().isoformat()
     commit = (SOURCES / "regs_commit.txt").read_text().strip() if (SOURCES / "regs_commit.txt").exists() else "unknown"
+    m = re.search(r"\d{4}-\d{2}-\d{2}/(\d{4}-\d{2}-\d{2})", commit)
+    as_of = m.group(1) if m else "unknown"
+    commit_id = commit.split()[0] if commit != "unknown" else commit
+    pending = (ROOT / "maryland-law" / "regs" / "PENDING.md")
+    n_pending = len(re.findall(r"^- Md\. R\.", pending.read_text(encoding="utf-8"), re.M)) if pending.exists() else 0
     n_stat = count("\n## Md. Code, ", "statute")
     n_const = count("\n## Md. Const., ", "constitution")
     n_regs = count("\n## COMAR ", "regs")
@@ -56,9 +67,13 @@ Data version: **{today.replace("-", ".")}**
 |---|---|---|---|---|
 | `constitution/` | Constitution of Maryland and Declaration of Rights | Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article codes `c0`-`c20`) | {today} | {n_const} sections |
 | `statute/` | Annotated Code of Maryland (all 36 articles) | Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> | {today} | {n_stat} sections |
-| `regs/` | Code of Maryland Regulations (COMAR), incl. Executive Orders (COMAR 01.01) | Maryland Division of State Documents, <https://regs.maryland.gov/> via <https://github.com/maryland-dsd/law-xml-codified> (commit `{commit}`) | {today} | {n_regs} regulations |
+| `regs/` | Code of Maryland Regulations (COMAR), incl. Executive Orders (COMAR 01.01) | Maryland Division of State Documents, <https://regs.maryland.gov/> via <https://github.com/maryland-dsd/law-xml-codified/tree/current-cc-by-nc-sa> (commit `{commit_id}`) - **codified text as of {as_of}** | {today} | {n_regs} regulations |
 
 Every section in these folders carries its own `Source:` URL pointing to the official page.
+
+**COMAR currency:** the codified COMAR text is current as of **{as_of}**. Maryland Register issues effective
+after that date that are not reflected here: **{n_pending}** - see `regs/PENDING.md` (built from
+<https://github.com/maryland-dsd/law-xml>); `scripts/mdlaw.py` warns when you open an affected chapter.
 
 ## Licensing of the data
 
@@ -74,6 +89,7 @@ Every section in these folders carries its own `Source:` URL pointing to the off
   enactments with future effective dates). Sections marked `Status: TEXT NOT AVAILABLE` returned
   "File Not Found" on the MGA site at build time.
 - The MGA HTML does not include title/subtitle names or section catchlines for statutes.
+- COMAR lags the Maryland Register by the time it takes DSD to publish codified text (see above).
 - COMAR tables are flattened to Markdown tables; images and PDF attachments are linked, not included.
 - No case law, Attorney General opinions, local (county/municipal) codes, or session laws.
 """
@@ -92,6 +108,7 @@ def main() -> int:
         run(py, TOOLS / "fetch_statutes.py", "--force", "--workers", a.workers)
     run(py, TOOLS / "build_statutes.py")
     run(py, TOOLS / "build_regs.py")
+    run(py, TOOLS / "comar_pending.py")
     write_sources_md()
     return 0
 

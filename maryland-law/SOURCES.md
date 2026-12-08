@@ -6,9 +6,13 @@ Data version: **2026.12.08**
 |---|---|---|---|---|
 | `constitution/` | Constitution of Maryland and Declaration of Rights | Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article codes `c0`-`c20`) | 2026-12-08 | 304 sections |
 | `statute/` | Annotated Code of Maryland (all 36 articles) | Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> | 2026-12-08 | 40053 sections |
-| `regs/` | Code of Maryland Regulations (COMAR), incl. Executive Orders (COMAR 01.01) | Maryland Division of State Documents, <https://regs.maryland.gov/> via <https://github.com/maryland-dsd/law-xml-codified> (commit `7a87f10b4888401151dddd83ee4c997cadf453d1 2026-10-29`) | 2026-12-08 | 29731 regulations |
+| `regs/` | Code of Maryland Regulations (COMAR), incl. Executive Orders (COMAR 01.01) | Maryland Division of State Documents, <https://regs.maryland.gov/> via <https://github.com/maryland-dsd/law-xml-codified/tree/current-cc-by-nc-sa> (commit `d4e6050e72dc66a10e1737c0c0708a60393db677`) - **codified text as of 2026-12-04** | 2026-12-08 | 29767 regulations |
 
 Every section in these folders carries its own `Source:` URL pointing to the official page.
+
+**COMAR currency:** the codified COMAR text is current as of **2026-12-04**. Maryland Register issues effective
+after that date that are not reflected here: **0** - see `regs/PENDING.md` (built from
+<https://github.com/maryland-dsd/law-xml>); `scripts/mdlaw.py` warns when you open an affected chapter.
 
 ## Licensing of the data
 
@@ -24,5 +28,6 @@ Every section in these folders carries its own `Source:` URL pointing to the off
   enactments with future effective dates). Sections marked `Status: TEXT NOT AVAILABLE` returned
   "File Not Found" on the MGA site at build time.
 - The MGA HTML does not include title/subtitle names or section catchlines for statutes.
+- COMAR lags the Maryland Register by the time it takes DSD to publish codified text (see above).
 - COMAR tables are flattened to Markdown tables; images and PDF attachments are linked, not included.
 - No case law, Attorney General opinions, local (county/municipal) codes, or session laws.

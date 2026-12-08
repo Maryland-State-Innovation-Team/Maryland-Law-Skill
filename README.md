@@ -7,7 +7,7 @@ Maryland law, plus guidance and a small search/citation tool for finding, quotin
 |---|---|---|
 | [`maryland-law/constitution/`](maryland-law/constitution) | Constitution of Maryland and Declaration of Rights | [Maryland General Assembly](https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes) |
 | [`maryland-law/statute/`](maryland-law/statute) | Annotated Code of Maryland (all 36 articles, ~40,000 sections) | [Maryland General Assembly](https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes) |
-| [`maryland-law/regs/`](maryland-law/regs) | Code of Maryland Regulations (COMAR), including Executive Orders | [Division of State Documents](https://regs.maryland.gov/) via [maryland-dsd/law-xml-codified](https://github.com/maryland-dsd/law-xml-codified) |
+| [`maryland-law/regs/`](maryland-law/regs) | Code of Maryland Regulations (COMAR), including Executive Orders | [Division of State Documents](https://regs.maryland.gov/) via [maryland-dsd/law-xml-codified](https://github.com/maryland-dsd/law-xml-codified/tree/current-cc-by-nc-sa) (branch `current-cc-by-nc-sa`) |
 
 Every section in the data is a Markdown `##` heading with its citation, followed by a `Source:` link
 to the official page for that section.
@@ -68,6 +68,12 @@ Why these choices:
 - **HTML instead of the per-article PDFs** for statutes: the HTML gives clean paragraph breaks and
   indentation that encodes the `(a) > (1) > (i)` nesting, while the PDFs are hard-wrapped with page
   furniture. It's ~40,000 requests (about 45 minutes at 5 concurrent requests).
+- **COMAR from the `current-cc-by-nc-sa` branch of `law-xml-codified`.** regs.maryland.gov asks not to be
+  scraped and points to DSD's GitHub repositories for bulk data. The repository's *default* branch is an
+  old snapshot (October 2026); DSD publishes the latest codified text to `current-cc-by-nc-sa`
+  (`trailing-180-days-cc0` is the public-domain copy, 180 days behind). The build also reads Maryland
+  Register issues from `law-xml` and writes `regs/PENDING.md`, listing any amendments effective after the
+  codified snapshot's as-of date, so a publishing lag is visible rather than silent.
 - **`law-xml-codified` instead of `law-xml`** for COMAR: `law-xml` holds the base code plus Maryland
   Register issues as *unapplied* amendment instructions; `law-xml-codified` is the same publisher's
   output with those amendments applied, which is what regs.maryland.gov displays.

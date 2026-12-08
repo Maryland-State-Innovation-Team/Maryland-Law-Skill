@@ -124,7 +124,7 @@ def files_for(scope: str | None, within: str | None):
         if not root.is_dir():
             continue
         for f in sorted(root.rglob("*.md")):
-            if f.name == "INDEX.md":
+            if f.name in ("INDEX.md", "PENDING.md"):
                 continue
             yield f
 
@@ -302,6 +302,8 @@ def cmd_search(a):
         print(f"        {rel}:{first}-{last}   {source_of(body)}")
         if rel.startswith("regs"):
             print(f"        in: {sec.context}")
+            if pending_for(sec.heading):
+                print(f"        WARNING: chapter amended by {'; '.join(pending_for(sec.heading))} - not reflected here")
         if best_i:
             print(f"        best match: line {first + best_i} -> {cite_of(sec.heading, pin)}")
         print(f"        {snippet(body, terms)}")
@@ -508,6 +510,33 @@ def _version() -> str:
         return "unknown"
 
 
+_PENDING = None
+
+
+def pending_for(cite: str) -> list:
+    """Maryland Register issues (from regs/PENDING.md) that amend the COMAR chapter of `cite`."""
+    global _PENDING
+    if _PENDING is None:
+        _PENDING = {}
+        p = DATA / "regs" / "PENDING.md"
+        if p.exists():
+            block = re.search(r"```\n(.*?)```", p.read_text(encoding="utf-8"), re.S)
+            for line in (block.group(1).splitlines() if block else []):
+                parts = line.split()
+                if len(parts) == 3:
+                    _PENDING.setdefault(parts[0], []).append(f"Md. R. {parts[1]} (effective {parts[2]})")
+    m = re.search(r"(\d{2}[A-Z]?\.\d{2}\.\d{2,4})", cite)
+    return _PENDING.get(m.group(1), []) if m else []
+
+
+def pending_warning(cite: str) -> str:
+    hits = pending_for(cite)
+    if not hits:
+        return ""
+    return ("[WARNING: this COMAR chapter is amended by " + "; ".join(hits) + ", which is NOT reflected in this "
+            "copy. Check https://regs.maryland.gov/ and the Register issue before relying on it. See regs/PENDING.md.]")
+
+
 def footer() -> str:
     return (f"(Data version {_version()}. Unofficial research copy - verify at the Source URL; not legal advice; "
             "does not reflect case law.)")
@@ -538,6 +567,9 @@ def cmd_get(a):
             sys.exit(f"Subsection {''.join('(' + p + ')' for p in pins)} not found in {lines[0][3:]} ({rel}:{first}-{last}).")
         head = [l for l in lines[:6] if l.startswith(("## ", "Source:", "Status:"))]
         pin_txt = fmt_path(lines[0][3:], dict(line_paths(out))[keep[0]][:len(want)])
+        w = pending_warning(lines[0])
+        if w:
+            print(w + "\n")
         print(f"# file: {rel}:{first + keep[0]}-{first + keep[-1]}  (subsection {pin_txt}"
               f" of {lines[0][3:]}, lines {first}-{last})\n")
         print("\n".join(head) + "\n\n" + "\n".join(lines[keep[0]:keep[-1] + 1]).rstrip())
@@ -552,6 +584,9 @@ def cmd_get(a):
         note = (f"[TRUNCATED: this {'chapter' if 'COMAR' in out[:20] else 'article'} is {last - first + 1} lines; "
                 f"showing the first 20,000 characters. Use --full, `toc`, or get one regulation/section.]\n")
     print(f"# file: {rel}:{first}-{last}\n")
+    w = pending_warning(out.split("\n", 1)[0])
+    if w:
+        print(w + "\n")
     if note:
         print(note)
     print(out)

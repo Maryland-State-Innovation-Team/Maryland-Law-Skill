@@ -278,7 +278,7 @@ def main() -> int:
     src = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "sources" / "law-xml-codified"
     comar = src / "us" / "md" / "exec" / "comar"
     try:
-        commit = subprocess.run(["git", "-C", str(src), "log", "-1", "--format=%H %cs"], capture_output=True,
+        commit = subprocess.run(["git", "-C", str(src), "log", "-1", "--format=%H %cs %s"], capture_output=True,
                                 text=True, check=True).stdout.strip()
     except Exception:
         commit = "unknown"
