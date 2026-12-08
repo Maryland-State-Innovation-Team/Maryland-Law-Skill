@@ -1,0 +1,24 @@
+# Maryland Constitution - Article XI-B - City of Baltimore - Land Development and Redevelopment
+
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11b`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+
+## Md. Const., Art. XI-B, § 1
+
+Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=c11b&section=1&enactments=false>
+
+The General Assembly of Maryland, by public local law, may authorize and empower the Mayor and City Council of Baltimore:
+
+(a) To acquire, within the boundary lines of Baltimore City, land and property of every kind, and any right, interest, franchise, easement or privilege therein, by purchase, lease, gift, condemnation or any other legal means, for development or redevelopment, including, but not limited to, the comprehensive renovation or rehabilitation thereof; and
+
+(b) To sell, lease, convey, transfer or otherwise dispose of any of said land or property, regardless of whether or not it has been developed, redeveloped, altered or improved and irrespective of the manner or means in or by which it may have been acquired, to any private, public or quasi public corporation, partnership, association, person or other legal entity.
+
+No land or property taken by the Mayor and City Council of Baltimore for any of the aforementioned purposes or in connection with the exercise of any of the powers which may be granted to the Mayor and City Council of Baltimore pursuant to this Article by exercising the power of eminent domain, shall be taken without just compensation, as agreed upon between the parties, or awarded by a jury, being first paid or tendered to the party entitled to such compensation.
+
+All land or property needed, or taken by the exercise of the power of eminent domain, by the Mayor and City Council of Baltimore for any of the aforementioned purposes or in connection with the exercise of any of the powers which may be granted to the Mayor and City Council of Baltimore pursuant to this Article is hereby declared to be needed or taken for a public use.
+
+## Md. Const., Art. XI-B, § 2
+
+Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=c11b&section=2&enactments=false>
+
+The General Assembly of Maryland may grant to the Mayor and City Council of Baltimore any and all additional power and authority necessary or proper to carry into full force and effect any and all of the specific powers which the General Assembly is authorized to grant to the Mayor and City Council of Baltimore pursuant to this Article and to fully accomplish any and all of the purposes and objects contemplated by the provisions of this Article, provided such additional power or authority is not inconsistent with the terms and provisions of this Article or with any other provision or provisions of the Constitution of Maryland. The General Assembly may place such other and further restrictions or limitations on the exercise of any of the powers which it may grant to the Mayor and City Council of Baltimore under the provisions of this Article as it may deem proper and expedient.
+

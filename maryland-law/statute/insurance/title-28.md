@@ -1,0 +1,158 @@
+# Md. Code, Insurance - Title 28
+
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gin`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+
+## Md. Code, Insurance § 28-101
+
+Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=28-101&enactments=false>
+
+(a) In this title the following words have the meanings indicated.
+
+(b) "Areas under Nazi influence" means the country of Nazi Germany, areas occupied by Nazi Germany, those European countries allied with Nazi Germany, areas occupied by those European countries allied with Nazi Germany, or any other neutral European country or area in Europe under the influence or threat of invasion by Nazi Germany or by any European country allied with or occupied by Nazi Germany.
+
+(c) "Holocaust victim" means an individual, claimant, or the estate, heir, legatee, descendant, survivor, beneficiary, or other successor-in-interest of the individual, who died or lost property as a result of discriminatory laws, policies, or actions targeted against discrete groups of individuals based on race, religion, ethnicity, sexual orientation, or national origin, whether or not the individual was actually a member of any of those groups, or because the individual assisted or allegedly assisted any of those groups, between January 1, 1929, and December 31, 1945, in areas under Nazi influence.
+
+(d) (1) "Insurance policy" means a policy of insurance substantially similar to any kind of insurance that was authorized at any time in Maryland between and including the years 1929 and 1945 or authorized by the jurisdiction in which the policy was sold at the time it was sold.
+
+  (2) "Insurance policy" includes any form of life, accident, health, annuities, property, casualty, education, or dowry insurance.
+
+(e) "International Commission" means the twelve member commission, and any successor organization, established by the September 1998 Memorandum of Understanding executed by the Maryland Insurance Commissioner, insurance regulators from other states, European insurers, and international Jewish organizations.
+
+(f) "Nazi Germany" means:
+
+  (1) for the period from 1929 to 1933, the Republic of Germany, commonly referred to as the Weimar Republic; and
+
+  (2) for the period from 1933 through 1945, Deutsche Reich.
+
+(g) "Proceeds" means the face or other pay-out value of an insurance policy or annuity plus reasonable interest to date of payment as required by regulations adopted by the Commissioner.
+
+## Md. Code, Insurance § 28-102
+
+Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=28-102&enactments=false>
+
+The Commissioner shall arrange for a toll-free telephone number, available in English as well as other appropriate languages, to assist any person seeking to recover proceeds from an insurance policy issued to or covering the life or property of a Holocaust victim.
+
+## Md. Code, Insurance § 28-103
+
+Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=28-103&enactments=false>
+
+(a) Notwithstanding any inconsistent provision of this title, any insurer authorized to do insurance business in the State, in receipt of a claim against it arising from an occurrence during the period between January 1, 1929, and December 31, 1945, from an individual that the insurer knows, or reasonably should have known, is a Holocaust victim shall:
+
+  (1) diligently and expeditiously investigate the claim;
+
+  (2) allow claimants to provide alternative documentation that does not meet the usual standards of proof required by the insurer to substantiate the particular claim, subject to standards established for alternative documentation as required by regulations adopted by the Commissioner; and
+
+  (3) attempt to resolve, settle, and, if appropriate, make payments on claims irrespective of any statute of limitations or notice requirements imposed by law or the insurance policy issued to or covering the life, property, or interests of a Holocaust victim, if the claim is submitted to the insurer within 10 years after the effective date of this title.
+
+(b) A violation of this section is an unfair or deceptive act or practice in the business of insurance in violation of Title 27 of this article.
+
+(c) (1) This title shall serve as additional and conclusive notice that the Commissioner is currently investigating all claims pertaining to the victims of the Holocaust.
+
+  (2) Evidence of the intentional destruction or alteration of any records or other materials pertaining to a claim shall be admissible in both administrative and judicial proceedings as evidence in support of any claim being made against the insurer involving the destroyed or altered material.
+
+  (3) It may be inferred in an administrative or judicial proceeding that the intentional destruction or alteration of any records or other materials pertaining to a claim was done in order to prevent discovery of information to support any claim of a Holocaust victim.
+
+## Md. Code, Insurance § 28-104
+
+Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=28-104&enactments=false>
+
+(a) Notwithstanding any law or agreement among the parties to an insurance policy to the contrary, any action arising from an occurrence during the period between January 1, 1929, and December 31, 1945, brought by a Holocaust victim seeking proceeds of an insurance policy issued to or covering the life or property of a Holocaust victim before December 31, 1945, may not be dismissed for failure to comply with any statute of limitations or laches or other similar provision of any applicable law relating to the timeliness of the filing of claims that might prevent a claim from being heard on its merits, or any notice requirements imposed by any insurance policy if the action is commenced within 10 years after the effective date of this title.
+
+(b) Any action arising from an occurrence during the period between January 1, 1929, and December 31, 1945, brought by a Holocaust victim seeking proceeds of an insurance policy issued to or covering the life or property of a Holocaust victim before December 31, 1945, may not be stayed or dismissed under the Maryland Rules of Civil Procedure.
+
+(c) In recognition of the significant period of time that has passed and in order to effect the goals of substantial justice, the rules regarding the admissibility of evidence, and principles of law or other rules relating to the admission of hearsay evidence shall be relaxed at the discretion of the trial judge in any action or proceeding authorized by this section.
+
+## Md. Code, Insurance § 28-105
+
+Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=28-105&enactments=false>
+
+(a) (1) If directed to do so by the Commissioner, an insurer authorized to do insurance business in the State shall file or cause its holding company to file with the Commissioner, a report setting forth the insurer's plan for complying with this title.
+
+  (2) Each insurer that has determined that it does not have any of the information requested in subsection (b) of this section shall file or cause its holding company to file a report stating that they have no information.
+
+  (3) In addition, an insurer may request to be relieved from filing any further reports after providing evidence satisfactory to the Commissioner that the insurer has fulfilled its obligations under this title.
+
+(b) If directed to do so by the Commissioner, an insurer authorized to do insurance business in the State shall report or cause its holding company to report to the Commissioner the following information:
+
+  (1) whether it is a member of a holding company system including any insurer, any other member, subsidiary, or division in each case whether a licensee or not, that could possibly be expected to have issued an insurance policy to a Holocaust victim between January 1, 1920, and December 31, 1945, and a list of each entity;
+
+  (2) the approximate number and the total value of all insurance policies issued to Holocaust victims between January 1, 1920, and December 31, 1945, by the insurer or by any other member, subsidiary, or division within the reporting insurer's holding company system, that, as of the date of the report, remain unpaid or were paid to, or expropriated by, a government located in areas under Nazi influence, that was not the named beneficiary of the insurance policy;
+
+  (3) attempts made by the insurer to locate the beneficiaries of any insurance policies issued to Holocaust victims between January 1, 1920, and December 31, 1945, for which no claim of benefits has been made;
+
+  (4) if requested by the Commissioner and to the extent consistent with applicable laws and confidentiality obligations, with respect to each insurance policy issued to Holocaust victims between January 1, 1920, and December 31, 1945, the name of the owner, the name of the beneficiary, and the face amount or pay-out value;
+
+  (5) the number of claims filed by individuals who allege or have alleged that they are Holocaust victims and whether each claim has been paid or payment has been denied;
+
+  (6) if requested by the Commissioner, an explanation of any denial or pending payment of a claim to any individual who alleges or has alleged to be a Holocaust victim;
+
+  (7) a summary of the length of time for the processing and disposition of a claim to an individual who alleges or has alleged to be a Holocaust victim by the insurer; and
+
+  (8) if the insurer is unable to provide any of the information required by this section, an explanation of the reasons why and whether the information may, in the future, be ascertainable.
+
+(c) The Commissioner shall direct an insurer in this State to file a report under this section if:
+
+  (1) the Commissioner determines that the International Commission is not moving effectively toward the swift and equitable resolution of insurance claims made by Holocaust victims; or
+
+  (2) the Commissioner determines that an insurer is not meaningfully participating in the work of the International Commission or cooperating with the International Commission in a manner reasonably calculated to effect the prompt investigation and resolution of claims made by Holocaust victims.
+
+(d) Except as provided in subsection (a) of this section, the reports required by subsection (b) of this section shall be made within 30 days after the end of the calendar year in which the insurer was directed by the Commissioner to file a report and then annually for each of the succeeding 10 years.
+
+(e) A report submitted to the Commissioner under this section shall be certified and affirmed under oath as being true and not misleading and as containing the most accurate information available at the time of the submission of the report.
+
+(f) The Commissioner may waive penalties and fines imposed by this title for those insurers that, through no fault of their own, were unaware that they, or members of a holding company system that includes the insurer, were obligated to file reports under this title and to comply with this title.
+
+(g) The Commissioner is authorized to use any power available to the State to compel holding company systems that include issuers of insurance policies to Holocaust victims to submit reports under this title and to comply with this title.
+
+(h) (1) An insurer that knowingly or recklessly files a false or misleading certification required by this section is subject to a fine of not less than $100,000 or a greater amount as the Commissioner considers appropriate based on the degree of misrepresentation, the willfulness of the misconduct, and the amount of funds misappropriated.
+
+  (2) The insurer also may be barred from further sales of insurance in the State for a period of up to 10 years.
+
+## Md. Code, Insurance § 28-106
+
+Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=28-106&enactments=false>
+
+(a) On or before December 1, 1999, and then on December 1 for each of the succeeding 10 years, the Commissioner shall report to the Governor and, subject to § 2-1257 of the State Government Article, the General Assembly the following information:
+
+  (1) the progress of the International Commission in receiving, investigating, and resolving insurance claims of Holocaust victims; and
+
+  (2) the status of any reports that insurers were directed to file under § 28-105 of this title.
+
+(b) The Commissioner's report under this section shall include:
+
+  (1) the number of insurers authorized to do business in the State and the number of other insurers that may be in the same holding company system as an authorized insurer that could possibly be expected to have issued an insurance policy to a Holocaust victim between January 1, 1920, and December 31, 1945;
+
+  (2) the approximate number and total value of all insurance policies issued to Holocaust victims between January 1, 1920, and December 31, 1945, that, as of the date of the report, remain unpaid or were paid to, or expropriated by, a government located in areas under Nazi influence that was not the named beneficiary of the insurance policy;
+
+  (3) a listing by insurer of the number of claims filed by individuals who allege or have alleged that they are Holocaust victims and whether each claim has been paid or payment has been denied;
+
+  (4) a summary of the length of time for the processing and disposition of claims filed by individuals who allege or have alleged that they are Holocaust victims by the insurer; and
+
+  (5) a listing of the circumstances of the activities of the Commissioner under item (4) of this subsection and § 28-107 of this title.
+
+## Md. Code, Insurance § 28-107
+
+Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=28-107&enactments=false>
+
+(a) In addition to any other penalty authorized by this title, any insurer or person that violates this title is subject to a civil penalty of up to $100,000 for each day the violation continues.
+
+(b) If the Commissioner finds that a violation of this title is willful, the insurer shall be fined an amount that the Commissioner considers appropriate based on the degree of willful misconduct and the nature of the violation.
+
+## Md. Code, Insurance § 28-108
+
+Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=28-108&enactments=false>
+
+An insurer may not be considered to be in violation of any provision of Title 27 of this article for complying with this title.
+
+## Md. Code, Insurance § 28-109
+
+Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=28-109&enactments=false>
+
+The Commissioner shall adopt regulations to carry out this title and to facilitate, monitor, and verify compliance with this title.
+
+## Md. Code, Insurance § 28-110
+
+Source: <https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=28-110&enactments=false>
+
+This title is the Holocaust Victims Insurance Act.
+
