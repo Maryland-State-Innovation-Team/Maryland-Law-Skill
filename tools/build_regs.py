@@ -3,8 +3,8 @@
 of State Documents' Open Law Library XML (github.com/maryland-dsd/law-xml-codified)
 into Markdown under maryland-law/regs/.
 
-regs/<NN>-<title-slug>/<NN.NN>-<subtitle-slug>/<NN.NN.NN>-<chapter-slug>.md
-regs/INDEX.md   one line per chapter (grep it to find the right chapter)
+regs/<NN>-<title-slug>.md   one file per COMAR title; "# COMAR NN.NN.NN" per chapter, "##" per regulation
+regs/INDEX.md               one line per chapter with file:line (grep it to find the right chapter)
 
 Usage: build_regs.py [path/to/law-xml-codified]   (default: sources/law-xml-codified)
 """
@@ -228,7 +228,7 @@ def render_chapter(root: ET.Element, cite: str, title_label: str, subtitle_label
         if t == "section":
             lines += render_regulation(sec, cite)
         elif t == "container":
-            lines += [f"## {' '.join(b for b in (clean(inline_text(child(sec, 'prefix'))) if child(sec, 'prefix') is not None else '', num_of(sec), heading_of(sec)) if b)}", ""]
+            lines += [f"### {' '.join(b for b in (clean(inline_text(child(sec, 'prefix'))) if child(sec, 'prefix') is not None else '', num_of(sec), heading_of(sec)) if b)}", ""]
             for s2 in sec:
                 if tag(s2) == "section":
                     lines += render_regulation(s2, cite)
@@ -290,21 +290,25 @@ def main() -> int:
     index = ["# COMAR (Code of Maryland Regulations) - chapter index", "",
              "Built from github.com/maryland-dsd/law-xml-codified (see ../SOURCES.md for the commit and date). "
              "Human-readable official site: https://regs.maryland.gov/. One line per chapter: "
-             "`citation | title > subtitle > chapter heading | file`. Grep this file (case-insensitive) "
-             "to find the right chapter, then open the file.", ""]
+             "`citation | title > subtitle > chapter heading | file:line where the chapter starts`. Grep this file "
+             "(case-insensitive) to find the right chapter, then read the file from that line.", ""]
     n_ch = n_reg = n_empty = 0
     top = comar / "index.xml"
     for tpath in includes(load(top), top):
         troot = load(tpath)
         tnum, thead = num_of(troot), heading_of(troot)
-        tdir = out_root / f"{tnum}-{short_slug(thead, 50)}"
-        tdir.mkdir()
-        index += [f"## Title {tnum} - {thead}", ""]
+        fname = f"{tnum}-{short_slug(thead, 50)}.md"
+        head = (f"# COMAR Title {tnum} - {thead}\n\n"
+                f"Source: Maryland Division of State Documents, <{URL.format(tnum)}> "
+                "(data: github.com/maryland-dsd/law-xml-codified). Unofficial copy for research only; "
+                "not legal advice. Each chapter starts with a `# COMAR NN.NN.NN - Heading` line; "
+                "each regulation is a `## COMAR NN.NN.NN.NN` heading.\n\n")
+        parts = [head]
+        line = head.count("\n") + 1
+        index += [f"## Title {tnum} - {thead} (`{fname}`)", ""]
         for spath in includes(troot, tpath):
             sroot = load(spath)
             snum, shead = num_of(sroot), heading_of(sroot)
-            sdir = tdir / f"{tnum}.{snum}-{short_slug(shead, 50)}"
-            sdir.mkdir()
             for cpath in includes(sroot, spath):
                 croot = load(cpath)
                 cnum, chead = num_of(croot), heading_of(croot) or (f"Executive Orders {num_of(croot)}" if shead == "EXECUTIVE ORDERS" else "")
@@ -312,24 +316,22 @@ def main() -> int:
                 md = render_chapter(croot, cite, f"Title {tnum} {thead}", f"Subtitle {snum} {shead}", retrieved)
                 n_here = md.count("\n## COMAR ")
                 if n_here == 0:
-                    # vacant/repealed placeholder: list it, but don't spend a file on it
+                    # vacant/repealed placeholder: list it in the index only
                     reason = child(croot, "reason")
                     status = clean(inline_text(reason)) if reason is not None else "no regulations"
-                    index.append(f"- {cite} | {thead} > {shead} > {chead or 'Chapter ' + cnum} | ({status}; no file)")
+                    index.append(f"- {cite} | {thead} > {shead} > {chead or 'Chapter ' + cnum} | ({status}; not included)")
                     n_empty += 1
                     continue
-                fpath = sdir / f"{re.sub(r'[^0-9A-Za-z.]+', '-', cite)}-{short_slug(chead)}.md"
-                fpath.write_text(md, encoding="utf-8")
+                md += "\n"
+                index.append(f"- {cite} | {thead} > {shead} > {chead} | `{fname}:{line}`")
+                parts.append(md)
+                line += md.count("\n")
                 n_ch += 1
                 n_reg += n_here
-                rel = fpath.relative_to(out_root).as_posix()
-                index.append(f"- {cite} | {thead} > {shead} > {chead} | `{rel}`")
         index.append("")
+        (out_root / fname).write_text("".join(parts), encoding="utf-8")
     (out_root / "INDEX.md").write_text("\n".join(index), encoding="utf-8")
     (ROOT / "sources" / "regs_commit.txt").write_text(commit, encoding="utf-8")
-    for d in sorted(out_root.glob("*/*"), reverse=True):  # drop dirs left empty
-        if d.is_dir() and not any(d.iterdir()):
-            d.rmdir()
     print(f"built {n_ch} COMAR chapters, {n_reg} regulations ({n_empty} empty/repealed chapters indexed only)")
     return 0
 

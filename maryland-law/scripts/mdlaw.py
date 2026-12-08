@@ -5,7 +5,9 @@
   mdlaw.py get "RP 8-203"            # also: "Real Property § 8-203", "COMAR 10.09.24.02",
                                      #       "Md. Const. art. IV, § 1", "Decl. of Rights art. 24"
   mdlaw.py toc real-property 8       # first line of every section in Real Property Title 8
-  mdlaw.py toc "COMAR 26.11"         # chapters in a COMAR title/subtitle
+  mdlaw.py toc "COMAR 26.11"         # chapters in a COMAR title/subtitle (with file:line)
+  mdlaw.py toc 10.15.03              # regulations in one COMAR chapter
+  mdlaw.py toc constitution          # every constitutional provision
 
 RESEARCH USE ONLY. This is an unofficial copy of Maryland law; it is not legal advice and does
 not reflect case law or judicial interpretation. Verify against the Source URL printed with each hit.
@@ -75,19 +77,39 @@ def norm(s: str) -> str:
 
 # --------------------------------------------------------------------------- loading
 class Section:
-    __slots__ = ("heading", "file", "line", "start", "end")
+    __slots__ = ("heading", "file", "start", "end", "context", "text")
 
-    def __init__(self, heading, file, line, start, end):
-        self.heading, self.file, self.line, self.start, self.end = heading, file, line, start, end
+    def __init__(self, heading, file, start, end, context, text):
+        self.heading, self.file, self.start, self.end = heading, file, start, end
+        self.context, self.text = context, text
+
+    @property
+    def line(self) -> int:
+        return self.text.count("\n", 0, self.start) + 1
+
+    @property
+    def body(self) -> str:
+        return self.text[self.start:self.end]
 
 
 def split_sections(text: str):
-    """Yield (heading, line_no, start, end) for every '## ' section in a Markdown file."""
-    starts = [m.start() for m in re.finditer(r"^## ", text, re.M)]
-    for i, s in enumerate(starts):
-        e = starts[i + 1] if i + 1 < len(starts) else len(text)
-        heading = text[s + 3:text.index("\n", s)].strip()
-        yield heading, text.count("\n", 0, s) + 1, s, e
+    """Return [(heading, start, end, context)] for every '## ' section in a Markdown file.
+
+    A section ends at the next '## ' or '# ' line. `context` is the nearest preceding '# ' heading
+    (the Code title, constitutional article, or COMAR chapter the section belongs to).
+    """
+    marks = [(m.start(), m.group(1)) for m in re.finditer(r"^(##?) ", text, re.M)]
+    out, context = [], ""
+    for i, (pos, level) in enumerate(marks):
+        eol = text.find("\n", pos)
+        eol = len(text) if eol == -1 else eol
+        heading = text[pos + len(level) + 1:eol].strip()
+        if level == "#":
+            context = heading
+            continue
+        end = marks[i + 1][0] if i + 1 < len(marks) else len(text)
+        out.append((heading, pos, end, context))
+    return out
 
 
 def files_for(scope: str | None, within: str | None):
@@ -99,9 +121,6 @@ def files_for(scope: str | None, within: str | None):
         for f in sorted(root.rglob("*.md")):
             if f.name == "INDEX.md":
                 continue
-            rel = f.relative_to(DATA).as_posix()
-            if within and within.lower() not in rel.lower():
-                continue
             yield f
 
 
@@ -110,8 +129,12 @@ def source_of(body: str) -> str:
     return m.group(1) if m else ""
 
 
-def doc_title(text: str) -> str:
-    return text[2:text.index("\n")].strip() if text.startswith("# ") else ""
+def within_ok(within, f: Path, heading: str, context: str) -> bool:
+    """--in matches the file path, the section heading, or its title/chapter heading."""
+    if not within:
+        return True
+    w = norm(within).lower()
+    return (w in f.relative_to(DATA).as_posix().lower() or w in heading.lower() or w in context.lower())
 
 
 # --------------------------------------------------------------------------- search
@@ -167,12 +190,14 @@ def search(query: str, scope=None, within=None, limit=15, require_all=False):
     for f in files_for(scope, within):
         text = norm(f.read_text(encoding="utf-8"))
         low = text.lower()
-        secs = list(split_sections(text))
+        if within and not (within.lower() in f.relative_to(DATA).as_posix().lower()
+                           or norm(within).lower() in low):
+            continue
+        secs = split_sections(text)
         n_sections += len(secs)
         if not secs:
             continue
-        starts = [s[2] for s in secs]
-        title = doc_title(text).lower()
+        starts = [s[1] for s in secs]
         counts: dict[int, list[int]] = {}
         for ti, (_, rx) in enumerate(allrx):
             for m in rx.finditer(low):
@@ -184,8 +209,10 @@ def search(query: str, scope=None, within=None, limit=15, require_all=False):
             for ti, v in enumerate(c[:nt]):
                 if v:
                     df[ti] += 1
-            h, line, s, e = secs[i]
-            hits.append((Section(h, f, line, s, e), c, title, text))
+            h, st, e, ctx = secs[i]
+            if e - st < 0 or not within_ok(within, f, h, ctx):
+                continue
+            hits.append((Section(h, f, st, e, ctx, text), c, ctx.lower(), text))
     if not hits:
         return [], terms
     idf = [math.log(1 + (n_sections - d + 0.5) / (d + 0.5)) for d in df]
@@ -242,12 +269,12 @@ def cmd_search(a):
               "(see references/search-guide.md).")
         return
     for score, sec, c, text in results:
-        body = text[sec.start:sec.end]
+        body = sec.body
         rel = sec.file.relative_to(DATA).as_posix()
         print(f"[{score:5.1f}] {sec.heading}")
         print(f"        {rel}:{sec.line}   {source_of(body)}")
-        if not rel.startswith("constitution") and rel.startswith("regs"):
-            print(f"        in: {doc_title(text)}")
+        if rel.startswith("regs"):
+            print(f"        in: {sec.context}")
         print(f"        {snippet(body, terms)}")
         print()
     print("Unofficial research copy - verify at the Source URL; not legal advice.")
@@ -270,47 +297,62 @@ def find_article(name: str):
     return None
 
 
+TO_ROMAN = {v: k.upper() for k, v in ROMAN.items()}
+CONST_FILE = "constitution/maryland-constitution.md"
+
+
 def lookup(cite: str):
-    """Resolve a citation to (file, section heading regex, description)."""
+    """Resolve a citation to (file, heading regex, error message).
+
+    The regex matches a '## ' section heading, or a '# ' heading for a whole COMAR chapter or
+    constitutional article.
+    """
     c = norm(cite).strip()
     m = re.search(r"\b(\d{2}[A-Z]?)\.(\d{2})\.(\d{2,4})(?:\.(\d{2}[A-Z]?))?\b", c, re.I)
     if m and ("comar" in c.lower() or re.fullmatch(r"\s*[\d.A-Z]+\s*", c, re.I)):
         t, s, ch, reg = m.groups()
-        files = list((DATA / "regs").glob(f"{t.upper()}-*/{t.upper()}.{s}-*/{t.upper()}.{s}.{ch}-*.md"))
+        t = t.upper()
+        files = list((DATA / "regs").glob(f"{t}-*.md"))
         if not files:
-            return None, None, f"No COMAR chapter {t}.{s}.{ch} (it may be repealed - grep regs/INDEX.md)"
+            return None, None, f"No COMAR title {t} (see regs/INDEX.md)"
         if reg:
-            return files[0], re.compile(rf"^## COMAR {re.escape(f'{t.upper()}.{s}.{ch}.{reg}')}\b", re.M), ""
-        return files[0], None, ""
+            return files[0], re.compile(rf"^## COMAR {re.escape(f'{t}.{s}.{ch}.{reg.upper()}')}\b", re.M), ""
+        return files[0], re.compile(rf"^# COMAR {re.escape(f'{t}.{s}.{ch}')}\b", re.M), ""
     low = c.lower()
+    f = DATA / CONST_FILE
     if "const" in low or "decl" in low or "rights" in low or low.startswith("art"):
         if "decl" in low or "rights" in low:
             mm = re.search(r"(?:art(?:icle)?\.?\s*)?(\d+[a-z]?)\s*$", low)
-            f = DATA / "constitution" / "00-declaration-of-rights.md"
-            return f, (re.compile(rf"^## .*Art\. {re.escape(mm.group(1))}$", re.M | re.I) if mm else None), ""
+            if not mm:
+                return f, re.compile(r"^# Maryland Constitution - Declaration of Rights", re.M), ""
+            return f, re.compile(rf"^## Md\. Const\., Declaration of Rights, Art\. {re.escape(mm.group(1))}$", re.M | re.I), ""
         mm = re.search(r"art(?:icle)?\.?\s*([ivx]+|\d+)(?:-?([a-i]))?\b(?:[,\s]*(?:§|sec(?:tion)?\.?)?\s*(\d+[a-z]?(?:-i)?))?", low)
         if not mm:
             return None, None, "Could not parse constitution citation; try 'Md. Const. art. IV, § 1'"
-        art = ROMAN.get(mm.group(1), mm.group(1))
-        stem_ = f"{int(art):02d}{mm.group(2) or ''}-"
-        files = [f for f in (DATA / "constitution").glob(stem_ + "*.md")]
-        if not files:
+        num = ROMAN.get(mm.group(1), mm.group(1))
+        roman = TO_ROMAN.get(num)
+        if not roman:
             return None, None, f"No constitution article {mm.group(1).upper()}"
-        sec = mm.group(3)
-        return files[0], (re.compile(rf"^## .*§ {re.escape(sec)}$", re.M | re.I) if sec else None), ""
-    mm = re.match(r"^(.*?)[\s,§]*(?:§+|sec(?:tion)?\.?)?\s*(\d+[A-Z]?(?:-\d+[A-Z]?){1,2}(?:\.\d+)?)\s*$", c, re.I)
+        art = roman + (f"-{mm.group(2).upper()}" if mm.group(2) else "")
+        if mm.group(3):
+            return f, re.compile(rf"^## Md\. Const\., Art\. {re.escape(art)}, § {re.escape(mm.group(3))}$", re.M | re.I), ""
+        return f, re.compile(rf"^# Maryland Constitution - Article {re.escape(art)} - ", re.M), ""
+    mm = re.match(r"^(.*?)[\s,§]*(?:§+|sec(?:tion)?\.?)?\s*(\d+[A-Z]?(?:\.\d+)?(?:-\d+[A-Z]?(?:\.\d+)?){1,2})\s*$", c, re.I)
     if not mm:
         return None, None, "Could not parse citation. Examples: 'CR 3-202', 'Real Property § 8-203', 'COMAR 10.09.24.02'"
     art = find_article(mm.group(1))
     if not art:
         return None, None, f"Unknown Code article {mm.group(1)!r}; see statute/INDEX.md"
-    code, folder = art
     secnum = mm.group(2).upper()
-    title = secnum.split("-")[0].lower()
-    f = DATA / "statute" / folder / f"title-{title.zfill(2) if title.isdigit() else title.zfill(3)}.md"
-    if not f.exists():
-        return None, None, f"No title {title} in {folder}"
-    return f, re.compile(rf"^## .*§ {re.escape(secnum)}$", re.M | re.I), ""
+    return DATA / "statute" / f"{art[1]}.md", re.compile(rf"^## Md\. Code, .* § {re.escape(secnum)}$", re.M | re.I), ""
+
+
+def extract(text: str, m) -> str:
+    """Text from a heading match to the next heading of the same or higher level."""
+    level = len(text[m.start():m.start() + 3]) - len(text[m.start():m.start() + 3].lstrip("#"))
+    stop = re.compile(r"^#{1,%d} " % level, re.M)
+    nxt = stop.search(text, m.end())
+    return text[m.start(): nxt.start() if nxt else len(text)].rstrip()
 
 
 def cmd_get(a):
@@ -319,23 +361,40 @@ def cmd_get(a):
         sys.exit(err)
     text = f.read_text(encoding="utf-8")
     rel = f.relative_to(DATA).as_posix()
-    if rx is None:
-        print(f"# file: {rel}\n")
-        print(text if a.full else text[:6000] + ("\n...[truncated; use --full or open the file]" if len(text) > 6000 else ""))
-        return
     m = rx.search(text)
     if not m:
-        sys.exit(f"Section not found in {rel}. It may be repealed, renumbered, or not yet in effect. "
-                 f"Try: grep -n '§ ...' {rel}")
-    nxt = text.find("\n## ", m.end())
+        sys.exit(f"Not found in {rel}. It may be repealed, renumbered, or not yet in effect "
+                 f"(for COMAR check regs/INDEX.md; for statutes try grep -n on {rel}).")
+    out = extract(text, m)
     print(f"# file: {rel}:{text.count(chr(10), 0, m.start()) + 1}\n")
-    print(text[m.start(): nxt if nxt != -1 else len(text)].rstrip())
+    if len(out) > 8000 and not a.full:
+        out = out[:8000] + "\n\n...[truncated; rerun with --full, or get a single section/regulation]"
+    print(out)
     print("\n(Unofficial research copy - verify at the Source URL; not legal advice.)")
 
 
+def first_line(body: str) -> str:
+    lines = [l for l in body.split("\n")[1:] if l.strip() and not l.startswith(("Source:", "Status:"))]
+    return re.sub(r"\s+", " ", lines[0])[:110] if lines else ""
+
+
 def cmd_toc(a):
-    target = a.target
-    m = re.match(r"(?:comar\s*)?(\d{2}[A-Z]?)(?:\.(\d{2}))?$", target.strip(), re.I)
+    target = a.target.strip()
+    m = re.match(r"(?:comar\s*)?(\d{2}[A-Z]?)(?:\.(\d{2}))?(?:\.(\d{2,4}))?$", target, re.I)
+    if m and m.group(3):  # a single chapter: list its regulations
+        f, rx, err = lookup(f"COMAR {target}")
+        if err:
+            sys.exit(err)
+        text = f.read_text(encoding="utf-8")
+        mm = rx.search(text)
+        if not mm:
+            sys.exit("Chapter not found (see regs/INDEX.md)")
+        chap = extract(text, mm)
+        base = text.count("\n", 0, mm.start()) + 1
+        print(f"### {f.relative_to(DATA).as_posix()}  {chap.splitlines()[0][2:]}")
+        for h, s, e, ctx in split_sections(chap):
+            print(f"{base + chap.count(chr(10), 0, s):7}  {h}")
+        return
     if m:
         t, s = m.group(1).upper(), m.group(2)
         pat = f"- {t}.{s}." if s else f"- {t}."
@@ -343,22 +402,25 @@ def cmd_toc(a):
             if line.startswith(pat):
                 print(line)
         return
-    art = find_article(target)
-    if art:
-        files = sorted((DATA / "statute" / art[1]).glob("title-*.md"))
-        if a.title:
-            files = [f for f in files if f.stem == f"title-{a.title.zfill(2) if a.title.isdigit() else a.title.zfill(3)}".lower()]
+    if target.lower() in ("constitution", "const", "md const"):
+        f, prefix = DATA / CONST_FILE, None
     else:
-        files = sorted((DATA / "constitution").glob(f"*{target}*.md"))
-    if not files:
-        sys.exit("Nothing matched. Use an article name/abbreviation (e.g. 'real-property', 'RP') or a COMAR title/subtitle ('26.11').")
-    for f in files:
-        text = f.read_text(encoding="utf-8")
-        print(f"### {f.relative_to(DATA).as_posix()}")
-        for h, line, s, e in split_sections(text):
-            body = [l for l in text[s:e].split("\n")[1:] if l.strip() and not l.startswith(("Source:", "Status:"))]
-            first = re.sub(r"\s+", " ", body[0])[:110] if body else ""
-            print(f"{line:6}  {h.split(' § ')[-1] if ' § ' in h else h}: {first}")
+        art = find_article(target)
+        if not art:
+            sys.exit("Nothing matched. Use an article name/abbreviation (e.g. 'real-property', 'RP'), "
+                     "'constitution', or a COMAR title/subtitle/chapter ('26.11', '10.15.03').")
+        f, prefix = DATA / "statute" / f"{art[1]}.md", (f"{a.title.upper()}-" if a.title else None)
+    text = f.read_text(encoding="utf-8")
+    print(f"### {f.relative_to(DATA).as_posix()}")
+    lines = text.count("\n", 0, 0)
+    pos_prev, line = 0, 1
+    for h, s, e, ctx in split_sections(text):
+        line += text.count("\n", pos_prev, s)
+        pos_prev = s
+        num = h.split(" § ")[-1] if " § " in h else h
+        if prefix and not num.upper().startswith(prefix):
+            continue
+        print(f"{line:7}  {num}: {first_line(text[s:e])}")
 
 
 def main(argv=None):

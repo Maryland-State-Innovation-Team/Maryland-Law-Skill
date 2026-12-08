@@ -86,7 +86,7 @@ class TestCitations(unittest.TestCase):
         self.assertEqual(mdlaw.find_article("Health - General")[0], "ghg")
         self.assertEqual(mdlaw.find_article("Corps. & Ass'ns")[0], "gca")
 
-    @unittest.skipUnless((ROOT / "maryland-law" / "statute" / "real-property").exists(), "data not built")
+    @unittest.skipUnless((ROOT / "maryland-law" / "statute" / "real-property.md").exists(), "data not built")
     def test_lookup_against_data(self):
         cases = {
             "RP § 8-203": "Real Property § 8-203",
@@ -95,13 +95,16 @@ class TestCitations(unittest.TestCase):
             "COMAR 13A.16.01.02": "COMAR 13A.16.01.02",
             "Md. Const. art. IV, § 1": "Art. IV, § 1",
             "Declaration of Rights art. 24": "Declaration of Rights, Art. 24",
+            "Md. Const. art. XI-A, § 1": "Art. XI-A, § 1",
+            "COMAR 10.15.03": "# COMAR 10.15.03 - ",
+            "Agric. § 9.5-101": "Agriculture § 9.5-101",
         }
         for cite, want in cases.items():
             f, rx, err = mdlaw.lookup(cite)
             self.assertFalse(err, cite)
             m = rx.search(f.read_text(encoding="utf-8"))
             self.assertIsNotNone(m, cite)
-            self.assertIn(want, m.group(0))
+            self.assertIn(want, mdlaw.extract(f.read_text(encoding="utf-8"), m).splitlines()[0])
 
     def test_query_parsing(self):
         terms = mdlaw.parse_query('landlord "security deposit" the 45')
@@ -109,6 +112,14 @@ class TestCitations(unittest.TestCase):
         self.assertEqual(labels, ["security deposit", "landlord", "45"])
         self.assertTrue(terms[1][1].search("landlords"))
         self.assertFalse(terms[2][1].search("145"))
+
+
+class TestSplitSections(unittest.TestCase):
+    def test_context_and_bounds(self):
+        text = "# Chapter A\n\n## Sec 1\n\nbody1\n\n# Chapter B\n\nintro\n\n## Sec 2\n\nbody2\n"
+        secs = mdlaw.split_sections(text)
+        self.assertEqual([(h, c) for h, _, _, c in secs], [("Sec 1", "Chapter A"), ("Sec 2", "Chapter B")])
+        self.assertNotIn("Chapter B", text[secs[0][1]:secs[0][2]])
 
 
 class TestPackager(unittest.TestCase):

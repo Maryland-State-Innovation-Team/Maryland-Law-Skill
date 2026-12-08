@@ -20,16 +20,20 @@ metadata:
 
 ## What is here
 
-| Folder | Contents | One file per | Section heading format |
+| File(s) | Contents | Group headings (`# `) | Section headings (`## `) |
 |---|---|---|---|
-| `constitution/` | Constitution of Maryland + Declaration of Rights | article | `## Md. Const., Art. IV, § 1` / `## Md. Const., Declaration of Rights, Art. 24` |
-| `statute/<article>/` | Annotated Code of Maryland, 36 articles | title (`title-08.md` = §§ 8-xxx) | `## Md. Code, Real Property § 8-203` |
-| `regs/<title>/<subtitle>/` | COMAR, 35+ titles | chapter (`10.09.24-...md`) | `## COMAR 10.09.24.02 - Definitions.` |
+| `constitution/maryland-constitution.md` | Constitution of Maryland + Declaration of Rights | `# Maryland Constitution - Article IV - Judiciary Department` | `## Md. Const., Art. IV, § 1` / `## Md. Const., Declaration of Rights, Art. 24` |
+| `statute/<article>.md` (36 files, e.g. `real-property.md`) | Annotated Code of Maryland, one file per article | `# Md. Code, Real Property - Title 8` | `## Md. Code, Real Property § 8-203` |
+| `regs/<NN>-<agency>.md` (one file per COMAR title, e.g. `10-maryland-department-of-health.md`) | COMAR | `# COMAR 10.09.24 - Medical Assistance Eligibility` (chapter, with `Authority:` line) | `## COMAR 10.09.24.02 - Definitions.` |
+
+The files are large (up to ~16 MB): **never read a whole file**. Use `grep -n`, the indexes' line
+numbers, or `mdlaw.py get/toc`, then read a line range.
 
 Every section is followed by a `Source: <url>` line linking to the official page
 (mgaleg.maryland.gov for statutes/constitution, regs.maryland.gov for COMAR). Indexes:
-`statute/INDEX.md` (article names, abbreviations, titles), `constitution/INDEX.md`,
-`regs/INDEX.md` (every COMAR chapter with its title > subtitle > chapter heading - very useful to grep).
+`statute/INDEX.md` (article names, abbreviations, and the line where each title starts),
+`constitution/INDEX.md` (line where each article starts), and `regs/INDEX.md` (every COMAR chapter's
+title > subtitle > chapter heading with `file:line` - very useful to grep).
 `SOURCES.md` has the data version and known gaps.
 
 Text is normalized for searching: straight quotes (`"`, `'`), ASCII hyphens in section numbers
@@ -48,7 +52,9 @@ Text is normalized for searching: straight quotes (`"`, `'`), ASCII hyphens in s
    - `python scripts/mdlaw.py search "security deposit" --scope statute` - ranked section-level results
      with file:line and Source URL (`--in real-property` narrows to one article or folder; `--all` requires
      every term); or
-   - `grep -rn -i "security deposit" statute/real-property/` - exact, fast, and works without Python.
+   - `grep -n -i "security deposit" statute/real-property.md` - exact, fast, and works without Python.
+     To see which section a grep hit belongs to, search upward for the nearest `## ` line, or use
+     `grep -n "^## " file | awk -F: '$1<=LINE' | tail -1`.
    - Find the right COMAR chapter fast: `grep -i "child care" regs/INDEX.md`.
 4. **Read the whole section, then its neighbors.** Open the file at the reported line. Check the
    definitions section for the subtitle (usually the first section, e.g. `§ 8-101`, `.02 Definitions`),
@@ -62,10 +68,12 @@ Text is normalized for searching: straight quotes (`"`, `'`), ASCII hyphens in s
 `python scripts/mdlaw.py get "<citation>"` accepts most common forms:
 `CR 3-202`, `Crim. Law § 3-202`, `Criminal Law Article, §3-202`, `Md. Code Ann., Real Prop. § 8-203`,
 `HG 4-301`, `COMAR 10.09.24.02`, `10.09.24` (whole chapter), `Md. Const. art. IV, § 1`,
-`Declaration of Rights art. 24`. Without Python: `grep -n "^## .*Real Property § 8-203$" statute/real-property/title-08.md`.
+`Declaration of Rights art. 24`. Without Python: `grep -n "^## .*Real Property § 8-203$" statute/real-property.md`, then read
+from that line to the next `## ` heading.
 
 `python scripts/mdlaw.py toc RP 8` prints the first line of every section in a title (statutes have
-no official catchlines in this data, so this is the quickest outline). `toc 26.11` lists COMAR chapters.
+no official catchlines in this data, so this is the quickest outline). `toc 26.11` lists COMAR chapters
+with `file:line`; `toc 10.15.03` lists the regulations in one chapter.
 
 ## Citing
 

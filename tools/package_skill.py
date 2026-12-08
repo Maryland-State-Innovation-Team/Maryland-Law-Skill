@@ -18,6 +18,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SKILL = ROOT / "maryland-law"
 EXCLUDE_DIRS = {"__pycache__", ".pytest_cache"}
+MAX_BYTES = 30 * 1000 * 1000  # claude.ai: "Maximum size is 30 MB" (treat MB conservatively as 10^6)
+MAX_FILES = 200               # Gemini rejects "too many files"; exact limit unknown
 
 
 def parse_frontmatter(text: str) -> dict:
@@ -92,6 +94,13 @@ def main() -> int:
         return 1
     n, size = package(Path(a.out))
     print(f"wrote {a.out}: {n} files, {size / 1e6:.1f} MB")
+    if size > MAX_BYTES:
+        print(f"ERROR: {size / 1e6:.1f} MB exceeds the {MAX_BYTES / 1e6:.0f} MB upload limit of claude.ai; "
+              "consider splitting statutes and COMAR into two skills.", file=sys.stderr)
+        return 2
+    if n > MAX_FILES:
+        print(f"ERROR: {n} files exceeds the {MAX_FILES}-file budget.", file=sys.stderr)
+        return 2
     return 0
 
 

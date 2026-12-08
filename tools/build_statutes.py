@@ -2,8 +2,8 @@
 """Convert the cached MGA HTML (sources/mgaleg, see fetch_statutes.py) into
 Markdown under maryland-law/statute/ and maryland-law/constitution/.
 
-statute/<article-slug>/title-NN.md   one file per title, one "##" per section
-constitution/<article>.md            one file per constitutional article
+statute/<article-slug>.md            one file per Code article; "# ... - Title N" separators, one "##" per section
+constitution/maryland-constitution.md  all articles; "# Maryland Constitution - ..." separators
 """
 from __future__ import annotations
 
@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "sources" / "mgaleg"
 SKILL = ROOT / "maryland-law"
 
+CONST_FILE = "maryland-constitution.md"
 SECTION_URL = "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article={a}&section={s}&enactments=false"
 
 # Conventional (Bluebook-style) abbreviations for Md. Code articles.
@@ -131,13 +132,13 @@ def render_section(heading: str, url: str, status: str, body: list[str]) -> str:
 
 def main() -> int:
     articles = json.loads((CACHE / "_articles.json").read_text(encoding="utf-8"))
-    today = dt.date.today().isoformat()
     for sub in ("statute", "constitution"):
         shutil.rmtree(SKILL / sub, ignore_errors=True)
         (SKILL / sub).mkdir(parents=True)
 
     statute_index = []
     const_index = []
+    const_parts = []
     problems = 0
     for code, label in articles:
         d = CACHE / code
@@ -173,46 +174,59 @@ def main() -> int:
 
         if is_const:
             roman, title, stem = const_article(code, label)
-            path = SKILL / "constitution" / f"{stem}.md"
-            head = (f"# Maryland Constitution - {title}\n\n"
-                    f"Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `{code}`). "
-                    "Unofficial copy for research only; not legal advice.\n\n")
-            path.write_text(head + "".join(rendered.get("all", [])), encoding="utf-8")
-            const_index.append((code, title, path.name, len(secs)))
+            const_parts.append((code, title, len(secs),
+                                f"# Maryland Constitution - {title}\n\n"
+                                f"Article code `{code}` on mgaleg.maryland.gov.\n\n" + "".join(rendered.get("all", []))))
         else:
-            adir = SKILL / "statute" / slugify(label)
-            adir.mkdir()
-            titles = sorted(rendered, key=title_sort_key)
-            for t in titles:
-                path = adir / f"title-{t.zfill(2) if t.isdigit() else t.zfill(3)}.md".lower()
-                head = (f"# Md. Code, {label} - Title {t}\n\n"
-                        f"Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `{code}`). "
-                        "Unofficial copy for research only; not legal advice.\n\n")
-                path.write_text(head + "".join(rendered[t]), encoding="utf-8")
-            statute_index.append((code, label, adir.name, len(secs), titles))
+            fname = slugify(label) + ".md"
+            out = [f"# Md. Code, {label}\n\n"
+                   f"Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> "
+                   f"(article code `{code}`). Unofficial copy for research only; not legal advice. "
+                   f"Sections are grouped by title; each title starts with a `# Md. Code, {label} - Title N` line.\n\n"]
+            title_lines = []
+            line = sum(x.count("\n") for x in out) + 1
+            for t in sorted(rendered, key=title_sort_key):
+                block = f"# Md. Code, {label} - Title {t}\n\n" + "".join(rendered[t])
+                title_lines.append((t, line))
+                out.append(block)
+                line += block.count("\n")
+            (SKILL / "statute" / fname).write_text("".join(out), encoding="utf-8")
+            statute_index.append((code, label, fname, len(secs), title_lines))
 
-    write_indexes(statute_index, const_index, today)
+    # Constitution: one file, Declaration of Rights first, then Articles I-XX
+    out = ["# Constitution of Maryland\n\n"
+           "Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> "
+           "(article codes `c0`-`c20`). Unofficial copy for research only; not legal advice. "
+           "Each article starts with a `# Maryland Constitution - ...` line.\n\n"]
+    line = out[0].count("\n") + 1
+    for code, title, n, block in const_parts:
+        const_index.append((code, title, line, n))
+        out.append(block)
+        line += block.count("\n")
+    (SKILL / "constitution" / CONST_FILE).write_text("".join(out), encoding="utf-8")
+
+    write_indexes(statute_index, const_index)
     print(f"built {len(statute_index)} statute articles, {len(const_index)} constitution articles; {problems} problems")
     return 1 if problems else 0
 
 
-def write_indexes(statute_index, const_index, today):
+def write_indexes(statute_index, const_index):
     lines = ["# Annotated Code of Maryland - article index", "",
-             "Source: mgaleg.maryland.gov (see ../SOURCES.md for the retrieval date). Each article folder holds one file per title "
-             "(`title-03.md` = sections 3-xxx). Every section is a `## Md. Code, <Article> § <n>` heading "
-             "followed by its source URL.", "",
-             "| Folder | Article | Cite as | Short | MGA code | Sections | Titles |", "|---|---|---|---|---|---|---|"]
-    for code, label, folder, n, titles in statute_index:
-        lines.append(f"| `{folder}/` | {label} | Md. Code Ann., {ABBREV.get(code, label)} § ... | {SHORT.get(code, '')} | `{code}` | {n} | {', '.join(titles)} |")
+             "Source: mgaleg.maryland.gov (see ../SOURCES.md for the retrieval date). One file per article. "
+             "Every section is a `## Md. Code, <Article> § <n>` heading followed by its Source URL. "
+             "`Titles` gives each title number and the line where it starts (`8:4410` = Title 8 starts at line 4410).", "",
+             "| File | Article | Cite as | Short | MGA code | Sections | Titles (title:line) |", "|---|---|---|---|---|---|---|"]
+    for code, label, fname, n, titles in statute_index:
+        tl = ", ".join(f"{t}:{ln}" for t, ln in titles)
+        lines.append(f"| `{fname}` | {label} | Md. Code Ann., {ABBREV.get(code, label)} § ... | {SHORT.get(code, '')} | `{code}` | {n} | {tl} |")
     (SKILL / "statute" / "INDEX.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     lines = ["# Maryland Constitution - article index", "",
-             "Source: mgaleg.maryland.gov (see ../SOURCES.md for the retrieval date). One file per article. "
-             "Cite the Declaration of Rights as `Md. Const., Decl. of Rts. art. 24` and other articles as "
-             "`Md. Const. art. IV, § 1`.", "",
-             "| File | Article | MGA code | Sections |", "|---|---|---|---|"]
-    for code, title, fname, n in const_index:
-        lines.append(f"| `{fname}` | {title} | `{code}` | {n} |")
+             f"All articles are in `{CONST_FILE}`. Cite the Declaration of Rights as `Md. Const., Decl. of Rts. art. 24` "
+             "and other articles as `Md. Const. art. IV, § 1`.", "",
+             "| Article | MGA code | Starts at line | Sections |", "|---|---|---|---|"]
+    for code, title, line, n in const_index:
+        lines.append(f"| {title} | `{code}` | {line} | {n} |")
     (SKILL / "constitution" / "INDEX.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
