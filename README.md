@@ -83,9 +83,16 @@ python -m pytest tests/            # unit tests
 ### Automatic updates
 
 [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml) runs on the 1st of each month (or on
-demand). It rebuilds the data, and **only if the law text changed** it commits the update and publishes a
-release tagged `vYYYY.MM.DD` with `maryland-law.skill` attached. The workflow refuses to publish more
-than one release per calendar month unless run manually with `force`.
+demand from the Actions tab). It re-downloads and rebuilds the data, and **only if the law text changed**
+it opens a pull request from the `data-refresh` branch (or updates the open one) for review.
+
+Releases are published manually: after merging a refresh PR, run
+[`.github/workflows/release.yml`](.github/workflows/release.yml) (Actions > *Publish release* > *Run
+workflow*). It packages `maryland-law.skill` and publishes a release tagged with the data version from
+`maryland-law/SOURCES.md` (`vYYYY.MM.DD`), refusing to overwrite an existing release.
+
+For the refresh workflow to open PRs, enable *Settings > Actions > General > Workflow permissions >
+Allow GitHub Actions to create and approve pull requests*.
 
 ## Evaluation
 

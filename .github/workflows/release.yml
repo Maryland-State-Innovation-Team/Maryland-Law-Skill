@@ -1,0 +1,50 @@
+name: Publish release
+
+# Manual: packages maryland-law/ from the default branch into maryland-law.skill and publishes a
+# GitHub release tagged with the data version recorded in maryland-law/SOURCES.md (vYYYY.MM.DD).
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        run: |
+          pip install pytest
+          python -m pytest -q tests/
+
+      - name: Package and publish
+        run: |
+          version="$(grep -oP 'Data version: \*\*\K[0-9.]+' maryland-law/SOURCES.md)"
+          if [[ -z "$version" ]]; then echo "No data version in SOURCES.md"; exit 1; fi
+          if gh release view "v${version}" >/dev/null 2>&1; then
+            echo "Release v${version} already exists. Merge a newer data refresh first."; exit 1
+          fi
+          python tools/package_skill.py --version "$version" --out dist/maryland-law.skill
+          cat > notes.md <<EOF
+          Maryland law text, data version ${version}.
+
+          Install for CLI agents: \`unzip maryland-law.skill -d ~/.claude/skills/\` (see README).
+
+          Sources: Maryland General Assembly (Constitution, Annotated Code) and Maryland Division of State
+          Documents (COMAR, via maryland-dsd/law-xml-codified; COMAR text CC BY-NC-SA 4.0). See
+          maryland-law/SOURCES.md.
+
+          **For research purposes only. Not an official source of Maryland law and not legal advice. Does not
+          account for case law or judicial interpretation.**
+          EOF
+          gh release create "v${version}" dist/maryland-law.skill \
+            --title "Maryland Law skill ${version}" --notes-file notes.md --latest
