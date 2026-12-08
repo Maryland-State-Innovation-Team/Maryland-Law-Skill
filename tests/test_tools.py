@@ -86,7 +86,7 @@ class TestCitations(unittest.TestCase):
         self.assertEqual(mdlaw.find_article("Health - General")[0], "ghg")
         self.assertEqual(mdlaw.find_article("Corps. & Ass'ns")[0], "gca")
 
-    @unittest.skipUnless((ROOT / "maryland-law" / "statute" / "real-property.md").exists(), "data not built")
+    @unittest.skipUnless((ROOT / "maryland-law" / "statute" / "real-property").is_dir(), "data not built")
     def test_lookup_against_data(self):
         cases = {
             "RP § 8-203": "Real Property § 8-203",

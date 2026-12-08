@@ -298,7 +298,11 @@ def find_article(name: str):
 
 
 TO_ROMAN = {v: k.upper() for k, v in ROMAN.items()}
-CONST_FILE = "constitution/maryland-constitution.md"
+
+
+def title_file(folder: str, title: str) -> Path:
+    t = title.lower()
+    return DATA / "statute" / folder / f"title-{t.zfill(2) if t.isdigit() else t.zfill(3)}.md"
 
 
 def lookup(cite: str):
@@ -312,16 +316,17 @@ def lookup(cite: str):
     if m and ("comar" in c.lower() or re.fullmatch(r"\s*[\d.A-Z]+\s*", c, re.I)):
         t, s, ch, reg = m.groups()
         t = t.upper()
-        files = list((DATA / "regs").glob(f"{t}-*.md"))
+        files = list((DATA / "regs").glob(f"{t}-*/{t}.{s}-*/{t}.{s}.{ch}-*.md"))
         if not files:
-            return None, None, f"No COMAR title {t} (see regs/INDEX.md)"
+            return None, None, (f"No file for COMAR {t}.{s}.{ch}; it may be repealed or vacant - "
+                                f"grep '^- {t}.{s}.{ch} ' regs/INDEX.md")
         if reg:
             return files[0], re.compile(rf"^## COMAR {re.escape(f'{t}.{s}.{ch}.{reg.upper()}')}\b", re.M), ""
         return files[0], re.compile(rf"^# COMAR {re.escape(f'{t}.{s}.{ch}')}\b", re.M), ""
     low = c.lower()
-    f = DATA / CONST_FILE
     if "const" in low or "decl" in low or "rights" in low or low.startswith("art"):
         if "decl" in low or "rights" in low:
+            f = DATA / "constitution" / "00-declaration-of-rights.md"
             mm = re.search(r"(?:art(?:icle)?\.?\s*)?(\d+[a-z]?)\s*$", low)
             if not mm:
                 return f, re.compile(r"^# Maryland Constitution - Declaration of Rights", re.M), ""
@@ -334,6 +339,10 @@ def lookup(cite: str):
         if not roman:
             return None, None, f"No constitution article {mm.group(1).upper()}"
         art = roman + (f"-{mm.group(2).upper()}" if mm.group(2) else "")
+        files = list((DATA / "constitution").glob(f"{int(num):02d}{(mm.group(2) or '').lower()}-*.md"))
+        if not files:
+            return None, None, f"No constitution article {art}"
+        f = files[0]
         if mm.group(3):
             return f, re.compile(rf"^## Md\. Const\., Art\. {re.escape(art)}, § {re.escape(mm.group(3))}$", re.M | re.I), ""
         return f, re.compile(rf"^# Maryland Constitution - Article {re.escape(art)} - ", re.M), ""
@@ -344,7 +353,10 @@ def lookup(cite: str):
     if not art:
         return None, None, f"Unknown Code article {mm.group(1)!r}; see statute/INDEX.md"
     secnum = mm.group(2).upper()
-    return DATA / "statute" / f"{art[1]}.md", re.compile(rf"^## Md\. Code, .* § {re.escape(secnum)}$", re.M | re.I), ""
+    f = title_file(art[1], secnum.split("-")[0])
+    if not f.exists():
+        return None, None, f"No Title {secnum.split('-')[0]} in {art[1]} (see statute/INDEX.md)"
+    return f, re.compile(rf"^## Md\. Code, .* § {re.escape(secnum)}$", re.M | re.I), ""
 
 
 def extract(text: str, m) -> str:
@@ -403,24 +415,29 @@ def cmd_toc(a):
                 print(line)
         return
     if target.lower() in ("constitution", "const", "md const"):
-        f, prefix = DATA / CONST_FILE, None
+        files = sorted((DATA / "constitution").glob("[0-9]*.md"))
+        prefix = None
     else:
         art = find_article(target)
         if not art:
             sys.exit("Nothing matched. Use an article name/abbreviation (e.g. 'real-property', 'RP'), "
                      "'constitution', or a COMAR title/subtitle/chapter ('26.11', '10.15.03').")
-        f, prefix = DATA / "statute" / f"{art[1]}.md", (f"{a.title.upper()}-" if a.title else None)
-    text = f.read_text(encoding="utf-8")
-    print(f"### {f.relative_to(DATA).as_posix()}")
-    lines = text.count("\n", 0, 0)
-    pos_prev, line = 0, 1
-    for h, s, e, ctx in split_sections(text):
-        line += text.count("\n", pos_prev, s)
-        pos_prev = s
-        num = h.split(" § ")[-1] if " § " in h else h
-        if prefix and not num.upper().startswith(prefix):
-            continue
-        print(f"{line:7}  {num}: {first_line(text[s:e])}")
+        if a.title:
+            files = [title_file(art[1], a.title)]
+            if not files[0].exists():
+                sys.exit(f"No Title {a.title} in {art[1]} (see statute/INDEX.md)")
+        else:
+            files = sorted((DATA / "statute" / art[1]).glob("title-*.md"))
+        prefix = None
+    for f in files:
+        text = f.read_text(encoding="utf-8")
+        print(f"### {f.relative_to(DATA).as_posix()}")
+        pos_prev, line = 0, 1
+        for h, s_, e, ctx in split_sections(text):
+            line += text.count("\n", pos_prev, s_)
+            pos_prev = s_
+            num = h.split(" § ")[-1] if " § " in h else h
+            print(f"{line:7}  {num}: {first_line(text[s_:e])}")
 
 
 def main(argv=None):

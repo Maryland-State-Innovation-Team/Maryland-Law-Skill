@@ -5,13 +5,12 @@ Maryland law, plus guidance and a small search/citation tool for finding, quotin
 
 | Folder | Contents | Official source |
 |---|---|---|
-| [`maryland-law/constitution/`](maryland-law/constitution) | Constitution of Maryland and Declaration of Rights (one file) | [Maryland General Assembly](https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes) |
-| [`maryland-law/statute/`](maryland-law/statute) | Annotated Code of Maryland (all 36 articles, ~40,000 sections; one file per article) | [Maryland General Assembly](https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes) |
-| [`maryland-law/regs/`](maryland-law/regs) | Code of Maryland Regulations (COMAR), including Executive Orders (one file per title) | [Division of State Documents](https://regs.maryland.gov/) via [maryland-dsd/law-xml-codified](https://github.com/maryland-dsd/law-xml-codified) |
+| [`maryland-law/constitution/`](maryland-law/constitution) | Constitution of Maryland and Declaration of Rights | [Maryland General Assembly](https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes) |
+| [`maryland-law/statute/`](maryland-law/statute) | Annotated Code of Maryland (all 36 articles, ~40,000 sections) | [Maryland General Assembly](https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes) |
+| [`maryland-law/regs/`](maryland-law/regs) | Code of Maryland Regulations (COMAR), including Executive Orders | [Division of State Documents](https://regs.maryland.gov/) via [maryland-dsd/law-xml-codified](https://github.com/maryland-dsd/law-xml-codified) |
 
 Every section in the data is a Markdown `##` heading with its citation, followed by a `Source:` link
-to the official page for that section. Files are deliberately few and large (about 80 files, ~29 MB
-zipped) to fit skill-upload limits; `INDEX.md` files give the line where each title/article/chapter starts.
+to the official page for that section.
 
 > [!IMPORTANT]
 > **Disclaimer.** This project is for **research purposes only**. It is **not an official source of
@@ -24,9 +23,22 @@ zipped) to fit skill-upload limits; `INDEX.md` files give the line where each ti
 
 ## Using the skill
 
-Download `maryland-law.skill` from the [latest release](../../releases/latest) and upload/install it in
-an agent that supports Agent Skills (for example Claude: *Settings > Capabilities > Skills*), or copy
-the [`maryland-law/`](maryland-law) folder into your agent's skills directory (e.g. `~/.claude/skills/`).
+This skill is built for **CLI coding agents** that can read files and run shell commands (Claude Code,
+Codex CLI, Gemini CLI, etc.). It is ~4,300 Markdown files / ~134 MB, which is intentional: small
+per-title and per-chapter files are easy to grep and make citations reliable. That is too large for
+web-UI skill uploads (claude.ai caps skills at 30 MB uncompressed; Gemini caps the file count).
+
+Install it by putting the `maryland-law/` folder in your agent's skills directory, e.g. for Claude Code:
+
+```bash
+# from a release
+curl -L -o /tmp/maryland-law.skill https://github.com/Maryland-State-Innovation-Team/Maryland-Law-Skill/releases/latest/download/maryland-law.skill
+unzip -o /tmp/maryland-law.skill -d ~/.claude/skills/
+
+# or from a clone (keeps updating with git pull)
+git clone https://github.com/Maryland-State-Innovation-Team/Maryland-Law-Skill.git
+ln -s "$PWD/Maryland-Law-Skill/maryland-law" ~/.claude/skills/maryland-law
+```
 
 Agents are told how to use it in [`maryland-law/SKILL.md`](maryland-law/SKILL.md) and
 [`maryland-law/references/search-guide.md`](maryland-law/references/search-guide.md). You can also use
@@ -46,8 +58,8 @@ grep -i "child care" regs/INDEX.md
 | Step | Script |
 |---|---|
 | Enumerate every Code/Constitution article and section through the MGA site's JSON API (`/api/Laws/GetSections`), download each section's HTML (`/Laws/StatuteText`), cache the text fragment in `sources/mgaleg/` | [`tools/fetch_statutes.py`](tools/fetch_statutes.py) |
-| Convert cached HTML to Markdown (one file per article; nesting kept as indentation; quotes/dashes normalized) | [`tools/build_statutes.py`](tools/build_statutes.py) |
-| Shallow-clone `maryland-dsd/law-xml-codified` into `sources/` and convert COMAR XML to Markdown (one file per COMAR title, plus `regs/INDEX.md` with the line of every chapter) | [`tools/build_regs.py`](tools/build_regs.py) |
+| Convert cached HTML to Markdown (one file per title; nesting kept as indentation; quotes/dashes normalized) | [`tools/build_statutes.py`](tools/build_statutes.py) |
+| Shallow-clone `maryland-dsd/law-xml-codified` into `sources/` and convert COMAR XML to Markdown (one file per chapter, plus `regs/INDEX.md`) | [`tools/build_regs.py`](tools/build_regs.py) |
 | Run everything and write `maryland-law/SOURCES.md` | [`tools/refresh.py`](tools/refresh.py) |
 | Validate the skill against the spec and zip it into `dist/maryland-law.skill` | [`tools/package_skill.py`](tools/package_skill.py) |
 

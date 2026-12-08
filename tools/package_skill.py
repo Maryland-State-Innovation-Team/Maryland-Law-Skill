@@ -2,7 +2,9 @@
 """Validate the skill folder and zip it into dist/maryland-law.skill.
 
 A .skill file is a zip whose single top-level folder is the skill directory
-(maryland-law/SKILL.md, maryland-law/scripts/..., ...).
+(maryland-law/SKILL.md, maryland-law/scripts/..., ...). It is intended for CLI agents
+(unzip into e.g. ~/.claude/skills/); at ~4,300 files / ~134 MB uncompressed it exceeds the
+upload limits of web UIs such as claude.ai (30 MB uncompressed) and Gemini (file count).
 
   python tools/package_skill.py [--version 2026.12.08] [--out dist/maryland-law.skill]
 """
@@ -18,8 +20,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SKILL = ROOT / "maryland-law"
 EXCLUDE_DIRS = {"__pycache__", ".pytest_cache"}
-MAX_BYTES = 30 * 1000 * 1000  # claude.ai: "Maximum size is 30 MB" (treat MB conservatively as 10^6)
-MAX_FILES = 200               # Gemini rejects "too many files"; exact limit unknown
 
 
 def parse_frontmatter(text: str) -> dict:
@@ -94,13 +94,6 @@ def main() -> int:
         return 1
     n, size = package(Path(a.out))
     print(f"wrote {a.out}: {n} files, {size / 1e6:.1f} MB")
-    if size > MAX_BYTES:
-        print(f"ERROR: {size / 1e6:.1f} MB exceeds the {MAX_BYTES / 1e6:.0f} MB upload limit of claude.ai; "
-              "consider splitting statutes and COMAR into two skills.", file=sys.stderr)
-        return 2
-    if n > MAX_FILES:
-        print(f"ERROR: {n} files exceeds the {MAX_FILES}-file budget.", file=sys.stderr)
-        return 2
     return 0
 
 

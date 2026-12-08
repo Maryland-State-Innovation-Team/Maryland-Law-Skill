@@ -9,15 +9,15 @@ or COMAR title to look in.
 |---|---|---|
 | A right, duty, prohibition, crime, penalty, tax rate, deadline, eligibility rule set by law | `statute/` | `regs/` for agency details |
 | How an agency implements a program: forms, fees, procedures, standards, inspections, licensing details, ratios, temperatures | `regs/` (grep `regs/INDEX.md`) | the statute cited in the chapter's `Authority:` line |
-| Structure of government, elections, courts, home rule, fundamental rights | `constitution/` | `statute/state-government.md`, `election-law.md`, `local-government.md`, `courts-and-judicial-proceedings.md` |
-| Governor's executive orders | `regs/01-executive-department.md`, chapters `# COMAR 01.01.YYYY - Executive Orders YYYY` | |
+| Structure of government, elections, courts, home rule, fundamental rights | `constitution/` | `statute/state-government/`, `election-law/`, `local-government/`, `courts-and-judicial-proceedings/` |
+| Governor's executive orders | `regs/01-executive-department/01.01-executive-orders/` (one file per year) | |
 
 COMAR chapters begin with `Authority:` naming the statute they implement - follow it to the statute,
-and conversely search `regs/` for a statute number (e.g. `grep -n "8-203" regs/*.md`) to find implementing rules.
+and conversely search `regs/` for a statute number (e.g. `grep -rln "8-203" regs/`) to find implementing rules.
 
 ## 2. Topic map: everyday words -> Code article (folder) and COMAR title
 
-| Topic | Code article (`statute/<name>.md`) | COMAR title (`regs/...`) |
+| Topic | Code article (`statute/...`) | COMAR title (`regs/...`) |
 |---|---|---|
 | Landlord/tenant, security deposits, eviction, leases, rent, HOAs, condos, deeds, foreclosure | `real-property` (Title 8 landlord-tenant; 8A mobile homes; 11 condos; 11B HOAs; 7 foreclosure; 14 misc.) | 05 Housing & Community Dev. |
 | Wages, minimum wage, overtime, sick leave, unemployment, workers' comp, workplace safety | `labor-and-employment` (Title 3 wages/leave; 8 unemployment; 9 workers' comp; 5 MOSH) | 09 Labor (09.12 labor & industry; 09.32 UI) |
@@ -67,16 +67,16 @@ and conversely search `regs/` for a statute number (e.g. `grep -n "8-203" regs/*
   "deadline" -> `within N days` / `not later than`.
 - **Search phrases, not sentences.** `mdlaw.py search` ranks by rare words and adjacent-word phrases;
   remove filler words. Two to four distinctive terms beat a full question.
-- **Narrow early**: `--scope statute` or `--in real-property` (matches a file path, a section heading, or
-  its chapter/title heading: `--in regs/26-`, `--in 10.15.03`, `--in "Title 8"`). Regulations are numerous and repetitive; scoping to `statute` first usually finds
+- **Narrow early**: `--scope statute` or `--in real-property` (any path fragment works: `--in regs/26-`,
+  `--in 10.15.03`). Regulations are numerous and repetitive; scoping to `statute` first usually finds
   the controlling rule faster.
-- **Grep for exact numbers and phrases**: `grep -n "45 days" statute/real-property.md`,
-  `grep -n -i "per se" statute/transportation.md`. Numbers in the text are written as digits
+- **Grep for exact numbers and phrases**: `grep -rn "45 days" statute/real-property/`,
+  `grep -rn -i "per se" statute/transportation/title-21.md`. Numbers in the text are written as digits
   ("45 days", "$5,000", "0.08") except some older text ("three years").
 - **Grep the COMAR index** (`regs/INDEX.md`) for agency programs: it holds every chapter heading,
   e.g. `grep -i "food service\|swimming pool" regs/INDEX.md`.
 - **Use definitions sections.** Most subtitles start with `In this subtitle the following words have the
-  meanings indicated.` Grep for a quoted defined term: `grep -n '"Security deposit" means' statute/*.md`.
+  meanings indicated.` Grep for a quoted defined term: `grep -rn '"Security deposit" means' statute/`.
 - **Outline unfamiliar territory**: `mdlaw.py toc real-property 8` shows the first line of every section.
 - **Follow cross-references** ("as defined in § 9-101 of the State Government Article") with
   `mdlaw.py get "State Government § 9-101"`.
