@@ -149,6 +149,22 @@ class TestPinpoints(unittest.TestCase):
         self.assertIn("### Version: § 2-1601 // EFFECTIVE JULY 1, 2030 //", body)
 
 
+class TestPending(unittest.TestCase):
+    def test_pending_parse(self):
+        import tempfile
+        old_data, old_cache = mdlaw.DATA, mdlaw._PENDING
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "regs").mkdir()
+            (Path(d) / "regs" / "PENDING.md").write_text("x\n```\n30.08.01 53:24 2026-12-21\n```\n", encoding="utf-8")
+            mdlaw.DATA, mdlaw._PENDING = Path(d), None
+            try:
+                self.assertEqual(mdlaw.pending_for("COMAR 30.08.01.01 - Purpose."), ["Md. R. 53:24 (effective 2026-12-21)"])
+                self.assertEqual(mdlaw.pending_for("COMAR 10.15.03.06"), [])
+                self.assertIn("NOT reflected", mdlaw.pending_warning("# COMAR 30.08.01 - General"))
+            finally:
+                mdlaw.DATA, mdlaw._PENDING = old_data, old_cache
+
+
 class TestPackager(unittest.TestCase):
     def test_skill_valid(self):
         self.assertEqual(package_skill.validate(ROOT / "maryland-law"), [])

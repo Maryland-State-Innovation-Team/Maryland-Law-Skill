@@ -98,6 +98,9 @@ the regulations in one chapter with line numbers.
 - Statute sections have no catchlines here; COMAR attachments/forms and images are linked, not included.
 - No agency guidance, manuals, forms, or policies (e.g. how many job contacts UI requires each week):
   if the text doesn't say, stop searching and refer the user to the agency.
+- COMAR is the codified text as of the date in `SOURCES.md`. Register amendments effective after that
+  date are listed by chapter in `regs/PENDING.md`; `mdlaw.py` prints a WARNING for affected chapters. If
+  you read COMAR with grep instead, check `grep "^10.15.03 " regs/PENDING.md` and tell the user.
 - COMAR can lag behind statutes - when a regulation conflicts with a newer statute, the statute controls;
   say so and compare the regulation's `History:` dates.
 
