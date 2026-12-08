@@ -1,6 +1,6 @@
 # Maryland Constitution - Article XI-D - Port Development
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11d`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11d`). Unofficial copy for research only; not legal advice.
 
 ## Md. Const., Art. XI-D, § 1
 

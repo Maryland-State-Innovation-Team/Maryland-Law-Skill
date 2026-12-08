@@ -206,7 +206,7 @@ def render_chapter(root: ET.Element, cite: str, title_label: str, subtitle_label
     lines = [f"# COMAR {cite} - {heading}", "",
              f"{title_label} > {subtitle_label} > Chapter {num_of(root)}", "",
              f"Source: Maryland Division of State Documents, <{URL.format(cite)}> "
-             f"(data: github.com/maryland-dsd/law-xml-codified, retrieved {retrieved}). "
+             "(data: github.com/maryland-dsd/law-xml-codified). "
              "Unofficial copy for research only; not legal advice.", ""]
     pre = []
     for c in root:
@@ -288,11 +288,11 @@ def main() -> int:
     out_root.mkdir(parents=True)
 
     index = ["# COMAR (Code of Maryland Regulations) - chapter index", "",
-             f"Built {retrieved} from github.com/maryland-dsd/law-xml-codified (commit {commit}). "
+             "Built from github.com/maryland-dsd/law-xml-codified (see ../SOURCES.md for the commit and date). "
              "Human-readable official site: https://regs.maryland.gov/. One line per chapter: "
              "`citation | title > subtitle > chapter heading | file`. Grep this file (case-insensitive) "
              "to find the right chapter, then open the file.", ""]
-    n_ch = n_reg = 0
+    n_ch = n_reg = n_empty = 0
     top = comar / "index.xml"
     for tpath in includes(load(top), top):
         troot = load(tpath)
@@ -310,15 +310,27 @@ def main() -> int:
                 cnum, chead = num_of(croot), heading_of(croot) or (f"Executive Orders {num_of(croot)}" if shead == "EXECUTIVE ORDERS" else "")
                 cite = f"{tnum}.{snum}.{cnum}"
                 md = render_chapter(croot, cite, f"Title {tnum} {thead}", f"Subtitle {snum} {shead}", retrieved)
-                fpath = sdir / f"{cite}-{short_slug(chead)}.md"
+                n_here = md.count("\n## COMAR ")
+                if n_here == 0:
+                    # vacant/repealed placeholder: list it, but don't spend a file on it
+                    reason = child(croot, "reason")
+                    status = clean(inline_text(reason)) if reason is not None else "no regulations"
+                    index.append(f"- {cite} | {thead} > {shead} > {chead or 'Chapter ' + cnum} | ({status}; no file)")
+                    n_empty += 1
+                    continue
+                fpath = sdir / f"{re.sub(r'[^0-9A-Za-z.]+', '-', cite)}-{short_slug(chead)}.md"
                 fpath.write_text(md, encoding="utf-8")
                 n_ch += 1
-                n_reg += md.count("\n## COMAR ")
+                n_reg += n_here
                 rel = fpath.relative_to(out_root).as_posix()
                 index.append(f"- {cite} | {thead} > {shead} > {chead} | `{rel}`")
         index.append("")
     (out_root / "INDEX.md").write_text("\n".join(index), encoding="utf-8")
-    print(f"built {n_ch} COMAR chapters, {n_reg} regulations")
+    (ROOT / "sources" / "regs_commit.txt").write_text(commit, encoding="utf-8")
+    for d in sorted(out_root.glob("*/*"), reverse=True):  # drop dirs left empty
+        if d.is_dir() and not any(d.iterdir()):
+            d.rmdir()
+    print(f"built {n_ch} COMAR chapters, {n_reg} regulations ({n_empty} empty/repealed chapters indexed only)")
     return 0
 
 

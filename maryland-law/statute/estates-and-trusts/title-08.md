@@ -1,6 +1,6 @@
 # Md. Code, Estates and Trusts - Title 8
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `get`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `get`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Estates and Trusts § 8-101
 

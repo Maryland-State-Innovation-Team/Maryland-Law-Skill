@@ -1,6 +1,6 @@
 # Maryland Constitution - article index
 
-Retrieved from mgaleg.maryland.gov on 2026-12-08. One file per article. Cite the Declaration of Rights as `Md. Const., Decl. of Rts. art. 24` and other articles as `Md. Const. art. IV, § 1`.
+Source: mgaleg.maryland.gov (see ../SOURCES.md for the retrieval date). One file per article. Cite the Declaration of Rights as `Md. Const., Decl. of Rts. art. 24` and other articles as `Md. Const. art. IV, § 1`.
 
 | File | Article | MGA code | Sections |
 |---|---|---|---|

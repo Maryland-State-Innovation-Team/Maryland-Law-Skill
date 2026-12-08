@@ -1,0 +1,95 @@
+name: Refresh Maryland law data
+
+on:
+  schedule:
+    - cron: "17 7 1 * *" # 07:17 UTC on the 1st of every month
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Publish a release even if one already exists this month or nothing changed"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+      FORCE: ${{ inputs.force || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt pytest
+
+      - name: Monthly guard (at most one release per calendar month)
+        id: guard
+        run: |
+          month="$(date -u +%Y.%m)"
+          latest="$(gh release list --limit 1 --json tagName --jq '.[0].tagName' 2>/dev/null || true)"
+          echo "latest release: ${latest:-none}"
+          if [[ "$latest" == "v${month}."* && "$FORCE" != "true" ]]; then
+            echo "A release already exists for ${month}; skipping."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Download sources and rebuild Markdown
+        if: steps.guard.outputs.skip != 'true'
+        run: python tools/refresh.py --workers 5
+
+      - name: Unit tests
+        if: steps.guard.outputs.skip != 'true'
+        run: python -m pytest -q tests/
+
+      - name: Detect changes to the law text
+        if: steps.guard.outputs.skip != 'true'
+        id: diff
+        run: |
+          git add -A maryland-law
+          # SOURCES.md and SKILL.md always change (dates); only count the law text itself.
+          if git diff --cached --quiet -- maryland-law/constitution maryland-law/statute maryland-law/regs; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes to the law text."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git diff --cached --stat -- maryland-law/constitution maryland-law/statute maryland-law/regs | tail -1
+          fi
+
+      - name: Package, commit, and release
+        if: steps.guard.outputs.skip != 'true' && (steps.diff.outputs.changed == 'true' || env.FORCE == 'true')
+        run: |
+          version="$(date -u +%Y.%m.%d)"
+          python tools/package_skill.py --version "$version" --out "dist/maryland-law.skill"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A maryland-law
+          git commit -m "Data refresh ${version}" || echo "nothing to commit"
+          git push
+          stats="$(git show --stat --format= HEAD -- maryland-law | tail -1)"
+          cat > notes.md <<EOF
+          Automated monthly refresh of Maryland law text (data version ${version}).
+
+          Changes: ${stats}
+
+          Sources: Maryland General Assembly (Constitution, Annotated Code) and Maryland Division of State
+          Documents (COMAR, via maryland-dsd/law-xml-codified). See maryland-law/SOURCES.md.
+
+          **For research purposes only. Not an official source of Maryland law and not legal advice. Does not
+          account for case law or judicial interpretation.**
+          EOF
+          gh release create "v${version}" dist/maryland-law.skill \
+            --title "Maryland Law skill ${version}" --notes-file notes.md --latest

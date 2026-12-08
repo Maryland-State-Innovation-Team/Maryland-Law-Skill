@@ -1,6 +1,6 @@
 # Md. Code, General Provisions - Title 4
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `ggp`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `ggp`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, General Provisions § 4-101
 

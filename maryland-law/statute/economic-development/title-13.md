@@ -1,6 +1,6 @@
 # Md. Code, Economic Development - Title 13
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gec`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gec`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Economic Development § 13-101
 

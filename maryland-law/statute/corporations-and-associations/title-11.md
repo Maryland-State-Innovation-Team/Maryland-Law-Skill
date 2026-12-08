@@ -1,6 +1,6 @@
 # Md. Code, Corporations and Associations - Title 11
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gca`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gca`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Corporations and Associations § 11-101
 

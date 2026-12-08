@@ -1,6 +1,6 @@
 # Maryland Constitution - Article XIX - Video Lottery Terminals
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c19`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c19`). Unofficial copy for research only; not legal advice.
 
 ## Md. Const., Art. XIX, § 1
 

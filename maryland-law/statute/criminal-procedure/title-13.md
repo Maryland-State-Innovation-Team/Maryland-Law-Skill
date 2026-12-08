@@ -1,6 +1,6 @@
 # Md. Code, Criminal Procedure - Title 13
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gcp`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gcp`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Criminal Procedure § 13-101
 

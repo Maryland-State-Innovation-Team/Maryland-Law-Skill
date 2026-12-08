@@ -1,6 +1,6 @@
 # Md. Code, Business Occupations and Professions - Title 10
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gbo`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gbo`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Business Occupations and Professions § 10-101
 

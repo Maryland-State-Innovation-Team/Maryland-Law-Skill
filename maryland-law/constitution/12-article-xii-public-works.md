@@ -1,6 +1,6 @@
 # Maryland Constitution - Article XII - Public Works
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c12`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c12`). Unofficial copy for research only; not legal advice.
 
 ## Md. Const., Art. XII, § 1
 

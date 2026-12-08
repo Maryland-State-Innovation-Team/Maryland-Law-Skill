@@ -1,6 +1,6 @@
 # Maryland Constitution - Article XI-E - Municipal Corporations
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11e`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11e`). Unofficial copy for research only; not legal advice.
 
 ## Md. Const., Art. XI-E, § 1
 

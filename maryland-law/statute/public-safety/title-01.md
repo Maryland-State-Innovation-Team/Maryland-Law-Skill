@@ -1,6 +1,6 @@
 # Md. Code, Public Safety - Title 1
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gps`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gps`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Public Safety § 1-101
 

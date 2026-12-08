@@ -1,6 +1,6 @@
 # Maryland Constitution - Article XI-C - Off-Street Parking
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11c`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11c`). Unofficial copy for research only; not legal advice.
 
 ## Md. Const., Art. XI-C, § 1
 

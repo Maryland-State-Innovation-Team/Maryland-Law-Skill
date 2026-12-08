@@ -1,6 +1,6 @@
 # Md. Code, Real Property - Title 1
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `grp`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `grp`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Real Property § 1-101
 

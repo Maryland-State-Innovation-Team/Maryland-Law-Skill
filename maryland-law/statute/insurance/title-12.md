@@ -1,6 +1,6 @@
 # Md. Code, Insurance - Title 12
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gin`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gin`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Insurance § 12-101
 

@@ -1,6 +1,6 @@
 # Md. Code, Labor and Employment - Title 10
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gle`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gle`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Labor and Employment § 10-101
 

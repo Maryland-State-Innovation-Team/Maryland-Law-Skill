@@ -1,6 +1,6 @@
 # Md. Code, Financial Institutions - Title 10
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gfi`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gfi`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Financial Institutions § 10-101
 

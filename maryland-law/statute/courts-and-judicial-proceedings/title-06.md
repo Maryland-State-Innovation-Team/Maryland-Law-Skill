@@ -1,6 +1,6 @@
 # Md. Code, Courts and Judicial Proceedings - Title 6
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gcj`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gcj`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Courts and Judicial Proceedings § 6-101
 

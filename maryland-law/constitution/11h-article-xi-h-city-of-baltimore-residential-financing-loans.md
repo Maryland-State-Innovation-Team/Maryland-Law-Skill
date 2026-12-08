@@ -1,6 +1,6 @@
 # Maryland Constitution - Article XI-H - City of Baltimore - Residential Financing Loans.
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11h`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11h`). Unofficial copy for research only; not legal advice.
 
 ## Md. Const., Art. XI-H, § 1
 

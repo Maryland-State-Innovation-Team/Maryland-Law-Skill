@@ -1,0 +1,114 @@
+# Search guide for Maryland law
+
+Read this when a question is not answered by the first search, or when you are unsure which article
+or COMAR title to look in.
+
+## 1. Where does the answer live?
+
+| If the question is about... | Look first in | Then |
+|---|---|---|
+| A right, duty, prohibition, crime, penalty, tax rate, deadline, eligibility rule set by law | `statute/` | `regs/` for agency details |
+| How an agency implements a program: forms, fees, procedures, standards, inspections, licensing details, ratios, temperatures | `regs/` (grep `regs/INDEX.md`) | the statute cited in the chapter's `Authority:` line |
+| Structure of government, elections, courts, home rule, fundamental rights | `constitution/` | `statute/state-government/`, `election-law/`, `local-government/`, `courts-and-judicial-proceedings/` |
+| Governor's executive orders | `regs/01-executive-department/01.01-executive-orders/` (one file per year) | |
+
+COMAR chapters begin with `Authority:` naming the statute they implement - follow it to the statute,
+and conversely search `regs/` for a statute number (e.g. `grep -rln "8-203" regs/`) to find implementing rules.
+
+## 2. Topic map: everyday words -> Code article (folder) and COMAR title
+
+| Topic | Code article (`statute/...`) | COMAR title (`regs/...`) |
+|---|---|---|
+| Landlord/tenant, security deposits, eviction, leases, rent, HOAs, condos, deeds, foreclosure | `real-property` (Title 8 landlord-tenant; 8A mobile homes; 11 condos; 11B HOAs; 7 foreclosure; 14 misc.) | 05 Housing & Community Dev. |
+| Wages, minimum wage, overtime, sick leave, unemployment, workers' comp, workplace safety | `labor-and-employment` (Title 3 wages/leave; 8 unemployment; 9 workers' comp; 5 MOSH) | 09 Labor (09.12 labor & industry; 09.32 UI) |
+| Crimes, penalties, weapons offenses, drugs, theft, assault | `criminal-law` | 12 Public Safety & Corr. Services |
+| Arrest, bail, expungement, sentencing, victims' rights, criminal records | `criminal-procedure` | 12 |
+| Lawsuits, statutes of limitations, court jurisdiction, small claims, juries, wiretapping/recording, evidence | `courts-and-judicial-proceedings` (Title 5 limitations; 4 District Court; 10 evidence/wiretap; 3 juvenile & civil) | 28 Office of Admin. Hearings |
+| Marriage, divorce, custody, child support, adoption, domestic violence, child abuse reporting | `family-law` | 07 Human Services |
+| Wills, estates, probate, trusts, guardianship, powers of attorney | `estates-and-trusts` | |
+| Driving, licenses, DUI, traffic rules, vehicle registration, child car seats, phones while driving | `transportation` (Title 16 licenses; 21 rules of the road; 22 equipment; 13 titling) | 11 Transportation (MVA 11.11-11.23) |
+| Guns (permits, sales, registration), police, fire, building codes, emergency management | `public-safety` (Title 5 firearms; 12 building codes; 3 law enforcement) | 29 State Police; 09.12.51 building standards |
+| Health care, hospitals, Medicaid, mental health, vital records, public health, food safety, smoking | `health-general` | 10 Health (10.09 Medicaid; 10.15 food; 10.21-10.22 behavioral health) |
+| Licensed health professions (doctors, nurses, pharmacists, dentists...) | `health-occupations` | 10.10-10.68 boards |
+| Licensed trades/professions (contractors, real estate, cosmetology, accountants, electricians...) | `business-occupations-and-professions`, `business-regulation` (home improvement is Bus. Reg. Title 8) | 09 Labor boards |
+| Consumer protection, debt collection, credit, contracts, UCC, sales | `commercial-law` (Title 13 Consumer Protection Act; 14 collection; 12 credit) | 02 Attorney General |
+| Banks, mortgage lenders, money transmitters | `financial-institutions` | 09.03 Financial Regulation |
+| Insurance, health insurance mandates, claims | `insurance` | 31 Insurance Administration |
+| Schools, teachers, compulsory attendance, higher education, school discipline | `education` | 13A State Board of Ed.; 13B Higher Ed. |
+| Child care centers, family child care | `education` (Title 9.5) | 13A.15-13A.18 |
+| Elections, voter registration, campaign finance, petitions | `election-law` | 33 State Board of Elections |
+| Environment: air, water, stormwater, wetlands, lead paint, waste, wells, septic | `environment` (Title 4 water/stormwater; 6 lead; 9 water supply/sewage; 2 air) | 26 Environment (26.16 lead; 26.17 water mgmt) |
+| Fishing, hunting, boating, forests, parks, Chesapeake Bay Critical Area | `natural-resources` (Title 8 waters/critical area) | 08 Natural Resources; 27 Critical Area Commission |
+| Farming, pesticides, animals, veterinarians, spay/neuter | `agriculture` | 15 Agriculture |
+| Alcohol, cannabis licensing | `alcoholic-beverages-and-cannabis` (cannabis: Title 36) | 14.17 Cannabis Admin.; 03.02 |
+| Cannabis possession (criminal/civil) | `criminal-law` (§ 5-601, 5-601.1) | |
+| Income tax, sales tax, estate/inheritance tax | `tax-general` (Title 10 income; 11 sales; 7 estate/inheritance) | 03 Comptroller |
+| Property tax, assessments, homestead credit, tax sales | `tax-property` | 18 Assessments & Taxation |
+| Public records (MPIA), open meetings, ethics, financial disclosure, notaries | `general-provisions` (Title 4 PIA; 3 Open Meetings; 5 Ethics); `state-government` (Title 18 notaries) | 19A Ethics; 14.02 Open Meetings Compliance Bd.; 01.02.08 notaries |
+| State agencies, administrative procedure (APA, contested cases), regulations, state employees | `state-government` (Title 10 APA), `state-personnel-and-pensions` | 17 Budget & Mgmt; 28 OAH |
+| State procurement, contracts, budgets, grants | `state-finance-and-procurement` (Titles 11-19 procurement) | 21 State Procurement Regulations |
+| Counties, municipalities, local taxes, zoning and planning | `local-government`, `land-use` | 34 Planning |
+| Utilities, electricity, gas, telecom, PSC | `public-utilities` | 20 Public Service Commission |
+| Housing programs, affordable housing | `housing-and-community-development` | 05 |
+| Social services, SNAP/TCA, child welfare, foster care | `human-services` | 07 Human Services |
+| Corporations, LLCs, nonprofits, partnerships | `corporations-and-associations` | 18 (SDAT charter filings) |
+| Prisons, parole, probation | `correctional-services` | 12 |
+| Economic development, tax credits for business | `economic-development` | 24 Commerce |
+| Veterans, aging | `state-government`, `human-services` | 35 Veterans; 32 Aging |
+| Lottery, gaming, sports wagering | `state-government` (Title 9), `alcoholic-beverages-and-cannabis` | 36 Lottery & Gaming |
+
+## 3. Search tactics that work
+
+- **Use statutory words, not everyday words.** "drunk driving" -> `under the influence of alcohol per se`;
+  "sue" -> `civil action`; "landlord keeps my deposit" -> `security deposit`; "fired" -> `discharge`;
+  "kids" -> `minor` / `child`; "car" -> `motor vehicle`; "cops" -> `law enforcement officer`; "gun" ->
+  `firearm` / `handgun`; "public records request" -> `custodian` `public record` `inspect`; "weed" ->
+  `cannabis` (older text: `marijuana`); "pot shop" -> `dispensary`; "drunk" -> `alcohol concentration`;
+  "deadline" -> `within N days` / `not later than`.
+- **Search phrases, not sentences.** `mdlaw.py search` ranks by rare words and adjacent-word phrases;
+  remove filler words. Two to four distinctive terms beat a full question.
+- **Narrow early**: `--scope statute` or `--in real-property` (any path fragment works: `--in regs/26-`,
+  `--in 10.15.03`). Regulations are numerous and repetitive; scoping to `statute` first usually finds
+  the controlling rule faster.
+- **Grep for exact numbers and phrases**: `grep -rn "45 days" statute/real-property/`,
+  `grep -rn -i "per se" statute/transportation/title-21.md`. Numbers in the text are written as digits
+  ("45 days", "$5,000", "0.08") except some older text ("three years").
+- **Grep the COMAR index** (`regs/INDEX.md`) for agency programs: it holds every chapter heading,
+  e.g. `grep -i "food service\|swimming pool" regs/INDEX.md`.
+- **Use definitions sections.** Most subtitles start with `In this subtitle the following words have the
+  meanings indicated.` Grep for a quoted defined term: `grep -rn '"Security deposit" means' statute/`.
+- **Outline unfamiliar territory**: `mdlaw.py toc real-property 8` shows the first line of every section.
+- **Follow cross-references** ("as defined in § 9-101 of the State Government Article") with
+  `mdlaw.py get "State Government § 9-101"`.
+
+## 4. Reading and answering pitfalls
+
+- Read the **entire section**, including exceptions ("Except as provided in subsection (c)..."),
+  applicability ("This section does not apply to..."), and effective/termination notes
+  (`IN EFFECT`, `// EFFECTIVE UNTIL ... //`, `NOT IN EFFECT`). If two versions of a section appear, say which
+  is in effect and when the other takes effect.
+- Check whether a **county or municipal** rule may also apply (e.g. Montgomery County and Baltimore City
+  have their own landlord-tenant and minimum wage laws). This data has state law only.
+- Statutes often authorize amounts that change by schedule (e.g. minimum wage, fees indexed to
+  inflation); quote the schedule and note the date context.
+- `EMERGENCY REGULATION` sections are temporary - report the expiration in the Emergency Action note.
+- A regulation's history line (`History: Effective date: ...`) shows when it last changed.
+- Do **not** present the text as the final word: courts interpret statutes, and later bills may have
+  changed them. Always attach the Source URL and the disclaimer.
+
+## 5. Answer template
+
+```
+**Short answer:** <one or two sentences>
+
+**What the law says:**
+- Md. Code Ann., Real Prop. § 8-203(e)(1): "<quoted operative language>"
+  Source: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-203&enactments=false
+- COMAR 05.xx.xx.xx ...  Source: https://regs.maryland.gov/us/md/exec/comar/...
+
+**Notes / limits:** <exceptions, local laws, effective dates>
+
+_This is research based on an unofficial copy of Maryland law (data version YYYY.MM.DD), not legal
+advice. It does not account for case law or judicial interpretation. Verify at the source links and
+consult a Maryland attorney or the responsible agency for your situation._
+```

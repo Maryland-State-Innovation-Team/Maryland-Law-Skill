@@ -1,6 +1,6 @@
 # Maryland Constitution - Declaration of Rights
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c0`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c0`). Unofficial copy for research only; not legal advice.
 
 ## Md. Const., Declaration of Rights, Art. 1
 

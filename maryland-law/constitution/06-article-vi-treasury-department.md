@@ -1,6 +1,6 @@
 # Maryland Constitution - Article VI - Treasury Department
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c6`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c6`). Unofficial copy for research only; not legal advice.
 
 ## Md. Const., Art. VI, § 1
 

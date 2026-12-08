@@ -40,6 +40,14 @@ ABBREV = {
     "gtr": "Transp.",
 }
 
+# Two-letter forms used by Maryland courts and agencies ("CR § 3-202").
+SHORT = {"gag": "AG", "gab": "AB", "gbo": "BOP", "gbr": "BR", "gcl": "CL", "gca": "CA", "gcs": "CS",
+         "gcj": "CJ", "gcr": "CR", "gcp": "CP", "gec": "EC", "ged": "ED", "gel": "EL", "gen": "EN",
+         "get": "ET", "gfl": "FL", "gfi": "FI", "ggp": "GP", "ghg": "HG", "gho": "HO", "ghs": "HS",
+         "ghu": "HU", "gin": "IN", "gle": "LE", "glu": "LU", "glg": "LG", "gnr": "NR", "gps": "PS",
+         "gpu": "PUA", "grp": "RP", "gsf": "SFP", "gsg": "SG", "gsp": "SPP", "gtg": "TG", "gtp": "TP",
+         "gtr": "TR"}
+
 _NAV = re.compile(r'<div class="row"><div class="btn-group".*?</div></div>', re.S)
 _TITLE = re.compile(r'<div style="text-align: center;">.*?</div>', re.S)
 _SECNUM = re.compile(r"^§\s*(?:Article\s+)?([0-9A-Za-z.\-]+)\.?\s*(.*)$")
@@ -168,7 +176,7 @@ def main() -> int:
             path = SKILL / "constitution" / f"{stem}.md"
             head = (f"# Maryland Constitution - {title}\n\n"
                     f"Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `{code}`). "
-                    f"Retrieved {today}. Unofficial copy for research only; not legal advice.\n\n")
+                    "Unofficial copy for research only; not legal advice.\n\n")
             path.write_text(head + "".join(rendered.get("all", [])), encoding="utf-8")
             const_index.append((code, title, path.name, len(secs)))
         else:
@@ -179,7 +187,7 @@ def main() -> int:
                 path = adir / f"title-{t.zfill(2) if t.isdigit() else t.zfill(3)}.md".lower()
                 head = (f"# Md. Code, {label} - Title {t}\n\n"
                         f"Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `{code}`). "
-                        f"Retrieved {today}. Unofficial copy for research only; not legal advice.\n\n")
+                        "Unofficial copy for research only; not legal advice.\n\n")
                 path.write_text(head + "".join(rendered[t]), encoding="utf-8")
             statute_index.append((code, label, adir.name, len(secs), titles))
 
@@ -190,16 +198,16 @@ def main() -> int:
 
 def write_indexes(statute_index, const_index, today):
     lines = ["# Annotated Code of Maryland - article index", "",
-             f"Retrieved from mgaleg.maryland.gov on {today}. Each article folder holds one file per title "
+             "Source: mgaleg.maryland.gov (see ../SOURCES.md for the retrieval date). Each article folder holds one file per title "
              "(`title-03.md` = sections 3-xxx). Every section is a `## Md. Code, <Article> § <n>` heading "
              "followed by its source URL.", "",
-             "| Folder | Article | Cite as | MGA code | Sections | Titles |", "|---|---|---|---|---|---|"]
+             "| Folder | Article | Cite as | Short | MGA code | Sections | Titles |", "|---|---|---|---|---|---|---|"]
     for code, label, folder, n, titles in statute_index:
-        lines.append(f"| `{folder}/` | {label} | Md. Code, {ABBREV.get(code, label)} § ... | `{code}` | {n} | {', '.join(titles)} |")
+        lines.append(f"| `{folder}/` | {label} | Md. Code Ann., {ABBREV.get(code, label)} § ... | {SHORT.get(code, '')} | `{code}` | {n} | {', '.join(titles)} |")
     (SKILL / "statute" / "INDEX.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     lines = ["# Maryland Constitution - article index", "",
-             f"Retrieved from mgaleg.maryland.gov on {today}. One file per article. "
+             "Source: mgaleg.maryland.gov (see ../SOURCES.md for the retrieval date). One file per article. "
              "Cite the Declaration of Rights as `Md. Const., Decl. of Rts. art. 24` and other articles as "
              "`Md. Const. art. IV, § 1`.", "",
              "| File | Article | MGA code | Sections |", "|---|---|---|---|"]

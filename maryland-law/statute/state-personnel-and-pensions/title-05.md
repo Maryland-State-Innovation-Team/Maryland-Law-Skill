@@ -1,6 +1,6 @@
 # Md. Code, State Personnel and Pensions - Title 5
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gsp`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gsp`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, State Personnel and Pensions § 5-101
 

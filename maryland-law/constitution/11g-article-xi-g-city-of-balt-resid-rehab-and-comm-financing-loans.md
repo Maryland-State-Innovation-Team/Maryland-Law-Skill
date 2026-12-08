@@ -1,6 +1,6 @@
 # Maryland Constitution - Article XI-G - City of Balt. - Resid. Rehab. & Comm. Financing Loans
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11g`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11g`). Unofficial copy for research only; not legal advice.
 
 ## Md. Const., Art. XI-G, § 1
 

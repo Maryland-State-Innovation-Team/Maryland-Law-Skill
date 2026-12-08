@@ -1,6 +1,6 @@
 # Md. Code, Land Use - Title 1
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `glu`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `glu`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Land Use § 1-101
 

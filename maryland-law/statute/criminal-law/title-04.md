@@ -1,6 +1,6 @@
 # Md. Code, Criminal Law - Title 4
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gcr`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gcr`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Criminal Law § 4-101
 

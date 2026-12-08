@@ -1,6 +1,6 @@
 # Md. Code, Health Occupations - Title 17
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gho`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gho`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Health Occupations § 17-101
 

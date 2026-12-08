@@ -1,6 +1,6 @@
 # Md. Code, Correctional Services - Title 1
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gcs`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gcs`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Correctional Services § 1-101
 

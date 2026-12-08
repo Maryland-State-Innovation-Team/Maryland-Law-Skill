@@ -1,6 +1,6 @@
 # Md. Code, State Finance and Procurement - Title 6
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gsf`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `gsf`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, State Finance and Procurement § 6-101
 

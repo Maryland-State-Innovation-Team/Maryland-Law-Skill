@@ -1,6 +1,6 @@
 # Maryland Constitution - Article XI-F - Home Rule for Code Counties
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11f`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `c11f`). Unofficial copy for research only; not legal advice.
 
 ## Md. Const., Art. XI-F, § 1
 

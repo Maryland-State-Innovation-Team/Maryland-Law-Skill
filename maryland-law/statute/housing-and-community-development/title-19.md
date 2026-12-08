@@ -1,6 +1,6 @@
 # Md. Code, Housing and Community Development - Title 19
 
-Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `ghs`). Retrieved 2026-12-08. Unofficial copy for research only; not legal advice.
+Source: Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article code `ghs`). Unofficial copy for research only; not legal advice.
 
 ## Md. Code, Housing and Community Development § 19-101
 
