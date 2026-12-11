@@ -10,14 +10,19 @@ metadata:
 
 # Maryland Law (Constitution, Statutes, COMAR, AG Opinions)
 
-> **Disclaimer - always pass this on.** This is an unofficial copy of Maryland law, provided for research only.
-> It is **not legal advice** and **not an official source** of Maryland law. It contains only the text of
-> the law plus published Attorney General opinions. AG opinions are the Attorney General's legal advice: they are
-> **not binding** on courts and may be outdated by later statutes or decisions. It does **not** account for case
-> law, court decisions, or other judicial or agency interpretation, and it may be out of date (see `SOURCES.md` for the data version). Text can
-> change after each legislative session or Maryland Register issue. Before relying on anything, verify the
-> text at the official **Source** URL given with each section, and consult a licensed Maryland attorney
-> or the responsible agency for advice about a specific situation.
+> **Disclaimer - always pass this on.** For research purposes only. This is **not an official source** of Maryland law and **not legal advice**, and using it does not create an attorney-client relationship.
+>
+> It contains the text of the Maryland Constitution, statutes, and regulations (COMAR), plus published
+> Opinions of the Attorney General from 1993 onward. AG opinions are the Attorney General's legal advice: they are
+> persuasive but **not binding** on courts, and later legislation or court decisions may supersede them.
+>
+> It does **not** include case law, and courts may interpret the law differently than its text or the Attorney
+> General suggests. If case law is added from CourtListener, treat those cases as a starting point, not a complete
+> or verified review, and check that they are still good law.
+>
+> The text may be incomplete or out of date (see `SOURCES.md` for the data version) and may contain conversion or
+> OCR errors. Verify against the official source linked from each section, and consult a licensed Maryland
+> attorney or the responsible agency for advice about a specific situation.
 
 ## What is here
 
@@ -84,6 +89,16 @@ and read to the next `## ` line.
 in this data, so this is the quickest outline). `toc 26.11` lists COMAR chapters; `toc 10.15.03` lists
 the regulations in one chapter with line numbers.
 
+## Case law (optional: CourtListener MCP)
+
+This skill has no court decisions. If a **CourtListener** MCP server is connected (Free Law Project's free,
+non-profit case-law service), use it after finding the provision here to add Maryland appellate decisions
+interpreting it, and to verify any case citations. Free accounts are limited to **5 requests/minute, 50/hour,
+125/day** ([limits and membership](https://free.law/membership/)) - plan a few calls per question. Read
+`references/case-law.md` first: setup, rate limits, Maryland court IDs, query patterns, and caveats.
+If it is not connected, say that the answer does not account for case law and suggest CourtListener
+(<https://www.courtlistener.com/>) or a Maryland attorney.
+
 ## Attorney General opinions
 
 Use them to see how the Attorney General has **interpreted** a statute, regulation, or constitutional
@@ -120,7 +135,8 @@ provision - usually after you have found the provision itself.
 
 ## Limits to tell users about
 
-- No case law; courts may read the words differently than they appear. AG opinions are advisory only.
+- No case law in the skill; courts may read the words differently than they appear. AG opinions are
+  advisory only. Case law found through CourtListener is not a citator check (see `references/case-law.md`).
 - Not official and possibly stale; check `SOURCES.md` for the data version and the Source URL for current text.
 - No county/municipal codes, Baltimore City Charter, session laws (Chapters), bills, or federal law.
 - Statute sections have no catchlines here; COMAR attachments/forms and images are linked, not included.
@@ -132,4 +148,5 @@ provision - usually after you have found the provision itself.
 - COMAR can lag behind statutes - when a regulation conflicts with a newer statute, the statute controls;
   say so and compare the regulation's `History:` dates.
 
-More: `references/search-guide.md` (topic map, synonyms, search tactics, reading pitfalls, answer template).
+More: `references/search-guide.md` (topic map, synonyms, search tactics, reading pitfalls, answer template);
+`references/case-law.md` (using the CourtListener MCP for Maryland case law).

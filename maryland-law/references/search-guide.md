@@ -143,7 +143,8 @@ and conversely search `regs/` for a statute number (e.g. `grep -rln "8-203" regs
 
 **Notes / limits:** <exceptions, local laws, effective dates>
 
-_This is research based on an unofficial copy of Maryland law (data version YYYY.MM.DD), not legal
-advice. It does not account for case law or judicial interpretation. Verify at the source links and
-consult a Maryland attorney or the responsible agency for your situation._
+_This is research based on an unofficial copy of Maryland law and Attorney General opinions (data version
+YYYY.MM.DD), not legal advice. AG opinions are advisory, not binding. It does not include case law [or: case law
+cited above is from CourtListener and is not a complete review]. Verify at the source links and consult a
+Maryland attorney or the responsible agency for your situation._
 ```

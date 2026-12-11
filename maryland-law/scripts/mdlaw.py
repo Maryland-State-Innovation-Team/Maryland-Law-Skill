@@ -14,8 +14,9 @@
   mdlaw.py get "79 Op. Att'y Gen. 347"   # Attorney General opinions (1993-); also "79 OAG 347, 349"
   mdlaw.py cites "PS 3-104"          # AG opinions / COMAR chapters that cite a section
 
-RESEARCH USE ONLY. This is an unofficial copy of Maryland law; it is not legal advice and does
-not reflect case law or judicial interpretation. Verify against the Source URL printed with each hit.
+RESEARCH USE ONLY. This is an unofficial copy of Maryland law (plus Attorney General opinions from 1993
+onward, which are advisory, not binding); it is not legal advice and includes no case law. Verify against
+the Source URL printed with each hit.
 """
 from __future__ import annotations
 
@@ -622,7 +623,7 @@ def pending_warning(cite: str) -> str:
 
 def footer() -> str:
     return (f"(Data version {_version()}. Unofficial research copy - verify at the Source URL; not legal advice; "
-            "does not reflect case law.)")
+            "no case law included.)")
 
 
 def cmd_get(a):

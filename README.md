@@ -14,13 +14,19 @@ Every section in the data is a Markdown `##` heading with its citation, followed
 to the official page for that section.
 
 > [!IMPORTANT]
-> **Disclaimer.** This project is for **research purposes only**. It is **not an official source of
-> Maryland law** and **not legal advice**. It contains only the text of the constitution, statutes, and
-> regulations; it does **not** account for case law, court decisions, Attorney General opinions, or any
-> judicial or agency interpretation of the law. The text may be incomplete or out of date and may contain
-> conversion errors. Always verify against the official sources linked from each section, and consult a
-> licensed Maryland attorney or the responsible agency for advice about a specific situation. Use of this
-> project does not create an attorney-client relationship.
+> **Disclaimer.** For research purposes only. This is **not an official source** of Maryland law and **not legal advice**, and using it does not create an attorney-client relationship.
+>
+> It contains the text of the Maryland Constitution, statutes, and regulations (COMAR), plus published
+> Opinions of the Attorney General from 1993 onward. AG opinions are the Attorney General's legal advice: they are
+> persuasive but **not binding** on courts, and later legislation or court decisions may supersede them.
+>
+> It does **not** include case law, and courts may interpret the law differently than its text or the Attorney
+> General suggests. If case law is added from CourtListener, treat those cases as a starting point, not a complete
+> or verified review, and check that they are still good law.
+>
+> The text may be incomplete or out of date (see `maryland-law/SOURCES.md` for the data version) and may contain conversion or
+> OCR errors. Verify against the official source linked from each section, and consult a licensed Maryland
+> attorney or the responsible agency for advice about a specific situation.
 
 ## Using the skill
 
@@ -53,6 +59,16 @@ python scripts/mdlaw.py get "COMAR 10.15.03.09"
 python scripts/mdlaw.py toc "Labor and Employment" 3
 grep -i "child care" regs/INDEX.md
 ```
+
+### Case law (optional)
+
+The skill contains no court decisions. Agents that also have the free
+[CourtListener MCP](https://wiki.free.law/c/courtlistener/help/api/mcp/using-the-courtlistener-mcp-in-claude-chatgpt-and-other-ai-assistants)
+from the non-profit [Free Law Project](https://free.law/) connected are told how to use it to find Maryland
+appellate decisions interpreting a provision and to verify citations
+([`references/case-law.md`](maryland-law/references/case-law.md)). Free CourtListener accounts are limited to
+5 requests/minute, 50/hour and 125/day ([API docs](https://wiki.free.law/c/courtlistener/help/api/rest/v4/overview));
+see Free Law Project's [membership page](https://free.law/membership/) for higher limits.
 
 ## How the data is built
 
