@@ -59,6 +59,7 @@ def write_sources_md():
     n_stat = count("\n## Md. Code, ", "statute")
     n_const = count("\n## Md. Const., ", "constitution")
     n_regs = count("\n## COMAR ", "regs")
+    n_oag = count("\n## ", "oag_opinions")
     text = f"""# Data sources and version
 
 Data version: **{today.replace("-", ".")}**
@@ -68,6 +69,7 @@ Data version: **{today.replace("-", ".")}**
 | `constitution/` | Constitution of Maryland and Declaration of Rights | Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> (article codes `c0`-`c20`) | {today} | {n_const} sections |
 | `statute/` | Annotated Code of Maryland (all 36 articles) | Maryland General Assembly, <https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes> | {today} | {n_stat} sections |
 | `regs/` | Code of Maryland Regulations (COMAR), incl. Executive Orders (COMAR 01.01) | Maryland Division of State Documents, <https://regs.maryland.gov/> via <https://github.com/maryland-dsd/law-xml-codified/tree/current-cc-by-nc-sa> (commit `{commit_id}`) - **codified text as of {as_of}** | {today} | {n_regs} regulations |
+| `oag_opinions/` | Opinions of the Attorney General of Maryland, 1993-present (published and unpublished) | Office of the Attorney General, <https://oag.maryland.gov/resources-info/Pages/search-opinions.aspx> (text extracted from the official PDFs) | {today} | {n_oag} opinions |
 
 Every section in these folders carries its own `Source:` URL pointing to the official page.
 
@@ -91,7 +93,14 @@ after that date that are not reflected here: **{n_pending}** - see `regs/PENDING
 - The MGA HTML does not include title/subtitle names or section catchlines for statutes.
 - COMAR lags the Maryland Register by the time it takes DSD to publish codified text (see above).
 - COMAR tables are flattened to Markdown tables; images and PDF attachments are linked, not included.
-- No case law, Attorney General opinions, local (county/municipal) codes, or session laws.
+- AG opinions: text is machine-extracted from PDFs (some 1990s PDFs are scanned with OCR); footnotes are
+  inline as "[Footnote N]"; opinions before 1993 (bound volumes 1-77) are not included.
+- AG opinions: text is machine-extracted from the official PDFs (some 1990s PDFs are scans with OCR text);
+  footnotes appear inline as "[Footnote N]"; opinions before 1993 (bound volumes 1-77) are not included.
+  19 scanned attachments to 2008 opinions (correspondence, earlier advice letters) were OCR'd with tesseract
+  and appear as "### Attachment to ..." blocks; OCR text may contain errors.
+  Opinions are advisory, not binding, and may be outdated by later law.
+- No case law, local (county/municipal) codes, or session laws.
 """
     (ROOT / "maryland-law" / "SOURCES.md").write_text(text, encoding="utf-8")
     print(f"SOURCES.md: {n_const} const sections, {n_stat} statute sections, {n_regs} regulations")
@@ -109,6 +118,14 @@ def main() -> int:
     run(py, TOOLS / "build_statutes.py")
     run(py, TOOLS / "build_regs.py")
     run(py, TOOLS / "comar_pending.py")
+    if not a.no_fetch:
+        # polite and incremental: only new opinions; exit code 3 = rate limited (keep what we have)
+        rc = subprocess.run([py, str(TOOLS / "fetch_oag.py")]).returncode
+        if rc == 3:
+            print("WARNING: oag.maryland.gov rate-limited the download; new opinions will be picked up next run")
+        elif rc:
+            raise SystemExit(rc)
+    run(py, TOOLS / "build_oag.py")
     write_sources_md()
     return 0
 

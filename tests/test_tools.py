@@ -165,6 +165,26 @@ class TestPending(unittest.TestCase):
                 mdlaw.DATA, mdlaw._PENDING = old_data, old_cache
 
 
+class TestOAG(unittest.TestCase):
+    def test_citations(self):
+        import oag_common as oc
+        self.assertEqual(oc.citation_parts("110OAG003", "110OAG3"), (110, 3))
+        self.assertEqual(oc.citation_parts("78 OAG 008", "78oag003"), (78, 8))
+        self.assertIsNone(oc.citation_parts("96-023 Unpublished", "96-023"))
+        self.assertEqual(oc.unpublished_number("6-027 Unpublished", "96-027"), "96-027")
+
+    def test_small_caps(self):
+        import build_oag
+        self.assertEqual(build_oag.fix_small_caps("A UTHORITY T O I NITIATE W ELFARE"), "AUTHORITY TO INITIATE WELFARE")
+        self.assertEqual(build_oag.fix_small_caps("A COUNTY MAY ACT"), "A COUNTY MAY ACT")
+
+    def test_lookup_parsing(self):
+        m = mdlaw.OAG_CITE.search("110 Op. Att'y Gen. 3, 7 (2025)")
+        self.assertEqual(m.groups(), ("110", "3", "7"))
+        self.assertEqual(mdlaw.OAG_CITE.search("79 OAG 347").groups()[:2], ("79", "347"))
+        self.assertEqual(mdlaw.split_pinpoint("110 Op. Att'y Gen. 3 (2025)")[1], [])
+
+
 class TestPackager(unittest.TestCase):
     def test_skill_valid(self):
         self.assertEqual(package_skill.validate(ROOT / "maryland-law"), [])

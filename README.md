@@ -8,6 +8,7 @@ Maryland law, plus guidance and a small search/citation tool for finding, quotin
 | [`maryland-law/constitution/`](maryland-law/constitution) | Constitution of Maryland and Declaration of Rights | [Maryland General Assembly](https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes) |
 | [`maryland-law/statute/`](maryland-law/statute) | Annotated Code of Maryland (all 36 articles, ~40,000 sections) | [Maryland General Assembly](https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes) |
 | [`maryland-law/regs/`](maryland-law/regs) | Code of Maryland Regulations (COMAR), including Executive Orders | [Division of State Documents](https://regs.maryland.gov/) via [maryland-dsd/law-xml-codified](https://github.com/maryland-dsd/law-xml-codified/tree/current-cc-by-nc-sa) (branch `current-cc-by-nc-sa`) |
+| [`maryland-law/oag_opinions/`](maryland-law/oag_opinions) | Opinions of the Attorney General of Maryland, 1993-present (one file per year; advisory, not binding) | [Office of the Attorney General](https://oag.maryland.gov/resources-info/Pages/search-opinions.aspx) (text extracted from the official PDFs) |
 
 Every section in the data is a Markdown `##` heading with its citation, followed by a `Source:` link
 to the official page for that section.
@@ -60,6 +61,7 @@ grep -i "child care" regs/INDEX.md
 | Enumerate every Code/Constitution article and section through the MGA site's JSON API (`/api/Laws/GetSections`), download each section's HTML (`/Laws/StatuteText`), cache the text fragment in `sources/mgaleg/` | [`tools/fetch_statutes.py`](tools/fetch_statutes.py) |
 | Convert cached HTML to Markdown (one file per title; nesting kept as indentation; quotes/dashes normalized) | [`tools/build_statutes.py`](tools/build_statutes.py) |
 | Shallow-clone `maryland-dsd/law-xml-codified` into `sources/` and convert COMAR XML to Markdown (one file per chapter, plus `regs/INDEX.md`) | [`tools/build_regs.py`](tools/build_regs.py) |
+| Read the OAG's opinion catalog (the public SharePoint list behind its search page), download new opinion PDFs one at a time with a 20-second delay (stops at the first rate-limit response), and extract text with `pdftotext` into one file per year plus `oag_opinions/INDEX.md` | [`tools/fetch_oag.py`](tools/fetch_oag.py), [`tools/build_oag.py`](tools/build_oag.py) |
 | Run everything and write `maryland-law/SOURCES.md` | [`tools/refresh.py`](tools/refresh.py) |
 | Validate the skill against the spec and zip it into `dist/maryland-law.skill` | [`tools/package_skill.py`](tools/package_skill.py) |
 
@@ -79,7 +81,7 @@ Why these choices:
   output with those amendments applied, which is what regs.maryland.gov displays.
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt   # plus poppler-utils (pdftotext) for AG opinions
 python tools/refresh.py            # full refresh (network)
 python tools/refresh.py --no-fetch # rebuild Markdown from cached sources
 python tools/package_skill.py      # -> dist/maryland-law.skill
