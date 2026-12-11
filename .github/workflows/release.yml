@@ -39,12 +39,12 @@ jobs:
 
           Install for CLI agents: \`unzip maryland-law.skill -d ~/.claude/skills/\` (see README).
 
-          Sources: Maryland General Assembly (Constitution, Annotated Code) and Maryland Division of State
-          Documents (COMAR, via maryland-dsd/law-xml-codified; COMAR text CC BY-NC-SA 4.0). See
-          maryland-law/SOURCES.md.
+          Sources: Maryland General Assembly (Constitution, Annotated Code), Maryland Division of State
+          Documents (COMAR, via maryland-dsd/law-xml-codified; COMAR text CC BY-NC-SA 4.0), and the Office of
+          the Attorney General (Opinions of the Attorney General, 1993 onward). See maryland-law/SOURCES.md.
 
-          **For research purposes only. Not an official source of Maryland law and not legal advice. Does not
-          account for case law or judicial interpretation.**
+          **For research purposes only. Not an official source of Maryland law and not legal advice. AG opinions
+          are advisory, not binding. Does not include case law.**
           EOF
           gh release create "v${version}" dist/maryland-law.skill \
             --title "Maryland Law skill ${version}" --notes-file notes.md --latest

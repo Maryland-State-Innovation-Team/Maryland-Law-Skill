@@ -11,9 +11,12 @@
   mdlaw.py toc "TP 14-833" [--depth 2]   # outline of one long section's subsections
   mdlaw.py where statute/real-property/title-08.md:470   # grep hit -> "Md. Code, Real Property § 8-203(e)(4)"
   mdlaw.py defs "personal use amount" [--scope statute] [--in criminal-law]
+  mdlaw.py get "79 Op. Att'y Gen. 347"   # Attorney General opinions (1993-); also "79 OAG 347, 349"
+  mdlaw.py cites "PS 3-104"          # AG opinions / COMAR chapters that cite a section
 
-RESEARCH USE ONLY. This is an unofficial copy of Maryland law; it is not legal advice and does
-not reflect case law or judicial interpretation. Verify against the Source URL printed with each hit.
+RESEARCH USE ONLY. This is an unofficial copy of Maryland law (plus Attorney General opinions from 1993
+onward, which are advisory, not binding); it is not legal advice and includes no case law. Verify against
+the Source URL printed with each hit.
 """
 from __future__ import annotations
 
@@ -25,7 +28,7 @@ import sys
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent
-SCOPES = ("constitution", "statute", "regs")
+SCOPES = ("constitution", "statute", "regs", "oag_opinions")
 
 # MGA article code -> (folder, common abbreviations). Two-letter codes are those used by
 # Maryland courts (e.g. "CR § 3-202"); Bluebook forms are also accepted.
@@ -297,14 +300,21 @@ def cmd_search(a):
             k = sum(1 for _, rx in terms if rx.search(ll))
             if k > best_k:
                 best_i, best_k = i, k
-        pin = dict(line_paths(body)).get(best_i, []) if best_i else []
+        is_op = rel.startswith("oag_opinions")  # opinions: pinpoint by page, not subsection
+        pin = dict(line_paths(body)).get(best_i, []) if best_i and not is_op else []
         print(f"[{score:5.1f}] {sec.heading}")
         print(f"        {rel}:{first}-{last}   {source_of(body)}")
         if rel.startswith("regs"):
             print(f"        in: {sec.context}")
             if pending_for(sec.heading):
                 print(f"        WARNING: chapter amended by {'; '.join(pending_for(sec.heading))} - not reflected here")
-        if best_i:
+        if best_i and is_op:
+            pos = sec.start + sum(len(l) + 1 for l in lines[:best_i])
+            print(f"        best match: line {first + best_i} -> {op_where(text, sec.heading, pos + 1)}")
+            summ = re.search(r"^Summary: (.*)$", body, re.M)
+            if summ:
+                print(f"        summary: {summ.group(1)[:160]}")
+        elif best_i:
             print(f"        best match: line {first + best_i} -> {cite_of(sec.heading, pin)}")
         print(f"        {snippet(body, terms)}")
         print()
@@ -365,6 +375,8 @@ def split_pinpoint(cite: str):
     """'RP 8-203(e)(4)' -> ('RP 8-203', ['e','4']); 'COMAR 10.15.03.06B(7)' -> (..., ['B','7'])."""
     c = norm(cite).strip()
     pins = []
+    if OAG_CITE.search(c) or re.search(r"Op(?:inion)?\.?\s*No\.", c, re.I):  # trailing "(1994)" is a year
+        return re.sub(r"\s*\(\d{4}\)\s*$", "", c), []
     m = _PIN.search(c)
     if m and re.search(r"\d", c[:m.start()]):
         pins = re.findall(r"\(([^)]+)\)", m.group(1))
@@ -376,6 +388,68 @@ def split_pinpoint(cite: str):
     return c, pins
 
 
+OAG_CITE = re.compile(r"\b(\d{2,3})\s+(?:Md\.\s+)?(?:Op(?:s)?\.?\s*Att'?y\.?\s*Gen\.?|OAG)\s+(\d{1,4})"
+                      r"(?:\s*,\s*(\d{1,4}))?", re.I)
+_OAG_HEAD = re.compile(r"^## (\d+) Op\. Att'y Gen\. (\d+) \((\d{4})\)$", re.M)
+
+
+def lookup_opinion(vol: int, page: int, pin: int | None):
+    """Find the opinion in volume `vol` containing `page` (opinions are cited by first page)."""
+    year = vol + 1915  # Volume 1 = 1916
+    f = DATA / "oag_opinions" / f"{year}.md"
+    if not f.exists():
+        return None, None, (f"No file for volume {vol} ({year}). Opinions before 1993 (vols. 1-77) are not "
+                            "included; see oag_opinions/INDEX.md.")
+    text = f.read_text(encoding="utf-8")
+    starts = sorted((int(m.group(2)), m.group(0)) for m in _OAG_HEAD.finditer(text) if int(m.group(1)) == vol)
+    target = pin or page
+    cand = [h for p0, h in starts if p0 <= target]
+    if not cand:
+        return None, None, f"No opinion at {vol} Op. Att'y Gen. {page} in {f.name}"
+    return f, re.compile("^" + re.escape(cand[-1]) + "$", re.M), ""
+
+
+def attachment_at(text: str, pos: int):
+    """Label of the '### Attachment to ...' block containing `pos`, if any (within the same opinion)."""
+    head = None
+    for m in _OAG_HEAD.finditer(text, 0, pos):
+        head = m
+    start = head.start() if head else 0
+    att = None
+    for m in re.finditer(r"^### Attachment to .*?: (.*)$", text[start:pos], re.M):
+        att = m.group(1)
+    return att
+
+
+def op_where(text: str, heading: str, pos: int) -> str:
+    """Pinpoint text for a position inside an opinion: page, or attachment label."""
+    att = attachment_at(text, pos)
+    if att:
+        return f"{heading} (attachment: {att})"
+    return op_pin(heading, opinion_page_at(text, pos))
+
+
+def op_pin(heading: str, page) -> str:
+    """'110 Op. Att'y Gen. 3 (2025)' + 7 -> '110 Op. Att'y Gen. 3, 7 (2025)' (no pinpoint on the first page)."""
+    m = re.match(r"(\d+ Op\. Att'y Gen\. (\d+))( \(\d{4}\))", heading)
+    if not m or not page or int(page) == int(m.group(2)):
+        return heading
+    return f"{m.group(1)}, {page}{m.group(3)}"
+
+
+def opinion_page_at(text: str, pos: int) -> int | None:
+    """Page in effect at character offset `pos` of an opinions file ([*N] markers), never earlier than
+    the first page of the opinion containing `pos`."""
+    head = None
+    for m in _OAG_HEAD.finditer(text, 0, pos):
+        head = m
+    marks = [m for m in re.finditer(r"\[\*(\d+)\]", text[head.start() if head else 0:pos])]
+    if head is None:
+        return int(marks[-1].group(1)) if marks else None
+    first = int(head.group(2))
+    return max(first, int(marks[-1].group(1))) if marks else first
+
+
 def lookup(cite: str):
     """Resolve a citation to (file, heading regex, error message).
 
@@ -383,6 +457,16 @@ def lookup(cite: str):
     constitutional article.
     """
     c = norm(cite).strip()
+    un = re.search(r"\bOp(?:inion)?\.?\s*No\.?\s*(\d{2})-(\d{3})\b", c, re.I)
+    if un:
+        yy = int(un.group(1))
+        f = DATA / "oag_opinions" / f"{1900 + yy if yy > 50 else 2000 + yy}.md"
+        if not f.exists():
+            return None, None, f"No unpublished opinion {un.group(1)}-{un.group(2)} (see oag_opinions/INDEX.md)"
+        return f, re.compile(rf"^## Md\. Att'y Gen\. Op\. No\. {un.group(1)}-{un.group(2)} .*$", re.M), ""
+    op = OAG_CITE.search(c)
+    if op:
+        return lookup_opinion(int(op.group(1)), int(op.group(2)), int(op.group(3)) if op.group(3) else None)
     m = re.search(r"\b(\d{2}[A-Z]?)\.(\d{2})\.(\d{2,4})(?:\.(\d{2}(?:-\d)?))?\b", c, re.I)
     if m and ("comar" in c.lower() or re.fullmatch(r"\s*[\d.A-Z]+\s*", c, re.I)):
         t, s, ch, reg = m.groups()
@@ -539,7 +623,7 @@ def pending_warning(cite: str) -> str:
 
 def footer() -> str:
     return (f"(Data version {_version()}. Unofficial research copy - verify at the Source URL; not legal advice; "
-            "does not reflect case law.)")
+            "no case law included.)")
 
 
 def cmd_get(a):
@@ -550,6 +634,34 @@ def cmd_get(a):
     text = f.read_text(encoding="utf-8")
     rel = f.relative_to(DATA).as_posix()
     m = rx.search(text)
+    op = OAG_CITE.search(norm(cite))
+    if m and getattr(a, "conclusion", False):
+        out = extract(text, m)
+        paras = out.split("\n\n")
+        idx = [i for i, p_ in enumerate(paras)
+               if re.match(r"(?:\[\*\d+\]\s*)?(?:[IVX]+\.?\s+)?Conclusions?\b\.?(?:\s|$)", p_.strip())]
+        start = idx[-1] if idx else max(0, len(paras) - 4)
+        head = [p_ for p_ in paras[:4] if p_.startswith(("## ", "Source:", "Summary:", "Date:"))]
+        first = text.count("\n", 0, m.start()) + 1
+        print(f"# file: {rel}:{first}  ({'Conclusion section' if idx else 'last paragraphs (no Conclusion heading found)'})\n")
+        print("\n\n".join(head + paras[start:]).rstrip())
+        print("\n" + footer())
+        return
+    if m and op and op.group(3):
+        out = extract(text, m)
+        pin = int(op.group(3))
+        a_ = out.find(f"[*{pin}]")
+        if a_ == -1 and pin == int(op.group(2)):
+            a_ = 0
+        if a_ == -1:
+            sys.exit(f"Page {pin} not found in {out.splitlines()[0][3:]}.")
+        b_ = out.find(f"[*{pin + 1}]", a_)
+        head = [l for l in out.split("\n")[:8] if l.startswith(("## ", "Source:", "Summary:", "Date:"))]
+        first = text.count("\n", 0, m.start()) + 1
+        print(f"# file: {rel}:{first + out.count(chr(10), 0, a_)}  (page {pin} of {head[0][3:]})\n")
+        print("\n".join(head) + "\n\n" + out[a_: b_ if b_ != -1 else len(out)].rstrip())
+        print("\n" + footer())
+        return
     if not m:
         sys.exit(f"Not found in {rel}. It may be repealed, renumbered, or not yet in effect "
                  f"(for COMAR check regs/INDEX.md; for statutes try: grep -n '§ {cite.split()[-1]}' {rel}).")
@@ -597,6 +709,74 @@ def cmd_get(a):
     print("\n" + footer())
 
 
+def show_rel(f: Path) -> str:
+    try:
+        return f.relative_to(DATA).as_posix()
+    except ValueError:
+        return str(f)
+
+
+def cmd_cites(a):
+    """Opinions (and COMAR chapters) that cite a Code section or COMAR provision."""
+    cite, _ = split_pinpoint(a.citation)
+    m = re.search(r"(\d{2}[A-Z]?\.\d{2}\.\d{2,4}(?:\.\d{2})?)", cite)
+    if m and "comar" in cite.lower() or (m and re.fullmatch(r"[\d.A-Z]+", cite.strip())):
+        needle = re.compile(r"(?<![\d.])" + re.escape(m.group(1)) + r"(?![\d])")
+        near = None
+    else:
+        mm = re.match(r"^(.*?)[\s,§]*(?:§+|sec(?:tion)?\.?)?\s*(\d+[A-Z]?(?:\.\d+)?(?:-\d+[A-Z]?(?:\.\d+)?){1,2})\s*$", cite, re.I)
+        art = find_article(mm.group(1)) if mm else None
+        if not art:
+            sys.exit("Give a Code section with its article (e.g. 'RP 8-203') or a COMAR citation.")
+        needle = re.compile(r"(?<![\w.-])" + re.escape(mm.group(2)) + r"(?![\w-]|\.\d)", re.I)
+        names = [n for c, folder, ns in _article_names() if c == art[0] for n in ns if len(n) >= 2]
+        names += [art[1].replace("-", " ")]
+        near = re.compile(r"\b(" + "|".join(re.escape(n).replace(r"\ ", r"[\s-]+") for n in sorted(set(names), key=len, reverse=True)) + r")\b", re.I)
+    scopes = [a.scope] if a.scope else ["oag_opinions", "regs"]
+    n = 0
+    for sc in scopes:
+        for f in sorted((DATA / sc).rglob("*.md"), reverse=(sc == "oag_opinions")):
+            if f.name in ("INDEX.md", "PENDING.md"):
+                continue
+            text, low = _load(f)
+            if not needle.search(text):
+                continue
+            secs = split_sections(text)
+            starts = [x[1] for x in secs]
+            hits = {}
+            for mt in needle.finditer(text):
+                if near is not None:
+                    win = text[max(0, mt.start() - 160): mt.end() + 120]
+                    if not near.search(win):
+                        continue
+                i = bisect.bisect_right(starts, mt.start()) - 1
+                if i < 0:
+                    continue
+                hits.setdefault(i, mt.start())
+            for i, pos in hits.items():
+                h = secs[i][0]
+                where = h
+                if sc == "oag_opinions":
+                    pg = None
+                    mh = re.match(r"(\d+ Op\. Att'y Gen\. \d+)( \(\d{4}\))", h)
+                    where = op_where(text, h, pos)
+                    summ = re.search(r"^Summary: (.*)$", text[secs[i][1]:secs[i][2]], re.M)
+                else:
+                    summ = None
+                print(f"{where}   {show_rel(f)}:{text.count(chr(10), 0, pos) + 1}")
+                if summ:
+                    print(f"    {summ.group(1)[:200]}")
+                n += 1
+                if n >= a.n:
+                    print(f"[stopped after {a.n}; use -n or --scope]")
+                    print(footer())
+                    return
+    if not n:
+        print("No citing opinions/regulations found (older opinions may cite pre-1957 Code articles, "
+              "e.g. 'Article 27' for criminal law - try search).")
+    print(footer())
+
+
 def cmd_where(a):
     m = re.match(r"^(.*?):(\d+)(?::.*)?$", a.location.strip())
     if not m:
@@ -612,6 +792,13 @@ def cmd_where(a):
         sys.exit("That line is not inside a section (it may be a chapter/title header).")
     h, st, e, idx = hit
     body = text[st:e]
+    if "Att'y Gen." in h and h.startswith(tuple("0123456789")):
+        line_start = st + sum(len(l) + 1 for l in body.split("\n")[:idx])
+        print(f"Citation: {op_where(text, h, line_start + 400 if idx == 0 else line_start + 1)}")
+        print(f"Opinion:  {h}   ({show_rel(f)}:{text.count(chr(10), 0, st) + 1})")
+        print(f"Source:   {source_of(body)}")
+        print(f"Line:     {body.split(chr(10))[idx].strip()[:300]}")
+        return
     path = dict(line_paths(body)).get(idx, [])
     line = body.split("\n")[idx].strip()
     print(f"Citation: {cite_of(h, path)}")
@@ -756,6 +943,7 @@ def main(argv=None):
     g = sub.add_parser("get", help="print one section by citation")
     g.add_argument("citation")
     g.add_argument("--full", action="store_true", help="when getting a whole COMAR chapter/article, print it all")
+    g.add_argument("--conclusion", action="store_true", help="AG opinions: print the summary and the Conclusion section")
     g.set_defaults(fn=cmd_get)
     t = sub.add_parser("toc", help="outline of a Code article/title or COMAR title/subtitle")
     t.add_argument("target")
@@ -771,6 +959,11 @@ def main(argv=None):
     d.add_argument("--in", dest="within", help="restrict to paths containing this text")
     d.add_argument("-n", type=int, default=20)
     d.set_defaults(fn=cmd_defs)
+    c = sub.add_parser("cites", help="AG opinions (and COMAR chapters) citing a Code section or COMAR provision")
+    c.add_argument("citation")
+    c.add_argument("--scope", choices=("oag_opinions", "regs"))
+    c.add_argument("-n", type=int, default=25)
+    c.set_defaults(fn=cmd_cites)
     a = ap.parse_args(argv)
     a.fn(a)
 

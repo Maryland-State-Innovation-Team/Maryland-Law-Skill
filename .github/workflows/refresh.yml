@@ -31,7 +31,9 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install -r requirements.txt pytest
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends poppler-utils
+          pip install -r requirements.txt pytest
 
       - name: Download sources and rebuild Markdown
         run: python tools/refresh.py --workers 5
@@ -44,12 +46,12 @@ jobs:
         run: |
           git add -A maryland-law
           # SOURCES.md always changes (dates); only count the law text itself.
-          if git diff --cached --quiet -- maryland-law/constitution maryland-law/statute maryland-law/regs; then
+          if git diff --cached --quiet -- maryland-law/constitution maryland-law/statute maryland-law/regs maryland-law/oag_opinions; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No changes to the law text."
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
-            git diff --cached --stat -- maryland-law/constitution maryland-law/statute maryland-law/regs | tail -1
+            git diff --cached --stat -- maryland-law/constitution maryland-law/statute maryland-law/regs maryland-law/oag_opinions | tail -1
           fi
 
       - name: Open or update the data-refresh pull request
@@ -65,7 +67,7 @@ jobs:
           git commit -m "Data refresh ${version}"
           git push --force origin "$BRANCH"
 
-          stats="$(git diff --stat origin/${{ github.event.repository.default_branch }}...HEAD -- maryland-law/constitution maryland-law/statute maryland-law/regs | tail -1)"
+          stats="$(git diff --stat origin/${{ github.event.repository.default_branch }}...HEAD -- maryland-law/constitution maryland-law/statute maryland-law/regs maryland-law/oag_opinions | tail -1)"
           {
             echo "Automated refresh of Maryland law text (data version ${version})."
             echo

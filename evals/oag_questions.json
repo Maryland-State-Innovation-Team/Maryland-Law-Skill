@@ -1,0 +1,8 @@
+[
+  {"id": "oag-01", "persona": "county administrator", "question": "Can a county close its jail and send inmates to another county's jail under a per diem contract?", "gold": ["110 Op. Att'y Gen. 110"], "facts": ["Kent County", "sheriff"]},
+  {"id": "oag-02", "persona": "CPA", "question": "Would helping a client file a beneficial ownership information report be the unauthorized practice of law for an accountant?", "gold": ["109 Op. Att'y Gen. 32"], "facts": ["unauthorized practice of law"]},
+  {"id": "oag-03", "persona": "police chief", "question": "If a member of the public withdraws a police misconduct complaint, does the agency still have to investigate it?", "gold": ["109 Op. Att'y Gen. 61"], "facts": ["withdrawn"]},
+  {"id": "oag-04", "persona": "records custodian", "question": "Are personal e-mail addresses of residents in our records exempt from disclosure under the Public Information Act?", "gold": ["97 Op. Att'y Gen. 95"], "facts": ["not categorically exempt"]},
+  {"id": "oag-05", "persona": "police records clerk", "question": "Is a mug shot criminal history record information that we must withhold, or can it be released under the PIA?", "gold": ["92 Op. Att'y Gen. 26"], "facts": ["not \"criminal history record information\""]},
+  {"id": "oag-06", "persona": "real estate broker", "question": "Is dual agency permitted in Maryland residential real estate transactions? What has the Attorney General said, and what does the current statute say?", "gold": ["78 Op. Att'y Gen. 20", "BOP 17-530"], "facts": ["disclosure", "consent"]}
+]

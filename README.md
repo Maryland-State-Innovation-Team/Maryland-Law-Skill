@@ -8,18 +8,25 @@ Maryland law, plus guidance and a small search/citation tool for finding, quotin
 | [`maryland-law/constitution/`](maryland-law/constitution) | Constitution of Maryland and Declaration of Rights | [Maryland General Assembly](https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes) |
 | [`maryland-law/statute/`](maryland-law/statute) | Annotated Code of Maryland (all 36 articles, ~40,000 sections) | [Maryland General Assembly](https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes) |
 | [`maryland-law/regs/`](maryland-law/regs) | Code of Maryland Regulations (COMAR), including Executive Orders | [Division of State Documents](https://regs.maryland.gov/) via [maryland-dsd/law-xml-codified](https://github.com/maryland-dsd/law-xml-codified/tree/current-cc-by-nc-sa) (branch `current-cc-by-nc-sa`) |
+| [`maryland-law/oag_opinions/`](maryland-law/oag_opinions) | Opinions of the Attorney General of Maryland, 1993-present (one file per year; advisory, not binding) | [Office of the Attorney General](https://oag.maryland.gov/resources-info/Pages/search-opinions.aspx) (text extracted from the official PDFs) |
 
 Every section in the data is a Markdown `##` heading with its citation, followed by a `Source:` link
 to the official page for that section.
 
 > [!IMPORTANT]
-> **Disclaimer.** This project is for **research purposes only**. It is **not an official source of
-> Maryland law** and **not legal advice**. It contains only the text of the constitution, statutes, and
-> regulations; it does **not** account for case law, court decisions, Attorney General opinions, or any
-> judicial or agency interpretation of the law. The text may be incomplete or out of date and may contain
-> conversion errors. Always verify against the official sources linked from each section, and consult a
-> licensed Maryland attorney or the responsible agency for advice about a specific situation. Use of this
-> project does not create an attorney-client relationship.
+> **Disclaimer.** For research purposes only. This is **not an official source** of Maryland law and **not legal advice**, and using it does not create an attorney-client relationship.
+>
+> It contains the text of the Maryland Constitution, statutes, and regulations (COMAR), plus published
+> Opinions of the Attorney General from 1993 onward. AG opinions are the Attorney General's legal advice: they are
+> persuasive but **not binding** on courts, and later legislation or court decisions may supersede them.
+>
+> It does **not** include case law, and courts may interpret the law differently than its text or the Attorney
+> General suggests. If case law is added from CourtListener, treat those cases as a starting point, not a complete
+> or verified review, and check that they are still good law.
+>
+> The text may be incomplete or out of date (see `maryland-law/SOURCES.md` for the data version) and may contain conversion or
+> OCR errors. Verify against the official source linked from each section, and consult a licensed Maryland
+> attorney or the responsible agency for advice about a specific situation.
 
 ## Using the skill
 
@@ -53,6 +60,16 @@ python scripts/mdlaw.py toc "Labor and Employment" 3
 grep -i "child care" regs/INDEX.md
 ```
 
+### Case law (optional)
+
+The skill contains no court decisions. Agents that also have the free
+[CourtListener MCP](https://wiki.free.law/c/courtlistener/help/api/mcp/using-the-courtlistener-mcp-in-claude-chatgpt-and-other-ai-assistants)
+from the non-profit [Free Law Project](https://free.law/) connected are told how to use it to find Maryland
+appellate decisions interpreting a provision and to verify citations
+([`references/case-law.md`](maryland-law/references/case-law.md)). Free CourtListener accounts are limited to
+5 requests/minute, 50/hour and 125/day ([API docs](https://wiki.free.law/c/courtlistener/help/api/rest/v4/overview));
+see Free Law Project's [membership page](https://free.law/membership/) for higher limits.
+
 ## How the data is built
 
 | Step | Script |
@@ -60,6 +77,7 @@ grep -i "child care" regs/INDEX.md
 | Enumerate every Code/Constitution article and section through the MGA site's JSON API (`/api/Laws/GetSections`), download each section's HTML (`/Laws/StatuteText`), cache the text fragment in `sources/mgaleg/` | [`tools/fetch_statutes.py`](tools/fetch_statutes.py) |
 | Convert cached HTML to Markdown (one file per title; nesting kept as indentation; quotes/dashes normalized) | [`tools/build_statutes.py`](tools/build_statutes.py) |
 | Shallow-clone `maryland-dsd/law-xml-codified` into `sources/` and convert COMAR XML to Markdown (one file per chapter, plus `regs/INDEX.md`) | [`tools/build_regs.py`](tools/build_regs.py) |
+| Read the OAG's opinion catalog (the public SharePoint list behind its search page), download new opinion PDFs one at a time with a 20-second delay (stops at the first rate-limit response), and extract text with `pdftotext` into one file per year plus `oag_opinions/INDEX.md` | [`tools/fetch_oag.py`](tools/fetch_oag.py), [`tools/build_oag.py`](tools/build_oag.py) |
 | Run everything and write `maryland-law/SOURCES.md` | [`tools/refresh.py`](tools/refresh.py) |
 | Validate the skill against the spec and zip it into `dist/maryland-law.skill` | [`tools/package_skill.py`](tools/package_skill.py) |
 
@@ -79,7 +97,7 @@ Why these choices:
   output with those amendments applied, which is what regs.maryland.gov displays.
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt   # plus poppler-utils (pdftotext) for AG opinions
 python tools/refresh.py            # full refresh (network)
 python tools/refresh.py --no-fetch # rebuild Markdown from cached sources
 python tools/package_skill.py      # -> dist/maryland-law.skill

@@ -10,6 +10,7 @@ or COMAR title to look in.
 | A right, duty, prohibition, crime, penalty, tax rate, deadline, eligibility rule set by law | `statute/` | `regs/` for agency details |
 | How an agency implements a program: forms, fees, procedures, standards, inspections, licensing details, ratios, temperatures | `regs/` (grep `regs/INDEX.md`) | the statute cited in the chapter's `Authority:` line |
 | Structure of government, elections, courts, home rule, fundamental rights | `constitution/` | `statute/state-government/`, `election-law/`, `local-government/`, `courts-and-judicial-proceedings/` |
+| How the Attorney General has interpreted a law; whether an agency or county may do something; conflicts between laws | `oag_opinions/` (`mdlaw.py cites "<section>"`, or grep `oag_opinions/INDEX.md` summaries) - advisory, not binding | the statute/regulation itself |
 | Governor's executive orders | `regs/01-executive-department/01.01-executive-orders/` (one file per year) | |
 
 COMAR chapters begin with `Authority:` naming the statute they implement - follow it to the statute,
@@ -142,7 +143,8 @@ and conversely search `regs/` for a statute number (e.g. `grep -rln "8-203" regs
 
 **Notes / limits:** <exceptions, local laws, effective dates>
 
-_This is research based on an unofficial copy of Maryland law (data version YYYY.MM.DD), not legal
-advice. It does not account for case law or judicial interpretation. Verify at the source links and
-consult a Maryland attorney or the responsible agency for your situation._
+_This is research based on an unofficial copy of Maryland law and Attorney General opinions (data version
+YYYY.MM.DD), not legal advice. AG opinions are advisory, not binding. It does not include case law [or: case law
+cited above is from CourtListener and is not a complete review]. Verify at the source links and consult a
+Maryland attorney or the responsible agency for your situation._
 ```

@@ -73,3 +73,16 @@ Friction reported, and what changed:
 | Long sections (TP § 14-833, FL § 12-204 schedule) needed sed/grep outlines | `toc "TP 14-833" [--depth 2]` outlines a section |
 | "late fee" vs. `penalty for the late payment`; vape, septic, dog bite vocabulary | synonyms added |
 | COMAR index grep crowded by other titles; COMAR cites statutes without a space | tips added |
+
+### Agent evaluation, AG opinions (`oag_questions.json`, 1 agent x 6 questions)
+
+- **6/6** answers found the controlling opinion (first try in every case, by grepping
+  `oag_opinions/INDEX.md`), quoted its conclusion, and checked current law. In two cases that check changed
+  the practical answer: a 2014 statute (GP § 4-341) now protects e-mail addresses on government
+  distribution lists, narrowing 97 Op. Att'y Gen. 95 (2012); and dual agency, approved with disclosure in
+  78 Op. Att'y Gen. 20 (1993), is now governed by BOP § 17-530.1.
+- ~4 tool calls per question.
+
+Changes from feedback: `get --conclusion`; full (untruncated) summaries and `[Editor's Note]` flags in
+`oag_opinions/INDEX.md`; SKILL.md guidance to check current law beyond the cited sections, on inconsistent
+`§` spacing in opinions, and on common recodifications (PIA: SG §§ 10-611 to 10-630 -> GP Title 4).
