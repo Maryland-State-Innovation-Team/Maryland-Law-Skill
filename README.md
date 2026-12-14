@@ -113,7 +113,9 @@ it opens a pull request from the `data-refresh` branch (or updates the open one)
 Releases are published manually: after merging a refresh PR, run
 [`.github/workflows/release.yml`](.github/workflows/release.yml) (Actions > *Publish release* > *Run
 workflow*). It packages `maryland-law.skill` and publishes a release tagged with the data version from
-`maryland-law/SOURCES.md` (`vYYYY.MM.DD`), refusing to overwrite an existing release.
+`maryland-law/SOURCES.md` (`vYYYY.MM.DD`), refusing to overwrite an existing release. To ship skill or
+tooling changes without new data, enter a *revision* number when running it (e.g. `1` publishes
+`vYYYY.MM.DD.1` with the same data).
 
 For the refresh workflow to open PRs, enable *Settings > Actions > General > Workflow permissions >
 Allow GitHub Actions to create and approve pull requests*.

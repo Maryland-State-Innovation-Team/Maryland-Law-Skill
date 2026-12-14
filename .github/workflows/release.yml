@@ -2,9 +2,16 @@ name: Publish release
 
 # Manual: packages maryland-law/ from the default branch into maryland-law.skill and publishes a
 # GitHub release tagged with the data version recorded in maryland-law/SOURCES.md (vYYYY.MM.DD).
+# To ship skill/tool changes without new data, set "revision" (e.g. 1 -> vYYYY.MM.DD.1); the data
+# version stamped in SKILL.md stays YYYY.MM.DD.
 
 on:
   workflow_dispatch:
+    inputs:
+      revision:
+        description: "Revision number for a re-release of the same data version (blank for a new data version)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -30,12 +37,18 @@ jobs:
         run: |
           version="$(grep -oP 'Data version: \*\*\K[0-9.]+' maryland-law/SOURCES.md)"
           if [[ -z "$version" ]]; then echo "No data version in SOURCES.md"; exit 1; fi
-          if gh release view "v${version}" >/dev/null 2>&1; then
-            echo "Release v${version} already exists. Merge a newer data refresh first."; exit 1
+          revision="${{ inputs.revision }}"
+          if [[ -n "$revision" && ! "$revision" =~ ^[0-9]+$ ]]; then echo "revision must be a number"; exit 1; fi
+          tag="v${version}${revision:+.${revision}}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release ${tag} already exists. Merge a newer data refresh, or set a higher revision."; exit 1
+          fi
+          if [[ -n "$revision" ]] && ! gh release view "v${version}" >/dev/null 2>&1; then
+            echo "No v${version} release to revise; leave revision blank."; exit 1
           fi
           python tools/package_skill.py --version "$version" --out dist/maryland-law.skill
           cat > notes.md <<EOF
-          Maryland law text, data version ${version}.
+          Maryland law text, data version ${version}.${revision:+ Revision ${revision}: skill guidance and tooling updates; same data as v${version}.}
 
           Install for CLI agents: \`unzip maryland-law.skill -d ~/.claude/skills/\` (see README).
 
@@ -46,5 +59,5 @@ jobs:
           **For research purposes only. Not an official source of Maryland law and not legal advice. AG opinions
           are advisory, not binding. Does not include case law.**
           EOF
-          gh release create "v${version}" dist/maryland-law.skill \
-            --title "Maryland Law skill ${version}" --notes-file notes.md --latest
+          gh release create "$tag" dist/maryland-law.skill \
+            --title "Maryland Law skill ${tag#v}" --notes-file notes.md --latest
