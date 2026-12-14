@@ -96,8 +96,10 @@ non-profit case-law service), use it after finding the provision here to add Mar
 interpreting it, and to verify any case citations. Free accounts are limited to **5 requests/minute, 50/hour,
 125/day** ([limits and membership](https://free.law/membership/)) - plan a few calls per question. Read
 `references/case-law.md` first: setup, rate limits, Maryland court IDs, query patterns, and caveats.
-If it is not connected, say that the answer does not account for case law and suggest CourtListener
-(<https://www.courtlistener.com/>) or a Maryland attorney.
+If it is configured but its tools are missing or fail with authentication errors, the sign-in has
+expired: ask the user to re-authenticate (Claude Code: `/mcp` > courtlistener > re-authenticate) and wait,
+rather than answering without case law. If it is not connected at all, say that the answer does not account
+for case law and suggest CourtListener (<https://www.courtlistener.com/>) or a Maryland attorney.
 
 ## Attorney General opinions
 
@@ -106,7 +108,9 @@ provision - usually after you have found the provision itself.
 
 - Find opinions on a provision: `$M cites "PS 3-104"` (handles "PS § 3-104", "Public Safety Article,
   § 3-104", ...); on a topic: `grep -i "open meetings" oag_opinions/INDEX.md` or
-  `$M search "..." --scope oag_opinions`.
+  `$M search "..." --scope oag_opinions`. INDEX.md has only each opinion's official summary, which
+  may not name the issue you care about - also grep the opinion text itself
+  (`grep -rn -i "<key term>" oag_opinions/*.md`) and use `where` on hits.
 - Read: `$M get "110 Op. Att'y Gen. 3" --conclusion` (summary + Conclusion section) first, then the whole
   opinion or one page (`$M get "110 Op. Att'y Gen. 3, 7"`); a grep hit's page: `$M where oag_opinions/2025.md:LINE`.
 - `[Editor's Note]` in `oag_opinions/INDEX.md` marks opinions with a note, usually about later legislation.
@@ -119,6 +123,8 @@ provision - usually after you have found the provision itself.
   provisions since recodified, which `cites` cannot bridge - e.g. the Public Information Act moved from
   State Government §§ 10-611 to 10-630 to General Provisions Title 4 (2014), and "Article 27" became the
   Criminal Law and Criminal Procedure Articles (2001-2002). Search by subject as well as by `cites`.
+  If a cited section's current text is unrelated to the opinion, the provision moved: grep the current
+  Code for language the opinion quotes (see "Provisions move" in `references/search-guide.md`).
 - Opinions before 1993 (bound volumes 1-77) are not included.
 
 ## Citing
