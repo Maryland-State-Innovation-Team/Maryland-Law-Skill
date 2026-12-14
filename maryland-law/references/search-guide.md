@@ -78,6 +78,10 @@ and conversely search `regs/` for a statute number (e.g. `grep -rln "8-203" regs
   dollar"), and older text spells numbers out ("three years", "thirty years").
 - **Search phrases, not sentences.** `mdlaw.py search` ranks by rare words and adjacent-word phrases;
   remove filler words. Two to four distinctive terms beat a full question.
+- **Generic words rank poorly.** Queries made only of common words match long sections that use
+  them everywhere (interstate compacts, omnibus fund sections), and the right answer may not rank. Add a
+  distinctive term, scope with `--in`, or switch to `grep -rn -i` inside the likely article or
+  `mdlaw.py defs "<term>"`.
 - **Narrow early**: `--scope statute` or `--in real-property` (any path fragment works: `--in regs/26-`,
   `--in 10.15.03`). Regulations are numerous and repetitive; scoping to `statute` first usually finds
   the controlling rule faster.
@@ -111,6 +115,16 @@ and conversely search `regs/` for a statute number (e.g. `grep -rln "8-203" regs
 - **Penalties often live elsewhere**: Transportation Title 27 for Vehicle Law violations; Criminal Law for
   crimes such as failing to report child abuse. Search for the section number:
   `grep -rn "5-704 of the Family Law" statute/`.
+- **Provisions move; follow the words, not the number.** Older sources (AG opinions, Executive Orders,
+  COMAR cross-references) cite sections that have since been renumbered, relettered, or moved:
+  - If a cited section's current text has nothing to do with the topic, the provision probably moved and
+    the number was reused. Grep the current Code for a distinctive phrase the source quotes
+    (`grep -rln "<phrase quoted in the source>" statute/`) to find where the language lives now, and
+    cite the current location.
+  - Subsection letters shift when definitions are added or repealed, so an older source's subsection
+    letter may now point to a different definition. Match a definition by its defined term -
+    `mdlaw.py defs "<term>"` - not by the old letter.
+  - Say in the answer when the source's citation no longer matches current numbering.
 - **COMAR can be stale.** If a regulation imposes something the current statute no longer requires (or
   conflicts with it), the statute controls; point this out and note the regulation's `History:` date.
 - **Know when to stop.** The data has no agency guidance, forms, FAQs, or manuals. If two targeted

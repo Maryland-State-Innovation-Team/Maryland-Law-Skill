@@ -63,6 +63,13 @@ def validate(skill_dir: Path) -> list[str]:
     return errs
 
 
+def sources_version() -> str | None:
+    """Data version recorded in SOURCES.md ("Data version: **YYYY.MM.DD**"), if any."""
+    p = SKILL / "SOURCES.md"
+    m = re.search(r"Data version: \*\*([0-9.]+)\*\*", p.read_text(encoding="utf-8")) if p.exists() else None
+    return m.group(1) if m else None
+
+
 def set_version(version: str):
     p = SKILL / "SKILL.md"
     text = p.read_text(encoding="utf-8")
@@ -84,10 +91,11 @@ def package(out: Path) -> tuple[int, int]:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--version", help="data version to stamp into SKILL.md metadata (default: today)")
+    ap.add_argument("--version", help="data version to stamp into SKILL.md metadata "
+                    "(default: the data version in SOURCES.md, else today)")
     ap.add_argument("--out", default=str(ROOT / "dist" / "maryland-law.skill"))
     a = ap.parse_args()
-    set_version(a.version or dt.date.today().strftime("%Y.%m.%d"))
+    set_version(a.version or sources_version() or dt.date.today().strftime("%Y.%m.%d"))
     errs = validate(SKILL)
     if errs:
         print("validation failed:\n  " + "\n  ".join(errs), file=sys.stderr)

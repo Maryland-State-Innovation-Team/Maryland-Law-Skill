@@ -8,11 +8,20 @@ interpreted or applied, supplement the skill with court decisions from
 (tools named like `courtlistener` `search`, `search_document`, `read_document`, `analyze_citations`).
 If it is not connected, tell the user the answer does not account for case law.
 
+**Configured but not working? Ask the user to re-authenticate - don't silently skip case law.** The OAuth
+session expires. When that happens the server can still show as *connected* while its tools fail to load
+(no `courtlistener` tools are available, or a system note says listing its tools failed), or calls return
+authentication errors. Stop and tell the user something like: "CourtListener is configured but needs
+re-authentication. In Claude Code, run `/mcp`, select **courtlistener**, and re-authenticate (a browser
+sign-in opens); then tell me to continue." Wait for the reply, then retry. Answer without case law only if
+the user declines, or if re-authentication fails, and say so in the answer.
+
 ## Setup (for the user)
 
 - Create a free account at <https://www.courtlistener.com/>.
 - Claude Code: `claude mcp add --transport http courtlistener https://mcp.courtlistener.com/`, then the first
-  tool call opens a browser to sign in (OAuth); `/mcp` shows status. Claude/ChatGPT apps: add CourtListener
+  tool call opens a browser to sign in (OAuth); `/mcp` shows status and is also where you re-authenticate
+  when the sign-in expires. Claude/ChatGPT apps: add CourtListener
   from the connector directory. Instructions:
   <https://wiki.free.law/c/courtlistener/help/api/mcp/using-the-courtlistener-mcp-in-claude-chatgpt-and-other-ai-assistants>
 
@@ -30,13 +39,14 @@ Observed costs (free account):
 | `get_api_usage` | free (own limit) - check it before and during research |
 | `extract_citations` | free (runs locally) |
 | `search` | ~2 requests |
-| `search_document` (up to 10 opinions per call) | 1 request - batch opinion IDs |
+| `search_document` (up to 10 opinions per call) | about 1 request - batch opinion IDs (large batches were sometimes throttled when the usage check showed 1-2 requests left, so keep a margin) |
 | `read_document` | 1 request per call - prefer `search_document` snippets |
 | `analyze_citations` | counted in citations (60/min), not requests |
 
 So a typical question should use **3-8 requests**: one or two targeted searches, one batched
 `search_document`, optionally one `read_document`. Stop and tell the user if you hit a 429, rather than
-retrying in a loop.
+retrying in a loop. Two searches plus one batched lookup already reach the per-minute cap: space calls at
+least ~15 seconds apart, or check `get_api_usage` and wait for `reset_at`.
 
 ## Maryland court IDs
 
